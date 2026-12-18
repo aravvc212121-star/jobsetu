@@ -8,11 +8,13 @@ export function SaveButton({
   variant = "compact",
   labelUnsaved = "Save",
   labelSaved = "Saved",
+  className = "",
 }: {
   jobId: string;
   variant?: "compact" | "full";
   labelUnsaved?: string;
   labelSaved?: string;
+  className?: string;
 }) {
   const [saved, setSaved] = useState(false);
   const [storageBlocked, setStorageBlocked] = useState(false);
@@ -47,7 +49,7 @@ export function SaveButton({
         saved
           ? "jobsetu-btn-navy"
           : "jobsetu-btn-outline"
-      }`}
+      } ${className}`}
     >
       {saved ? labelSaved : labelUnsaved}
     </button>

@@ -53,10 +53,12 @@ export default function HomePage() {
               <Link
                 key={tile.id}
                 href={`/jobs/?${tile.queryString}`}
-                className="jobsetu-card no-underline hover:border-[var(--color-navy)] transition-colors block"
+                className="jobsetu-card !p-3.5 min-[760px]:!p-5 no-underline hover:border-[var(--color-navy)] transition-colors flex flex-col justify-between h-full"
               >
-                <div className="jobsetu-card-title">{tile.title}</div>
-                <div className="text-[14px] text-[var(--color-muted)] mt-1">
+                <div className="text-[15px] min-[760px]:text-[17px] leading-[1.3] font-bold text-[var(--color-text)]">
+                  {tile.title}
+                </div>
+                <div className="text-[12px] min-[760px]:text-[14px] text-[var(--color-muted)] mt-1">
                   {tile.subtitle}
                 </div>
               </Link>
