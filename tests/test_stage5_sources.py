@@ -65,6 +65,24 @@ def test_ssc_notice_board_fallback_when_live_exams_times_out() -> None:
     assert notices
 
 
+def test_ssc_homepage_fallback_when_api_endpoints_fail() -> None:
+    class FallbackClient:
+        def fetch_text(self, url: str) -> str:
+            if url in (SSC_LIVE_EXAMS_URL, SSC_NOTICE_BOARDS_URL):
+                raise requests.Timeout("SSC API timed out")
+            return """
+                <html><body><main>
+                    <a href="/uploads/SSC-CHSL-2026.pdf">SSC CHSL 2026 Recruitment Notification</a>
+                </main></body></html>
+            """
+
+    source = next(s for s in load_sources() if s.id == "ssc")
+    notices = collect_ssc_notices(FallbackClient(), source, today=date(2026, 12, 18))
+
+    assert len(notices) == 1
+    assert notices[0].title == "SSC CHSL 2026 Recruitment Notification"
+
+
 def test_ibps_saved_html_fixtures_parse_accurately() -> None:
     rec_html = (FIXTURES_DIR / "ibps-recruitment.html").read_text(encoding="utf-8")
     rec_notices = parse_ibps_recruitment_html(rec_html, today=date(2026, 12, 18))

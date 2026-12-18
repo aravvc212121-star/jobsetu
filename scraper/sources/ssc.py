@@ -10,6 +10,7 @@ import requests
 
 from scraper.models import JobField, RawNotice, SourceConfig
 from scraper.pipeline.http import BlockedError, PoliteHttpClient
+from scraper.sources.careers import parse_careers_page_html
 
 SSC_BASE_URL = "https://ssc.gov.in"
 SSC_NOTICE_BOARDS_URL = (
@@ -151,9 +152,23 @@ def collect_ssc_notices(
         # public notice board remains healthy. Continue with the notice board.
         pass
 
+    board_failed = False
     try:
         board_text = client.fetch_text(SSC_NOTICE_BOARDS_URL)
         notices.extend(parse_ssc_notice_boards_json(json.loads(board_text)))
     except (requests.RequestException, json.JSONDecodeError, BlockedError):
-        raise RuntimeError("SSC live-exams and notice-board endpoints are unavailable")
+        board_failed = True
+
+    if board_failed:
+        try:
+            homepage = client.fetch_text(source.start_url or SSC_BASE_URL)
+            notices.extend(
+                parse_careers_page_html(
+                    homepage,
+                    source=source,
+                    base_url=source.start_url or SSC_BASE_URL,
+                )
+            )
+        except (requests.RequestException, json.JSONDecodeError, BlockedError):
+            raise RuntimeError("SSC live-exams, notice-board, and homepage endpoints are unavailable")
     return notices
