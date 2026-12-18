@@ -5,7 +5,7 @@ import { getAllJobSummaries } from "@/lib/jobs.server";
 export const metadata: Metadata = {
   title: "Saved jobs",
   description:
-    "View your saved and applied government jobs stored privately on your device, plus links to JobSetu's Telegram channel and RSS feed.",
+    "View your saved and applied government jobs stored privately on your device.",
 };
 
 export default function SavedPage() {

@@ -231,11 +231,9 @@ export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
 
         <aside className="flex flex-col gap-4">
           <div className="jobsetu-card flex flex-col gap-3">
-            <h2 className="text-[18px] font-bold m-0">
-              Job alerts via RSS &amp; Telegram
-            </h2>
+            <h2 className="text-[18px] font-bold m-0">Job alerts</h2>
             <p className="text-[14px] text-[var(--color-muted)] m-0">
-              Follow new approved postings via the RSS feed below. Telegram
+              Saved and applied lists stay privately on this device. Telegram
               channel notifications are currently off and can be enabled later
               when you want them.
             </p>
@@ -258,20 +256,6 @@ export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
                 Telegram channel (optional — currently off)
               </button>
             )}
-          </div>
-
-          <div className="jobsetu-card flex flex-col gap-3">
-            <h2 className="text-[18px] font-bold m-0">RSS Feed</h2>
-            <p className="text-[14px] text-[var(--color-muted)] m-0">
-              Follow JobSetu updates in any RSS reader app on your phone or
-              computer.
-            </p>
-            <Link
-              href="/rss.xml"
-              className="jobsetu-btn jobsetu-btn-outline w-full"
-            >
-              Open RSS feed (/rss.xml)
-            </Link>
           </div>
         </aside>
       </div>

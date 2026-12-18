@@ -6,7 +6,6 @@ const FOOTER_LINKS = [
   { href: "/disclaimer/", label: "Disclaimer" },
   { href: "/privacy/", label: "Privacy" },
   { href: "/contact/", label: "Contact / Report error" },
-  { href: "/rss.xml", label: "RSS" },
 ];
 
 export function Footer({ hasSampleData }: { hasSampleData: boolean }) {
