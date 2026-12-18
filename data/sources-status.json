@@ -18,9 +18,9 @@
           "id": "ssc",
           "name": "Staff Selection Commission (SSC)",
           "url": "https://ssc.gov.in/",
-          "enabled": true,
+          "enabled": false,
           "last_checked": "2026-12-18T07:11:05+05:30",
-          "status": "Needs check (error)"
+          "status": "Verify portal (official endpoints unreachable from GitHub Actions)"
         },
         {
           "id": "ibps",

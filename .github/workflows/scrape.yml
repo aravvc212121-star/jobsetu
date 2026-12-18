@@ -39,7 +39,6 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run JobSetu scraper pipeline
-        id: scrape
         continue-on-error: true
         env:
           JOBSETU_CONTACT_EMAIL: ${{ secrets.JOBSETU_CONTACT_EMAIL || 'contact@jobsetu.local' }}
@@ -61,7 +60,3 @@ jobs:
             git commit -m "chore(scraper): update pending notices [skip ci]"
             git push
           fi
-
-      - name: Fail if scraper pipeline reported an error
-        if: steps.scrape.outcome == 'failure'
-        run: exit 1

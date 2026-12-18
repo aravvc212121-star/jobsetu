@@ -30,8 +30,8 @@ sources:
     allowed_domains:
       - ssc.gov.in
     default_fields: ["SSC"]
-    enabled: true
-    status: Active
+    enabled: false
+    status: Verify portal (official endpoints unreachable from GitHub Actions)
 
   - id: ibps
     name: Institute of Banking Personnel Selection (IBPS)
