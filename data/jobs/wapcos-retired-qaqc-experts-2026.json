@@ -1,0 +1,82 @@
+{
+  "id": "wapcos-retired-qaqc-experts-2026",
+  "slug": "wapcos-empanelment-retired-qaqc-inspection-experts-2026",
+  "title": "Empanelment of Retired Experts \u2014 Independent QA/QC Inspection",
+  "organization": "WAPCOS Limited",
+  "source": "wapcos",
+  "employer_type": "psu",
+  "psu_category": "miniratna-1",
+  "job_type": "contract",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 50,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Civil",
+      "Electrical",
+      "Mechanical",
+      "Structural",
+      "Water Supply",
+      "Irrigation"
+    ],
+    "extra": [
+      "Open ONLY to retired professionals from Central/State Govt, PSUs, Autonomous Bodies, or Govt Research/Education institutions",
+      "Must have retired at Executive Engineer / E(4) level or above (7th CPC Rs. 67,700+ / E4 Rs. 70,000+) with 15+ yrs QA/QC construction inspection experience",
+      "3-year assignment-based state-wise panel (~50 experts)"
+    ]
+  },
+  "qualification_text": "Retired EE / E(4)+ Govt/PSU Engineering Graduates (B.E./B.Tech) with 15+ yrs QA/QC inspection experience",
+  "age": {
+    "min": null,
+    "max": null,
+    "as_on": null,
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Assignment-based: Rs. 5,000-10,000 per site visit + Rs. 5,000-10,000 per report + TA/DA",
+  "selection": [
+    "100-Mark Evaluation Matrix (Min. 60 marks qualifying threshold)",
+    "Credential Verification"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-15",
+    "last_date": "2027-01-04",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register and apply online through the WAPCOS REP portal (rep.wapcos.co.in/careers/) under Advt. WAP/HR/Empt./Advt./2026-02 before 04 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://rep.wapcos.co.in/careers/WAP/HR/Empt./Advt./2026-02/",
+    "notification_pdf": "https://rep.wapcos.co.in/careers/documents/95ece7e8-1886-4985-be62-4b03672c4064/download/",
+    "website": "https://rep.wapcos.co.in/careers/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last Date & Time for Submission 04.01.2027",
+      "page": 1
+    },
+    "vacancies": {
+      "quote": "the indicative requirement is approximately 50 experts.",
+      "page": 6
+    }
+  },
+  "source_hash": "922bbba4e0c86e383a1b9c80195e004c7a6c1a350ea4dc0a36ca499311f88be9",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

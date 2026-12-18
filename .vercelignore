@@ -1,0 +1,26 @@
+# Secrets and local environment
+.env
+.env.*
+
+# Python pipeline, local admin, tests, and workflows (not needed for static web build)
+.venv/
+venv/
+.pytest_cache/
+__pycache__/
+.github/
+admin/
+scraper/
+tests/
+requirements.txt
+
+# Non-published scraper/review data
+data/pending/
+data/rejected/
+data/state/
+
+# Local Next.js caches/outputs
+web/node_modules/
+web/.next/
+web/.next-dev/
+web/out/
+web/tsconfig.tsbuildinfo

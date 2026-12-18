@@ -1,0 +1,80 @@
+{
+  "id": "ssc-grade-c-steno-ldce-2026",
+  "slug": "ssc-grade-c-stenographers-ldce-2026",
+  "title": "Grade 'C' Stenographers Limited Departmental Competitive Examination, 2026",
+  "organization": "Staff Selection Commission",
+  "source": "ssc",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "SSC"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 320,
+  "qualification": {
+    "min_level": null,
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Departmental examination: only for regularly appointed Grade 'D' / Grade-III Stenographers in CSSS, RBSSS, AFHQ, IFS(B), ECI or CVC",
+      "Minimum 3 to 6 years approved continuous service (varies by cadre) as on crucial date",
+      "Shorthand skill test at 100 w.p.m. in English or Hindi"
+    ]
+  },
+  "qualification_text": "Limited Departmental Competitive Examination for regular Grade 'D' Stenographers of CSSS/RBSSS/AFHQ/IFS(B)/ECI/CVC with 3-6 years approved service",
+  "age": {
+    "min": null,
+    "max": null,
+    "as_on": null,
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": null,
+  "pay": null,
+  "selection": [
+    "Computer Based Examination (Part-A, 200 Marks)",
+    "Stenography Skill Test 100 w.p.m. (Part-B, 200 Marks)",
+    "Evaluation of Service Records / APAR (Part-C, 100 Marks)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-17",
+    "apply_start": "2026-11-17",
+    "last_date": "2026-12-22",
+    "fee_last_date": null,
+    "exams": [
+      {
+        "name": "Computer Based Examination",
+        "when": "Feb-Mar, 2027 (Delhi-NCR)"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Complete One-Time Registration (OTR) and submit the online application on ssc.gov.in by 22.12.2026 (extended per Corrigendum dated 04.12.2026).",
+    "Forward the printed copy through your Head of Department / Cadre Controlling Authority to SSC (Northern Region), New Delhi by 05.01.2027."
+  ],
+  "links": {
+    "apply": "https://ssc.gov.in/",
+    "notification_pdf": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+    "website": "https://ssc.gov.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date and time for receipt of online applications 22.12.2026 (2300 hrs)",
+      "page": 1
+    },
+    "selection": {
+      "quote": "Computer Based Examination (Part-A), Skill Test (Part-B) and Evaluation of Service Records (Part-C)",
+      "page": 4
+    }
+  },
+  "source_hash": "7cd76e377ba0b4b909d32b0c7c731724dafd32d5cbd8af63a9fb5b0a6a60bf15",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

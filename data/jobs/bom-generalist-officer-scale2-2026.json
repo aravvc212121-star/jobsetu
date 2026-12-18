@@ -1,0 +1,89 @@
+{
+  "id": "bom-generalist-officer-scale2-2026",
+  "slug": "bank-of-maharashtra-generalist-officer-scale-ii-500-posts-2026",
+  "title": "Generalist Officer (Scale II \u2014 500 Permanent Posts)",
+  "organization": "Bank of Maharashtra",
+  "source": "bom",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 500,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Bachelor's degree / Integrated Dual Degree in any discipline OR Chartered Accountant (CMA/CFA/ICWA desirable)",
+      "Mandatory 3 years permanent post-qualification experience as an officer in a Scheduled Public/Private Sector Bank",
+      "2-year service bond of Rs. 3.00 Lakhs + 6 months probation"
+    ]
+  },
+  "qualification_text": "Bachelor's degree in any discipline (or CA) + 3 years permanent Officer experience in a Scheduled Bank",
+  "age": {
+    "min": 22,
+    "max": 35,
+    "as_on": "2026-10-31",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 1180,
+    "EWS": 1180,
+    "OBC": 1180,
+    "SC": 118,
+    "ST": 118,
+    "PwBD": 118
+  },
+  "pay": "Scale II Basic Pay Rs. 64,820-93,960 + DA/HRA/allowances",
+  "selection": [
+    "Online Written Examination",
+    "Screening & Personal Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-16",
+    "last_date": "2026-12-31",
+    "fee_last_date": "2026-12-31",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Visit bankofmaharashtra.bank.in/current-openings or apply directly on ibpsreg.ibps.in/bomgeooct26/ between 16.12.2026 and 31.12.2026."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/bomgeooct26/",
+    "notification_pdf": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+    "website": "https://bankofmaharashtra.bank.in/current-openings"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Date of submission of online application starts from 16.12.2026 to 31.12.2026",
+      "page": 1
+    },
+    "age": {
+      "quote": "Minimum 22 years and Maximum 35 years",
+      "page": 1
+    },
+    "fee": {
+      "quote": "UR / EWS / OBC 1000 180 1180",
+      "page": 13
+    }
+  },
+  "source_hash": "b8c9ba1fa8749bf0e7a311d30e975666bac555cf58b9982c3f08d85e55e45a22",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

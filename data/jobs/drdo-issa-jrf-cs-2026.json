@@ -1,0 +1,84 @@
+{
+  "id": "drdo-issa-jrf-cs-2026",
+  "slug": "drdo-issa-delhi-jrf-computer-science-2026",
+  "title": "Junior Research Fellow (Computer Science) \u2014 DRDO ISSA, Delhi",
+  "organization": "DRDO (ISSA Delhi)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 1,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Computer Science",
+      "IT",
+      "AI & ML",
+      "Data Science",
+      "Cyber Security"
+    ],
+    "extra": [
+      "B.E./B.Tech. (CS/IT/AI&ML/Software) in 1st Division with valid GATE, OR M.E./M.Tech. in 1st Division at both UG & PG",
+      "Send filled application (.doc) and combined PDF by email to hrd.issa@gov.in"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech (CS/IT/AI) in 1st Div with valid GATE, or M.E./M.Tech in 1st Div",
+  "age": {
+    "min": null,
+    "max": 28,
+    "as_on": "2027-01-05",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "fee": {},
+  "pay": "Rs. 37,000/month + HRA",
+  "selection": [
+    "Shortlisting on GATE Score / M.E./M.Tech %",
+    "Interview at ISSA Delhi"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "apply_start": "2026-12-14",
+    "last_date": "2027-01-05",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Download the ISSA application form (.docx) from the DRDO ISSA vacancy page and email it along with a combined single PDF of documents to hrd.issa@gov.in by 05 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/issa-delhi-invites-application-post-junior-research-fellowship-jrf",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtISSA14122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The last date of receiving application is 21 days after the date of publication of the advertisement on the DRDO website.",
+      "page": 3
+    },
+    "age": {
+      "quote": "The upper age limit for JRF is maximum of 28 years as on the closing date of application.",
+      "page": 1
+    }
+  },
+  "source_hash": "a85a2e513391041fb910736cec9658e4e335eb296041f09102f3a8343120db10",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

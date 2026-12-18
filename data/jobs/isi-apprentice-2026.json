@@ -1,0 +1,79 @@
+{
+  "id": "isi-apprentice-2026",
+  "slug": "indian-statistical-institute-apprentices-52-posts-2026",
+  "title": "Graduate & Technician (Diploma) Apprentices (52 Slots Across 5 Centres)",
+  "organization": "Indian Statistical Institute (ISI)",
+  "source": "isi",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "apprentice",
+  "fields": [
+    "UPSC"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 52,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Library Science",
+      "Commerce",
+      "Any Graduate",
+      "Computer Science / IT",
+      "Civil",
+      "Electrical"
+    ],
+    "extra": [
+      "Graduation or Diploma completed ONLY in 2024, 2025 or 2026",
+      "Posts: Library Science (14), Accounts/B.Com (7), Administrative/Any Graduate (14), CS/IT/BCA/Diploma (5), Civil (4), Electrical (8)",
+      "Submit Google Form by 21.01.2027; physical copy sent by post (PDF lists both 17.01.2027 p4 and 28.01.2027 p1 \u2014 verify address/deadline in PDF)"
+    ]
+  },
+  "qualification_text": "Graduate (Any Degree/B.Com/B.Lib/BCA/B.E./B.Tech) or Engineering Diploma passed in 2024-2026",
+  "age": {
+    "min": 18,
+    "max": 25,
+    "as_on": "2027-01-21",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 12,300/month (Graduate Apprentice) / Rs. 10,900/month (Diploma Apprentice)",
+  "selection": [
+    "Merit list based on qualifying Degree / Diploma percentage (No Interview)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "apply_start": "2026-12-11",
+    "last_date": "2027-01-21",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Fill the prescribed Google Form (link inside Advt. No. ISI/Apprenticeship/2026-27/01) on or before 21.01.2027 and post signed printout + documents to your chosen ISI Centre."
+  ],
+  "links": {
+    "apply": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf",
+    "notification_pdf": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261211_180522_168ed5_Detailed_advertisement-for-website.pdf",
+    "website": "https://www.isical.ac.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The Last date of submission of online application (Google Form) is 21.01.2027.",
+      "page": 1
+    },
+    "age": {
+      "quote": "Candidates applying for the apprenticeship must be 18-25 years of age as on last day of application.",
+      "page": 2
+    }
+  },
+  "source_hash": "ebc0fc2f1ce39bfe02be3c48eb8fccae658a4ec2b0a0efcfa9e57b32151155ff",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

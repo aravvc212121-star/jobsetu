@@ -1,0 +1,146 @@
+{
+  "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598": {
+    "source_id": "sbi",
+    "source_hash": "ff96db2aa4215a13457f6e177d42664f6e2ec69dc6846fb2dc0fa8a9a2b2d112",
+    "status": "approved",
+    "job_id": "sbi-rajbhasha-adhikari-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238": {
+    "source_id": "sbi",
+    "source_hash": "a2293286a9b21d0de26e0bd1777c98e1ab450d2de40e5d1f427c6052e90db439",
+    "status": "approved",
+    "job_id": "sbi-dgm-incident-response-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090": {
+    "source_id": "sbi",
+    "source_hash": "1bfb1d9629e929fd1457c8e53545135375f5fa4a7b211ed4abd6f6e298d6fc69",
+    "status": "approved",
+    "job_id": "sbi-circle-advisor-capf-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf": {
+    "source_id": "eximbank",
+    "source_hash": "7c04edff4484f88654fc751e77b33f1b3c0cb90bac6420c81d2967c9ea4abc04",
+    "status": "approved",
+    "job_id": "exim-bank-manager-mm2-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf": {
+    "source_id": "ssc",
+    "source_hash": "7cd76e377ba0b4b909d32b0c7c731724dafd32d5cbd8af63a9fb5b0a6a60bf15",
+    "status": "approved",
+    "job_id": "ssc-grade-c-steno-ldce-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://www.rcfltd.com/files/Revised%20Detailed%20Advertisement%2004%2012%202026(1).pdf": {
+    "source_id": "rcf",
+    "source_hash": "d0b7104824fcee5d866e7f3060c44e9e0acb930f882c3cb0c8d09068228d4faa",
+    "status": "approved",
+    "job_id": "rcf-equipment-attendant-gr2-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf": {
+    "source_id": "rcf",
+    "source_hash": "fb460bba4ab731f28c3f6eca35f10e70e19e6da4284f48bc53576472d1778213",
+    "status": "approved",
+    "job_id": "rcf-boiler-operator-gr3-2026",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T03:33:00+05:30"
+  },
+  "https://www.nhpcindia.com/assests/pzi_public/pdf_link/65d861a2a730d.pdf": {
+    "source_id": "nhpc",
+    "source_hash": "10e0a504b1fd1cf15570ad6ac1ed430c012e71cf61ee6d893237137b5afc1eb9",
+    "status": "pending",
+    "job_id": "nhpc-recruitment-notice-697ee0",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:39:52+05:30"
+  },
+  "https://www.nhpcindia.com/welcome/page/449": {
+    "source_id": "nhpc",
+    "source_hash": "c1e6a43956ed24a941677a11c2766f127229146fe5f1b7fb8cf5f0e4b15400b3",
+    "status": "pending",
+    "job_id": "nhpc-recruitment-notice-6faad3",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:39:55+05:30"
+  },
+  "https://www.nhpcindia.com/assests/pzi_public/job/faq_1795742971_8053.pdf": {
+    "source_id": "nhpc",
+    "source_hash": "d4ac5fc52b29b35b6b84170ba46862d1fdc2c018690085918b579944e7006513",
+    "status": "pending",
+    "job_id": "nhpc-apply-now-view-details-faqs-view-details-8ba4ea",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:39:59+05:30"
+  },
+  "https://www.nhpcindia.com/assests/pzi_public/job/faq_1795743168_6257.pdf": {
+    "source_id": "nhpc",
+    "source_hash": "7f401ca2ffce90e651cd4a1f682579294afff5894553fd3a5169e0ce96b76f3d",
+    "status": "duplicate",
+    "job_id": "nhpc-apply-now-view-details-faqs-view-details-8ba4ea",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:40:01+05:30"
+  },
+  "https://www.nhpcindia.com/assests/pzi_public/job/faq_hi_1795742927_8943.pdf": {
+    "source_id": "nhpc",
+    "source_hash": "65366962b0db0332d7ea872d601315ecc0a54aca1217b7eda83a2bf67ffa5488",
+    "status": "duplicate",
+    "job_id": "nhpc-apply-now-view-details-faqs-view-details-8ba4ea",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:40:06+05:30"
+  },
+  "https://www.nhpcindia.com/welcome/job": {
+    "source_id": "nhpc",
+    "source_hash": "a0a83e98f6d62bf062542aed0a48f56301ef78528d03b3ea522e589f837eb58d",
+    "status": "pending",
+    "job_id": "nhpc-career-4d197e",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:40:07+05:30"
+  },
+  "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf": {
+    "source_id": "joinindiannavy",
+    "source_hash": "c05ab753442fa47db866cc3a470825c79c77b7170889ace84921e911fd336620",
+    "status": "pending",
+    "job_id": "joinindiannavy-download-advertisement-27df45",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:43:49+05:30"
+  },
+  "https://www.joinindiannavy.gov.in/en/event/online-application-window-for-ssc-various-entries-jun-27-course-is-extended-upto-03-aug-26-login-to-apply-closed.html": {
+    "source_id": "joinindiannavy",
+    "source_hash": "02b1d7970d92ef724ee5354e773286fa84b83ecfa94dafd50166e0a8abdb76dd",
+    "status": "pending",
+    "job_id": "joinindiannavy-online-application-window-for-ssc-variou-d2caab",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:43:52+05:30"
+  },
+  "https://www.joinindiannavy.gov.in/en/event/online-application-window-for-10-2-b-tech-cadet-entry-for-jan-27-course-is-extended-upto-29-jun-26-login-to-apply-closed.html": {
+    "source_id": "joinindiannavy",
+    "source_hash": "6cd4ef674511390b6ff1b9ce7a246359349bf9e9786a14fb00f1f03cd2b4a347",
+    "status": "pending",
+    "job_id": "joinindiannavy-online-application-window-for-10-2-b-tec-d5049a",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:43:55+05:30"
+  },
+  "https://www.joinindiannavy.gov.in/en/event/online-application-for-avr-ssr-avr-mr-and-ssr-med-for-inet-26-is-live-from-14-mar-26-download-advertisements-closed.html": {
+    "source_id": "joinindiannavy",
+    "source_hash": "61dc841983824de414b993fa89dbbbd02ee5d6f3610824512f0d197c3c3bdc6d",
+    "status": "pending",
+    "job_id": "joinindiannavy-online-application-for-avr-ssr-avr-mr-an-247472",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:43:58+05:30"
+  },
+  "https://www.joinindiannavy.gov.in/en/event/online-application-window-for-ssc-various-entries-jan-27-course-is-live-download-advertisement-login-to-apply-closed.html": {
+    "source_id": "joinindiannavy",
+    "source_hash": "a1761294cd12274bc45be2f05517cb01737aa77eaba8b50a9026b0129a884e5d",
+    "status": "pending",
+    "job_id": "joinindiannavy-online-application-window-for-ssc-variou-7ea84a",
+    "advertisement_no": null,
+    "updated_at": "2026-12-18T04:44:01+05:30"
+  }
+}

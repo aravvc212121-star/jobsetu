@@ -1,0 +1,97 @@
+{
+  "id": "nhpc-to-hr-2026",
+  "slug": "nhpc-trainee-officer-hr-ugc-net-2026",
+  "title": "Trainee Officer (HR) \u2014 E2 (via UGC NET June-2026)",
+  "organization": "NHPC Limited",
+  "source": "nhpc",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 25,
+  "qualification": {
+    "min_level": "postgraduate",
+    "degrees": [],
+    "streams": [
+      "Human Resources",
+      "Personnel Management",
+      "MSW"
+    ],
+    "extra": [
+      "Full-time regular 2-year PG Degree/PG Diploma/MBA/MSW/MHROD in HR / PM&IR / Labour Welfare with min. 60% marks (50% SC/ST/PwBD)",
+      "Valid UGC NET June-2026 score in Subject Code 55 mandatory",
+      "4-year service bond applies on joining"
+    ]
+  },
+  "qualification_text": "2-yr Full-time MBA / PG Degree / MSW in HR / PM&IR (60% marks) + UGC NET June-2026 (Code 55)",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-12-26",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 708,
+    "OBC": 708,
+    "EWS": 708,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0,
+    "Ex-Servicemen": 0
+  },
+  "pay": "Rs. 50,000-3%-1,60,000 (IDA E2); approx. Rs. 16-17 Lakhs annual CTC",
+  "selection": [
+    "UGC NET June-2026 Score (75%)",
+    "Group Discussion (5%)",
+    "Personal Interview (20%)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-25",
+    "apply_start": "2026-11-27",
+    "last_date": "2026-12-26",
+    "fee_last_date": "2026-12-26",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via www.nhpcindia.com -> Career against Advt. NH/Talent Acquisition/08/2026 before 26.12.2026 (5:00 PM).",
+    "Enter UGC NET June-2026 Registration Number and upload required PDFs."
+  ],
+  "links": {
+    "apply": "https://www.nhpcindia.com/welcome/job",
+    "notification_pdf": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+    "website": "https://www.nhpcindia.com/welcome/job"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "26th December, 2026",
+      "page": 2
+    },
+    "age": {
+      "quote": "Maximum age as on last date of application",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Rs.708/-",
+      "page": 2
+    }
+  },
+  "source_hash": "e02e9592ee585cb27af69c10db15a89714f3c1eab6b184a10bbf524be09fb45a",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,95 @@
+{
+  "id": "rbi-grade-a-officer-csg-2026",
+  "slug": "rbi-officers-grade-a-csg-cadre-2026",
+  "title": "Officers in Grade 'A' (DR \u2014 General, Combined Seniority Group)",
+  "organization": "Reserve Bank of India (RBI)",
+  "source": "rbi",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 40,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Graduation in any discipline with minimum 55% aggregate marks (45% for SC/ST/PwBD) OR Post-Graduation degree with pass class",
+      "Maximum 6 attempts in Online CBT for General/EWS candidates (no attempt cap for reserved categories against reserved posts)"
+    ]
+  },
+  "qualification_text": "Graduation in any discipline (55% marks; 45% SC/ST/PwBD) or Post-Graduation (Pass class)",
+  "age": {
+    "min": 21,
+    "max": 28,
+    "as_on": "2026-12-01",
+    "born_from": "1998-12-02",
+    "born_to": "2005-12-01",
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10,
+      "Ex-Servicemen": 5
+    }
+  },
+  "fee": {
+    "General": 850,
+    "OBC": 850,
+    "EWS": 850,
+    "SC": 100,
+    "ST": 100,
+    "PwBD": 100
+  },
+  "pay": "RBI Grade 'A' Officer Pay Scale & Allowances",
+  "selection": [
+    "Online CBT Mode Examination (18 Jan 2027)",
+    "Personal Interaction / Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "apply_start": "2026-12-04",
+    "last_date": "2026-12-24",
+    "fee_last_date": "2026-12-24",
+    "exams": [
+      {
+        "name": "Online / CBT Mode Examination",
+        "when": "18 Jan 2027"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Register online through the RBI Grade 'A' CSG IBPS portal (ibpsreg.ibps.in/rbiocsgaug26/) before 24 Dec 2026 (06:00 PM).",
+    "Pay Rs. 850 + 18% GST (Gen/OBC/EWS) or Rs. 100 + 18% GST intimation charges (SC/ST/PwBD) online."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+    "notification_pdf": "https://rbidocs.rbi.org.in/rdocs/Content/PDFs/DARODR04122026A37D848FD2444868BB31132061902C99.PDF",
+    "website": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Closing Date for Online Registration of Applications and Payment of Application Fees/Intimation Charges December 24, 2026 (till 06:00 PM)",
+      "page": 2
+    },
+    "age": {
+      "quote": "born not earlier than December 02, 1998 and not later than December 01, 2005.",
+      "page": 3
+    },
+    "fee": {
+      "quote": "GEN/OBC/EWS Application fee including Intimation Charges \u20b9850/- + 18% GST",
+      "page": 12
+    }
+  },
+  "source_hash": "1fd5e58fa368a9b577a4e16be4ba79ca411792e69555fcc4be0fc4657fb11c9d",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,96 @@
+{
+  "id": "rcf-technician-trainee-2026",
+  "slug": "rcf-technician-trainee-mech-elec-instr-2026",
+  "title": "Technician Trainee (Mechanical, Electrical & Instrumentation)",
+  "organization": "Rashtriya Chemicals and Fertilizers Limited (RCF)",
+  "source": "rcf",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 40,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Mechanical",
+      "Electrical",
+      "Instrumentation"
+    ],
+    "extra": [
+      "3-year full-time Engineering Diploma + 1-year BOAT apprenticeship (OR 3.5/4-year Sandwich Diploma; Instrumentation also accepts B.Sc Physics + NCVT IM(CP))",
+      "Minimum 55% marks (50% for SC/ST)",
+      "6-month training before absorption in A6 Grade; rotating night shifts and physical fitness required"
+    ]
+  },
+  "qualification_text": "Full-time Engineering Diploma in Mechanical, Electrical or Instrumentation + 1-year BOAT training / Sandwich Diploma (55% marks)",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-02-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 700,
+    "OBC": 700,
+    "EWS": 700,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "Rs. 22,000/month stipend (6 mo training); Rs. 22,000-60,000 A6 Scale (~Rs. 49,080 gross)",
+  "selection": [
+    "Online Computer Based Test (Mumbai & Nagpur)",
+    "Document Scrutiny",
+    "Skill Test"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "apply_start": "2026-12-05",
+    "last_date": "2026-12-21",
+    "fee_last_date": "2026-12-21",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online through the IBPS registration link from www.rcfltd.com (HR -> Recruitment) before 21.12.2026 (5:00 PM).",
+    "Upload photograph, signature, left thumb impression, handwritten declaration and qualification documents."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/rcfvpjul26/",
+    "notification_pdf": "https://www.rcfltd.com/files/Revised%20Detailed%20Advertisement%2004%2012%202026(1).pdf",
+    "website": "https://www.rcfltd.com/hrrecruitment/recruitment-1"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for on-line registration of application by candidates 21.12.2026 at 5:00 pm",
+      "page": 25
+    },
+    "age": {
+      "quote": "For Unreserved Category – 30 years For SC/ST Category- 35 years For OBC Category- 33 years",
+      "page": 3
+    },
+    "fee": {
+      "quote": "Non - refundable application fee of Rs. 700/- (Rupees Seven Hundred only) plus Bank Charges and applicable taxes (GST) are required to be paid by General/EWS/OBC (NCL)",
+      "page": 10
+    }
+  },
+  "source_hash": "d0b7104824fcee5d866e7f3060c44e9e0acb930f882c3cb0c8d09068228d4faa",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "gssc-food-safety-veterinary-goa-2026",
+  "slug": "goa-ssc-food-safety-officer-and-veterinary-assistant-2026",
+  "title": "Food Safety Officer (5) & Veterinary Assistant (27) \u2014 Goa Govt",
+  "organization": "Goa Staff Selection Commission (GSSC)",
+  "source": "gssc",
+  "employer_type": "state",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "State PSC",
+    "Health"
+  ],
+  "states": [
+    "Goa"
+  ],
+  "vacancies": 32,
+  "qualification": {
+    "min_level": "12th",
+    "degrees": [],
+    "streams": [
+      "Food Technology",
+      "Dairy Technology",
+      "Biotechnology",
+      "Veterinary Science",
+      "Chemistry"
+    ],
+    "extra": [
+      "Food Safety Officer (05): Degree in Food/Dairy/Bio Tech/Veterinary/Biochemistry/Microbiology/Medicine or M.Sc. Chemistry",
+      "Veterinary Assistant (27): 12th (HSSC) or AICTE Diploma + Stock Assistant/Stockmen training certificate",
+      "Mandatory Konkani knowledge & 15-yr Goa domicile certificate + Goa Employment Exchange registration"
+    ]
+  },
+  "qualification_text": "12th/Diploma + Stockman cert (Vet Asst 27) OR Food/Bio/Vet/Medicine Degree / M.Sc Chem (FSO 5) + Konkani",
+  "age": {
+    "min": null,
+    "max": 45,
+    "as_on": "2027-01-05",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 3,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 400,
+    "OBC": 200,
+    "EWS": 200,
+    "SC": 100,
+    "ST": 100,
+    "PwBD": 0
+  },
+  "pay": "Pay Level 5 (Food Safety Officer) / Pay Level 4 (Veterinary Assistant)",
+  "selection": [
+    "Two-Tier CBT (CBT-I & CBT-II incl. Konkani)",
+    "Computer Proficiency Test (25 marks)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-15",
+    "last_date": "2027-01-05",
+    "fee_last_date": "2027-01-05",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via https://gssc.goa.gov.in under Advt. No. 6 of Year 2026 on or before 05/01/2027."
+  ],
+  "links": {
+    "apply": "https://gssc.goa.gov.in/",
+    "notification_pdf": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf",
+    "website": "https://gssc.goa.gov.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "5/01/2027.",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Level 4 and above of CCS Revised Pay Rules, 2016 400 100 200 Nil 200",
+      "page": 3
+    }
+  },
+  "source_hash": "f646e55183f841fc15e77caccb1b6c9348658b399e7fcde3c5d2362e7456a71c",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

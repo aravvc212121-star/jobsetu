@@ -1,0 +1,92 @@
+{
+  "id": "rcf-equipment-attendant-gr2-2026",
+  "slug": "rcf-equipment-attendant-grade-ii-2026",
+  "title": "Equipment Attendant Grade II (Grade A3)",
+  "organization": "Rashtriya Chemicals and Fertilizers Limited (RCF)",
+  "source": "rcf",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 16,
+  "qualification": {
+    "min_level": "10th",
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Valid Heavy Motor Vehicle (HMV) Driving Licence (learner licence not accepted)",
+      "Minimum 2 years experience of Driving Heavy Motor Vehicle",
+      "6/6 normal vision without colour or night blindness; heavy workload and rotating shifts"
+    ]
+  },
+  "qualification_text": "10th (SSC) Examination passed + valid Heavy Motor Vehicle (HMV) Driving Licence + 2 years HMV driving experience",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-02-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 700,
+    "OBC": 700,
+    "EWS": 700,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "Rs. 18,000-42,000 (Grade A3; ~Rs. 40,100/month gross)",
+  "selection": [
+    "Online Computer Based Test (Mumbai & Nagpur)",
+    "Document Scrutiny",
+    "Skill Test"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-04",
+    "apply_start": "2026-12-05",
+    "last_date": "2026-12-21",
+    "fee_last_date": "2026-12-21",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via IBPS portal linked from www.rcfltd.com -> HR -> Recruitment by 21.12.2026 (5:00 PM).",
+    "SC/ST/Female/PwBD/Ex-Serviceman candidates are exempted from the Rs. 700 application fee."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/rcfvpjul26/",
+    "notification_pdf": "https://www.rcfltd.com/files/Revised%20Detailed%20Advertisement%2004%2012%202026(1).pdf",
+    "website": "https://www.rcfltd.com/hrrecruitment/recruitment-1"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for on-line registration of application by candidates 21.12.2026 at 5:00 pm",
+      "page": 25
+    },
+    "qualification": {
+      "quote": "SSC Examination passed with valid Heavy Motor Vehicle Driving License.",
+      "page": 7
+    },
+    "fee": {
+      "quote": "SC/ST/Female category/PwBD/Ex-Serviceman candidates are NOT required to pay application fee.",
+      "page": 10
+    }
+  },
+  "source_hash": "d0b7104824fcee5d866e7f3060c44e9e0acb930f882c3cb0c8d09068228d4faa",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,814 @@
+{
+  "updated_at": "2026-12-18T05:04:05+05:30",
+  "notes": {
+    "policy": "Leads only. Every job published to data/jobs/ must be confirmed against its official recruiter domain & PDF.",
+    "ncs": "NCS job-listing requires browser JS execution; official section links collected.",
+    "employmentnews": "Home.aspx loads weekly issue tables dynamically / e-version paywall."
+  },
+  "counts": {
+    "freejobalert": 35,
+    "ncs": 14,
+    "employmentnews": 0
+  },
+  "leads": [
+    {
+      "lead_source": "freejobalert",
+      "post_date": "17/12/2026",
+      "organization": "Bank of Maharashtra",
+      "title": "Generalist Officer – 500 Posts",
+      "qualification_hint": "CA, ICWA",
+      "advt_no": "AX1/HRM/Generalist Officer/Phase II/2026-27",
+      "last_date_hint": "31-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/bank-of-maharashtra-generalist-officer-recruitment-2026-3090465",
+      "official_links": [
+        "https://ibpsreg.ibps.in/bomgeooct26/",
+        "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/471c85a7-7732-4b06-944f-ec13f34f0aff.pdf",
+        "https://bankofmaharashtra.bank.in/current-openings",
+        "https://bankofmaharashtra.bank.in/"
+      ],
+      "pdf_links": [
+        "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+        "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/471c85a7-7732-4b06-944f-ec13f34f0aff.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "16/12/2026",
+      "organization": "PSB",
+      "title": "Manager, Senior Manager and More – 171 Posts",
+      "qualification_hint": "B.Tech/B.E, LLB, Diploma, CA, CS, ICWA, LLM, M.Sc, M.E/M.Tech, MBA/PGDM, MCA, PGDBM, PGDBA, PGDM, ICSI",
+      "advt_no": "–",
+      "last_date_hint": "19-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/psb-recruitment-2026-manager-senior-manager-3086094",
+      "official_links": [
+        "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026121610175142730.pdf",
+        "https://ibpsreg.ibps.in/psbltoct26/",
+        "https://punjabandsind.bank.in/"
+      ],
+      "pdf_links": [
+        "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026113023010497554.pdf",
+        "https://punjabandsind.bank.in/system/uploads/recruitment/7932_2026121610175142730.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "16/12/2026",
+      "organization": "MiRB RSETI Kolasib",
+      "title": "Office Assistant – 1 Posts",
+      "qualification_hint": "B.Com, B.A, BSW",
+      "advt_no": "RSETI/2026-27/1381",
+      "last_date_hint": "31-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/mirb-rseti-kolasib-office-assistant-recruitment-2026-3090879",
+      "official_links": [
+        "https://mrb.bank.in/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "MCC Bank",
+      "title": "Junior Assistant, Senior Manager and More – 29 Posts",
+      "qualification_hint": "Graduate",
+      "advt_no": "–",
+      "last_date_hint": "28-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/mcc-bank-recruitment-2026-apply-offline-for-29-junior-assistant-senior-manager-and-more-posts-3090663",
+      "official_links": [
+        "https://www.mcc.bank.in/forms/recruitment-rules.pdf",
+        "https://www.mcc.bank.in/career",
+        "https://www.mcc.bank.in"
+      ],
+      "pdf_links": [
+        "https://www.mcc.bank.in/forms/recruitment-rules.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "APCOB",
+      "title": "Faculty – 2 Posts",
+      "qualification_hint": "Graduate, MBA/PGDM, Diploma",
+      "advt_no": "–",
+      "last_date_hint": "21-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/apcob-faculty-cooperative-training-institute-recruitment-2026-3090553",
+      "official_links": [
+        "https://www.apcob.bank.in",
+        "https://apcob.bank.in/wp-content/uploads/2026/12/Notification_CTI_APCOB-DCCBs_-14.12.2026.pdf"
+      ],
+      "pdf_links": [
+        "https://apcob.bank.in/wp-content/uploads/2026/12/Notification_CTI_APCOB-DCCBs_-14.12.2026.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "UCO Bank",
+      "title": "AI/ML Advisor, Cyber Security Advisor – 2 Posts",
+      "qualification_hint": "B.Tech/B.E, M.E/M.Tech, M.Sc, MCA, MS",
+      "advt_no": "HO/HRM/RECR/2026-27/COM-04",
+      "last_date_hint": "04-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/uco-bank-recruitment-2026-ai-ml-advisor-cyber-security-advisor-3090461",
+      "official_links": [
+        "https://uco.bank.in",
+        "https://www.uco.bank.in/documents/20120/1243995/Advertisement+AI-ML+&+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923"
+      ],
+      "pdf_links": [
+        "https://www.uco.bank.in/documents/20120/1243995/Advertisement+AI-ML+&+Cyber+Security+Advisor.pdf/333cccd3-ef46-e423-91f3-902535f6b30b?t=1797274336923"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "14/12/2026",
+      "organization": "Sainik Bank Satara",
+      "title": "Junior Officer – 43 Posts",
+      "qualification_hint": "Graduate",
+      "advt_no": "–",
+      "last_date_hint": "31-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/sainik-bank-satara-junior-officer-recruitment-2026-3090261",
+      "official_links": [
+        "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf",
+        "https://ibpsreg.ibps.in/crnssbloct26/",
+        "https://www.sainik.bank.in"
+      ],
+      "pdf_links": [
+        "https://www.sainik.bank.in/bank_career_resumes/Junior_Officer_Recruitment_Detalied__Website__Advertiesment.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "12/12/2026",
+      "organization": "Exim Bank",
+      "title": "Management Trainee & Manager – 120 Posts",
+      "qualification_hint": "Any Post Graduate, CA, MBA/PGDM, Member of ICAI",
+      "advt_no": "–",
+      "last_date_hint": "20-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/exim-bank-recruitment-2026-apply-online-for-120-management-trainee-and-manager-posts-3080153",
+      "official_links": [
+        "https://ibpsreg.ibps.in/iebmtmnov26/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "12/12/2026",
+      "organization": "RNSB",
+      "title": "Office Assistant (Trainee) – 1 Posts",
+      "qualification_hint": "Graduate",
+      "advt_no": "–",
+      "last_date_hint": "19-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/rnsb-office-assistant-trainee-recruitment-2026-3090030",
+      "official_links": [
+        "https://jobs.rnsb.bank.in/",
+        "https://jobs.rnsb.bank.in/CurrentOpening.aspx"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "10/12/2026",
+      "organization": "SBI",
+      "title": "Circle Defence Banking Advisor (CDBA), Circle Advisor (CAPF) – 2 Posts",
+      "qualification_hint": "Post Graduate",
+      "advt_no": "CRPD/SCO/2026-27/33",
+      "last_date_hint": "31-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/sbi-recruitment-2026-circle-defence-banking-advisor-and-circle-advisor-3089455",
+      "official_links": [
+        "https://sbi.bank.in/web/careers/current-openings",
+        "https://sbi.bank.in/web/careers",
+        "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090",
+        "https://sbi.bank.in"
+      ],
+      "pdf_links": [
+        "https://sbi.bank.in/documents/77530/57941334/ADV_CRPD_SCO_2026_27_33.pdf/4f1d2a03-0204-ed57-1ec6-ecc9730c0e6f?t=1796896090090"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "10/12/2026",
+      "organization": "SBI",
+      "title": "DGM (Incident Response) – 1 Posts",
+      "qualification_hint": "B.Tech/B.E, M.E/M.Tech, M.Sc, MCA",
+      "advt_no": "CRPD/SCO/2026-27/35",
+      "last_date_hint": "31-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/sbi-dgm-incident-response-recruitment-2026-3089384",
+      "official_links": [
+        "https://sbi.bank.in/web/careers/current-openings",
+        "https://sbi.bank.in/web/careers",
+        "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+        "https://sbi.bank.in"
+      ],
+      "pdf_links": [
+        "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "09/12/2026",
+      "organization": "IPPB",
+      "title": "Cyber Security Expert – 7 Posts",
+      "qualification_hint": "B.Sc, B.Tech/B.E, M.Sc, M.E/M.Tech",
+      "advt_no": "IPPB/CO/HR/RECT/2026-27/02",
+      "last_date_hint": "25-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/ippb-cyber-security-expert-recruitment-2026-3087984",
+      "official_links": [
+        "https://ippbonline.bank.in",
+        "https://ibpsreg.ibps.in/ippbcsenov26/",
+        "https://ippbonline.bank.in/documents/20133/133019/1796453898725.pdf"
+      ],
+      "pdf_links": [
+        "https://ippbonline.bank.in/documents/20133/133019/1796453898725.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "08/12/2026",
+      "organization": "BOB",
+      "title": "Deputy Manager, Assistant Vice President and More – 138 Posts",
+      "qualification_hint": "B.Tech/B.E, M.Com, M.Sc, M.E/M.Tech, MCA, PGDCA",
+      "advt_no": "BOB/HRM/REC/ADVT/2026/21",
+      "last_date_hint": "28-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-deputy-manager-assistant-vice-president-3088536",
+      "official_links": [
+        "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+        "https://www.bankofbaroda.in/Career.htm",
+        "https://www.bankofbaroda.bank.in"
+      ],
+      "pdf_links": [
+        "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "08/12/2026",
+      "organization": "BOB",
+      "title": "Manager AI Engineer, Company Secretariat Officer – 105 Posts",
+      "qualification_hint": "B.Tech/B.E, CS, Diploma, ICSI, ICWA, LLB, MCA, M.E/M.Tech, PG Diploma",
+      "advt_no": "BOB/HRM/REC/ADVT/2026/22",
+      "last_date_hint": "28-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/bob-recruitment-2026-ai-engineer-company-secretariat-officer-3088530",
+      "official_links": [
+        "https://www.bankofbaroda.bank.in",
+        "https://www.bankofbaroda.bank.in/Career.htm",
+        "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf"
+      ],
+      "pdf_links": [
+        "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "04/12/2026",
+      "organization": "NaBFID",
+      "title": "Chief Executive Officer (CEO) – FME – 1 Posts",
+      "qualification_hint": "CA, Diploma, MBA/PGDM",
+      "advt_no": "NaBFID/REC/FME/2026-27/02",
+      "last_date_hint": "26-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/nabfid-chief-executive-officer-ceo-fme-recruitment-2026-3087678",
+      "official_links": [],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "04/12/2026",
+      "organization": "RBI",
+      "title": "Grade A Officer – 40 Posts",
+      "qualification_hint": "Any Graduate",
+      "advt_no": "RBISB/BA/03/2026-27",
+      "last_date_hint": "24-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/rbi-grade-a-recruitment-notification-2026-3086126",
+      "official_links": [
+        "https://ibpsreg.ibps.in/rbiocsgaug26/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "03/12/2026",
+      "organization": "UCO Bank",
+      "title": "Chief Risk Officer – 1 Posts",
+      "qualification_hint": "Graduate",
+      "advt_no": "HO/HRM/RECR/2026-27/COM-03",
+      "last_date_hint": "24-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/uco-bank-chief-risk-officer-cro-recruitment-2026-3087003",
+      "official_links": [
+        "https://uco.bank.in",
+        "https://www.uco.bank.in/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827"
+      ],
+      "pdf_links": [
+        "https://www.uco.bank.in/documents/20120/1431577/Advertisement+Chief+Risk+Officer+%28CRO%29+dated+03.12.2026.pdf/f7dfd1d5-3746-5d5b-7462-e11b37d18047?t=1796225452827"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "02/12/2026",
+      "organization": "Nagpur DCC Bank",
+      "title": "Chief Executive Officer – 1 Posts",
+      "qualification_hint": "Graduate, CA",
+      "advt_no": "–",
+      "last_date_hint": "19-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/nagpur-dcc-bank-chief-executive-officer-recruitment-2026-3086818",
+      "official_links": [
+        "https://www.nagpurdcc.bank.in",
+        "https://nagpurdcc.bank.in/assets/download/Appointment.pdf"
+      ],
+      "pdf_links": [
+        "https://nagpurdcc.bank.in/assets/download/Appointment.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "02/12/2026",
+      "organization": "RGB",
+      "title": "Civil Engineer – 1 Posts",
+      "qualification_hint": "B.Tech/B.E",
+      "advt_no": "RGB/HO/PE/02/2026-27",
+      "last_date_hint": "23-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/rgb-civil-engineer-consultant-recruitment-2026-3086820",
+      "official_links": [
+        "https://www.rgb.bank.in/tender",
+        "https://eprocure.gov.in/epublish/app",
+        "https://rgb.bank.in/Documents/20261202_120105am.pdf",
+        "https://www.rgb.bank.in"
+      ],
+      "pdf_links": [
+        "https://rgb.bank.in/Documents/20261202_120105am.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "01/12/2026",
+      "organization": "Union Bank of India",
+      "title": "Chief Risk Officer – 1 Posts",
+      "qualification_hint": "Graduate",
+      "advt_no": "–",
+      "last_date_hint": "21-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/union-bank-of-india-chief-risk-officer-cro-recruitment-2026-3086104",
+      "official_links": [
+        "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf"
+      ],
+      "pdf_links": [
+        "https://www.unionbankofindia.bank.in/pdf/CRO-Notification-nov-26.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "30/11/2026",
+      "organization": "CBI-SUAPS",
+      "title": "Faculty, Office Assistant – 3 Posts",
+      "qualification_hint": "B.Com, B.A, BSW",
+      "advt_no": "–",
+      "last_date_hint": "21-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/cbi-suaps-recruitment-2026-office-assistant-faculty-3086058",
+      "official_links": [
+        "https://centralbank.bank.in/",
+        "https://centralbank.bank.in/sites/default/files/APPLICATION.zip"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "30/11/2026",
+      "organization": "SBI",
+      "title": "Rajbhasha Adhikari – 21 Posts",
+      "qualification_hint": "Any Masters Degree",
+      "advt_no": "CRPD/SCO/2026-27/32",
+      "last_date_hint": "20-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/sbi-rajbhasha-adhikari-recruitment-2026-3085826",
+      "official_links": [
+        "https://sbi.bank.in/web/careers/current-openings",
+        "https://sbi.bank.in/careers/current-openings",
+        "https://ibpsreg.ibps.in/sbirajmoct26/",
+        "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+        "https://sbi.bank.in"
+      ],
+      "pdf_links": [
+        "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "03/06/2026",
+      "organization": "BOBCAPS",
+      "title": "Business Development Manager",
+      "qualification_hint": "12TH",
+      "advt_no": "–",
+      "last_date_hint": "31-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/bobcaps-business-development-manager-recruitment-2026-apply-online-3052484",
+      "official_links": [],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "17/12/2026",
+      "organization": "UPSC",
+      "title": "Deputy Superintendent of Police in CBI – 14 Posts",
+      "qualification_hint": "Other",
+      "advt_no": "F. No. 15/01/2026-E.I(B)",
+      "last_date_hint": "05-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/upsc-deputy-superintendent-of-police-in-cbi-recruitment-2026-3091335",
+      "official_links": [
+        "https://upsconline.nic.in",
+        "https://www.upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf",
+        "https://www.upsc.gov.in/active-examinations/cbi-dsp-ldce-3/",
+        "https://egazette.gov.in/",
+        "https://upsc.gov.in/"
+      ],
+      "pdf_links": [
+        "https://www.upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "11/12/2026",
+      "organization": "UPSC",
+      "title": "Assistant Legislative Counsel (Grade IV of Indian Legal Service) – 8 Posts",
+      "qualification_hint": "Post Graduate",
+      "advt_no": "15/2026",
+      "last_date_hint": "01-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/upsc-assistant-legislative-counsel-grade-iv-of-indian-recruitment-2026-3089870",
+      "official_links": [
+        "https://upsconline.nic.in",
+        "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf"
+      ],
+      "pdf_links": [
+        "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "02/12/2026",
+      "organization": "UPSC",
+      "title": "National Defence Academy, Naval Academy Examination-I and More – 394 Posts",
+      "qualification_hint": "12TH",
+      "advt_no": "03/2027 NDA-I",
+      "last_date_hint": "22-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/upsc-nda-na-i-2027-notification-3086939",
+      "official_links": [
+        "https://upsc.gov.in/",
+        "https://upsconline.nic.in/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "02/12/2026",
+      "organization": "UPSC",
+      "title": "Combined Defence Services Examination (I), 2027 – 451 Posts",
+      "qualification_hint": "Graduate, B.Sc, B.Tech/B.E",
+      "advt_no": "4/2027-CDS-I",
+      "last_date_hint": "22-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/upsc-cds-1-2027-notification-3086932",
+      "official_links": [
+        "https://www.upsc.gov.in/",
+        "https://upsconline.nic.in/",
+        "https://www.upsc.gov.in/exam-notification/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "02/12/2026",
+      "organization": "UPSC",
+      "title": "Specialist – 8 Posts",
+      "qualification_hint": "DNB, M.Phil/Ph.D, M.Sc, MS/MD",
+      "advt_no": "14/2026",
+      "last_date_hint": "18-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/upsc-specialist-recruitment-2026-3086608",
+      "official_links": [
+        "https://upsconline.nic.in/",
+        "https://www.upsc.gov.in/",
+        "https://www.upsc.gov.in/advertisements/",
+        "https://upsc.gov.in/recruitment/recruitment-performas"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "GSSC",
+      "title": "Food Safety Officer, Veterinary Assistant – 32 Posts",
+      "qualification_hint": "12TH, Post Graduate, Diploma",
+      "advt_no": "6 of year 2026",
+      "last_date_hint": "05-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/gssc-recruitment-2026-veterinary-assistant-food-safety-officer-3090646",
+      "official_links": [
+        "https://gssc.goa.gov.in",
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf"
+      ],
+      "pdf_links": [
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-6-year-2026-dated-15-12-2026.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "GSSC",
+      "title": "Light Vehicle Driver – 52 Posts",
+      "qualification_hint": "10TH, ITI",
+      "advt_no": "05 of 2026",
+      "last_date_hint": "04-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/gssc-light-vehicle-driver-recruitment-2026-3090457",
+      "official_links": [
+        "https://cbes.goa.gov.in/profile_candidate?mode=register",
+        "https://cbes.goa.gov.in/advertisement?id=8cb2ac42b55c54fa22fe5f3223002675",
+        "https://cbes.goa.gov.in"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "15/12/2026",
+      "organization": "Goa SSC",
+      "title": "MTS, Driver and More – 676 Posts",
+      "qualification_hint": "10TH, ITI, Diploma",
+      "advt_no": "5 of Year 2026",
+      "last_date_hint": "04-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/goa-ssc-group-c-recruitment-2026-3090472",
+      "official_links": [
+        "https://gssc.goa.gov.in/",
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+        "https://cbes.goa.gov.in/",
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/brief-advt-no-5-year-2026-dated-14-12-2026.pdf",
+        "https://www.gssc.goa.gov.in/recruitment/candidates/advertisements/"
+      ],
+      "pdf_links": [
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+        "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/brief-advt-no-5-year-2026-dated-14-12-2026.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "08/12/2026",
+      "organization": "SSC",
+      "title": "Stenographers Grade C – 320 Posts",
+      "qualification_hint": "Any Graduate",
+      "advt_no": "4/12/2026-CONF-5",
+      "last_date_hint": "22-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/ssc-grade-c-stenographer-ldce-recruitment-2026-3081916",
+      "official_links": [
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "https://ssc.gov.in/",
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf",
+        "https://sscnr.nic.in/"
+      ],
+      "pdf_links": [
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Corrigendum_English_04122026.pdf",
+        "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "17/12/2026",
+      "organization": "Indian Navy",
+      "title": "10+2 B.Tech Cadet Entry – 60 Posts",
+      "qualification_hint": "12TH",
+      "advt_no": "–",
+      "last_date_hint": "11-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/indian-navy-10-2-b-tech-cadet-entry-recruitment-2026-27-3090171",
+      "official_links": [
+        "https://www.joinindiannavy.gov.in/",
+        "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
+      ],
+      "pdf_links": [
+        "https://www.joinindiannavy.gov.in/files/10+2_B.Tech_Jul_27_Notification.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "17/12/2026",
+      "organization": "RRC ER",
+      "title": "Fitter, Electrician and More – 3304 Posts",
+      "qualification_hint": "ITI",
+      "advt_no": "RRC/ER/Act Apprentices/2026-27",
+      "last_date_hint": "21-01-2027",
+      "lead_url": "https://www.freejobalert.com/articles/rrc-er-recruitment-2026-fitter-electrician-carpenter-3090654",
+      "official_links": [
+        "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+        "https://www.rrcer.org"
+      ],
+      "pdf_links": [
+        "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf"
+      ]
+    },
+    {
+      "lead_source": "freejobalert",
+      "post_date": "17/12/2026",
+      "organization": "ITPO",
+      "title": "Junior Steno, Assistant and More – 46 Posts",
+      "qualification_hint": "Diploma, B.Tech/B.E, Any Graduate",
+      "advt_no": "F.No.4-ITPO(3)/E-I/2026",
+      "last_date_hint": "29-12-2026",
+      "lead_url": "https://www.freejobalert.com/articles/itpo-recruitment-2026-apply-online-for-46-junior-steno-assistant-and-more-posts-3074441",
+      "official_links": [
+        "https://www.itpo.gov.in/"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Registration Flowchart",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf",
+      "official_links": [
+        "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf"
+      ],
+      "pdf_links": [
+        "https://ncs.gov.in/assets/pdf/Jobseeker registration flowchart 1.pdf"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Jobs in Government sector",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/job-listing?isGovernmentJob=true",
+      "official_links": [
+        "https://ncs.gov.in/job-listing?isGovernmentJob=true"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Training Document",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551484415.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A13%3A04Z&se=2028-08-12T16%3A18%3A04Z&sr=b&sp=r&sig=J6d35Ykkg%2FeUOZf0PfJoDniyrL1B8z5ZUIctdiE5UXc%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551484415.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A13%3A04Z&se=2028-08-12T16%3A18%3A04Z&sr=b&sp=r&sig=J6d35Ykkg%2FeUOZf0PfJoDniyrL1B8z5ZUIctdiE5UXc%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Blacklisted Entities",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551955970.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A20%3A56Z&se=2028-08-12T16%3A25%3A56Z&sr=b&sp=r&sig=xxmfZ2IWn8GaGFjPWXNVCRTlfR65Q1F9Lgy69b8wV6w%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551955970.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A20%3A56Z&se=2028-08-12T16%3A25%3A56Z&sr=b&sp=r&sig=xxmfZ2IWn8GaGFjPWXNVCRTlfR65Q1F9Lgy69b8wV6w%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Employer Registration Flowchart",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf",
+      "official_links": [
+        "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf"
+      ],
+      "pdf_links": [
+        "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Government Employer Registration Flowchart",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf",
+      "official_links": [
+        "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf"
+      ],
+      "pdf_links": [
+        "https://ncs.gov.in/assets/pdf/Employer registration flowchart 1.pdf"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Indian Staffing Federation (ISF Registration Flow)",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf",
+      "official_links": [
+        "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf"
+      ],
+      "pdf_links": [
+        "https://ncs.gov.in/assets/pdf/Indian Staffing Federation (ISF Registration Flow).pdf"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Blacklisted Entities",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551955970.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A20%3A56Z&se=2028-08-12T16%3A25%3A56Z&sr=b&sp=r&sig=xxmfZ2IWn8GaGFjPWXNVCRTlfR65Q1F9Lgy69b8wV6w%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551955970.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A20%3A56Z&se=2028-08-12T16%3A25%3A56Z&sr=b&sp=r&sig=xxmfZ2IWn8GaGFjPWXNVCRTlfR65Q1F9Lgy69b8wV6w%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Government Portals",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/devPortalList",
+      "official_links": [
+        "https://ncs.gov.in/devPortalList"
+      ],
+      "pdf_links": []
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "List of Model Career Center",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A19%3A41Z&se=2028-08-12T16%3A24%3A41Z&sr=b&sp=r&sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A19%3A41Z&se=2028-08-12T16%3A24%3A41Z&sr=b&sp=r&sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "NCS Newsletter",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1788784512907.pdf?sv=2023-11-03&spr=https&st=2026-09-07T12%3A30%3A12Z&se=2028-09-07T12%3A35%3A12Z&sr=b&sp=r&sig=IQgb0vVcnu6hhrXri7X772GmfAy2THrOSZV053NQ7D8%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1788784512907.pdf?sv=2023-11-03&spr=https&st=2026-09-07T12%3A30%3A12Z&se=2028-09-07T12%3A35%3A12Z&sr=b&sp=r&sig=IQgb0vVcnu6hhrXri7X772GmfAy2THrOSZV053NQ7D8%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "List of Model Career Centers",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A19%3A41Z&se=2028-08-12T16%3A24%3A41Z&sr=b&sp=r&sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A19%3A41Z&se=2028-08-12T16%3A24%3A41Z&sr=b&sp=r&sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "List Of Employment Exchange",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551617657.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A15%3A17Z&se=2028-08-12T16%3A20%3A17Z&sr=b&sp=r&sig=G%2FY64KuWJ7omAX%2FO5dSUYceIgR7afPaR3j%2FuQQcnr7A%3D",
+      "official_links": [],
+      "pdf_links": [
+        "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551617657.pdf?sv=2023-11-03&spr=https&st=2026-08-12T16%3A15%3A17Z&se=2028-08-12T16%3A20%3A17Z&sr=b&sp=r&sig=G%2FY64KuWJ7omAX%2FO5dSUYceIgR7afPaR3j%2FuQQcnr7A%3D"
+      ]
+    },
+    {
+      "lead_source": "ncs",
+      "post_date": null,
+      "organization": "National Career Service (NCS)",
+      "title": "Government Jobs",
+      "qualification_hint": null,
+      "advt_no": null,
+      "last_date_hint": null,
+      "lead_url": "https://ncs.gov.in/job-listing?isGovernmentJob=true",
+      "official_links": [
+        "https://ncs.gov.in/job-listing?isGovernmentJob=true"
+      ],
+      "pdf_links": []
+    }
+  ]
+}

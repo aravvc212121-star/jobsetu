@@ -1,0 +1,93 @@
+{
+  "id": "upsc-assistant-legislative-counsel-2026",
+  "slug": "upsc-assistant-legislative-counsel-indian-legal-service-2026",
+  "title": "Assistant Legislative Counsel (Grade IV, Indian Legal Service \u2014 Advt 15/2026)",
+  "organization": "Union Public Service Commission (UPSC)",
+  "source": "upsc",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "UPSC"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 8,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "LLB"
+    ],
+    "streams": [
+      "Law"
+    ],
+    "extra": [
+      "Degree in Law (LLB) + 7 years State Judicial Service / Legal Dept / Central Govt Legal Affairs experience / practicing advocate (7 yrs; 5 yrs High Court attorney), OR Master's Degree in Law (LLM) + 5 years teaching/research experience",
+      "Legislative drafting experience desirable; re-advertised (cancelled Advt 12/2026 applicants must apply afresh)"
+    ]
+  },
+  "qualification_text": "LLB + 7 yrs Judicial/Legal/Advocate experience OR LLM + 5 yrs teaching/research experience",
+  "age": {
+    "min": null,
+    "max": 40,
+    "as_on": "2027-01-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 25,
+    "EWS": 25,
+    "OBC": 25,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "7th CPC Level-11 (Group 'A' Gazetted, New Delhi HQ)",
+  "selection": [
+    "Shortlisting / Recruitment Test (if held)",
+    "Interview (100 marks; min UR 50, OBC 45, SC/ST/PH 40)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-11",
+    "apply_start": "2026-12-11",
+    "last_date": "2027-01-01",
+    "fee_last_date": "2027-01-01",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via https://upsconline.nic.in under Advt. No. 15/2026 before 18:00 Hrs on 01-01-2027."
+  ],
+  "links": {
+    "apply": "https://upsconline.nic.in/",
+    "notification_pdf": "https://www.upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf",
+    "website": "https://www.upsc.gov.in/advertisements/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The closing date for submission of online recruitment application through website is 1800 Hrs on 01-01-2027.",
+      "page": 14
+    },
+    "age": {
+      "quote": "AGE: 40 years for UR/EWS, 43 years for OBC and 45 years for SC. The age is further relaxable upto 10 years for PwBD.",
+      "page": 2
+    },
+    "fee": {
+      "quote": "required to pay a fee of Rs. 25/-",
+      "page": 14
+    }
+  },
+  "source_hash": "eeed3b1c11231f95f92ef4619f76761840860491fa7ed82f4e9118c0d44782ab",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

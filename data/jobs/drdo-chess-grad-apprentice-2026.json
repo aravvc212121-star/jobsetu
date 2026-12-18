@@ -1,0 +1,74 @@
+{
+  "id": "drdo-chess-grad-apprentice-2026",
+  "slug": "drdo-chess-hyderabad-graduate-apprentice-2026",
+  "title": "Graduate Engineer Apprentice \u2014 DRDO CHESS, Hyderabad",
+  "organization": "DRDO (CHESS Hyderabad)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "apprentice",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 10,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Computer Science",
+      "Electronics",
+      "Mechanical",
+      "Chemical"
+    ],
+    "extra": [
+      "Passed regular B.E./B.Tech in CS/IT (02), ECE/EEE/Instr (03), Mech/Mechatronics (03), or Chemical (02) during 2022-2026 only",
+      "Mandatory registration on NATS 2.0 (nats.education.gov.in); offline application via speed post only (PG holders ineligible)"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech (CS, ECE/EEE, Mechanical, Chemical) passed 2022-2026 + NATS 2.0 registration",
+  "age": {
+    "min": null,
+    "max": null,
+    "as_on": null,
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 12,300/month stipend (12 months)",
+  "selection": [
+    "Merit list based on percentage of marks in qualifying degree"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-10",
+    "apply_start": "2026-12-10",
+    "last_date": "2026-12-31",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register on NATS 2.0 (https://nats.education.gov.in), download Annexure-A from drdo.gov.in, and send typed form + documents via Speed Post only to Director, CHESS, RCI Campus, Hyderabad-500069."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/chess-hyderabad-invite-applications-engagement-diploma-and-graduate-engineers",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtCHESS10122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for the receipt of application: 21 days from the date of advertisement in Employment News.",
+      "page": 2
+    }
+  },
+  "source_hash": "68f300c6bd689ec85b2cd999f01567205c4015972f977c3226e8b77bd8e62013",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

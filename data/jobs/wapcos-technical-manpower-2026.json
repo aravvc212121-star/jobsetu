@@ -1,0 +1,86 @@
+{
+  "id": "wapcos-technical-manpower-2026",
+  "slug": "wapcos-engineers-supervisors-experts-tpi-rdss-2026",
+  "title": "Technical Manpower \u2014 Field Engineers, Supervisors & Project Experts (TPI & RDSS)",
+  "organization": "WAPCOS Limited",
+  "source": "wapcos",
+  "employer_type": "psu",
+  "psu_category": "miniratna-1",
+  "job_type": "contract",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 184,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Civil",
+      "Electrical",
+      "Mechanical",
+      "Electronics",
+      "Computer Science",
+      "IT",
+      "Finance"
+    ],
+    "extra": [
+      "Covers 184 posts across UP, Chhattisgarh, Haryana, Gujarat, AP & Puducherry, MP, Ladakh, Nagaland and Arunachal Pradesh",
+      "Diploma holders qualify for Field/Site Supervisors (2-5 yrs exp); B.E./B.Tech / CA / MBA qualify for Engineers & Domain Experts (3-18 yrs exp)",
+      "Purely temporary contract initially for 1 year (extendable yearly)"
+    ]
+  },
+  "qualification_text": "Engineering Diploma (Supervisors), B.E./B.Tech (Engineers/Experts), or CA/ICWA/MBA Finance + 2-18 yrs experience",
+  "age": {
+    "min": null,
+    "max": 58,
+    "as_on": "2026-12-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Consolidated fixed project-based contract remuneration",
+  "selection": [
+    "Shortlisting",
+    "Interview / Interaction (Notified via Email / Website)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "apply_start": "2026-12-14",
+    "last_date": "2027-01-03",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register on the WAPCOS REP portal (rep.wapcos.co.in/careers/) using email & mobile number.",
+    "Select your specific post code under Advt. WAPCOS/HR/TPI & RDSS/TECH/2026/, upload mark sheets & experience proofs, and submit by 03 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://rep.wapcos.co.in/careers/WAPCOS/HR/TPI%20&%20RDSS/TECH/2026/",
+    "notification_pdf": "https://rep.wapcos.co.in/careers/documents/a88b6e35-897f-4511-b860-34613a91891f/download/",
+    "website": "https://rep.wapcos.co.in/careers/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "(21 days from date of advertisement)",
+      "page": 9
+    },
+    "age": {
+      "quote": "Age and Experience shall be counted as on 01.12.2026.",
+      "page": 10
+    },
+    "vacancies": {
+      "quote": "WAPCOS intends to engage 184 Engineers (Civil, Electrical and Mechanical disciplines)",
+      "page": 1
+    }
+  },
+  "source_hash": "9720d9694b0cd0394eedd28bd1e27bc760e571ca7ef753f70f071fffaa64688f",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

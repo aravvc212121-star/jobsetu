@@ -1,0 +1,97 @@
+{
+  "id": "sbi-rajbhasha-adhikari-2026",
+  "slug": "sbi-rajbhasha-adhikari-jmgs-i-2026",
+  "title": "Specialist Cadre Officer — Rajbhasha Adhikari (JMGS-I)",
+  "organization": "State Bank of India",
+  "source": "sbi",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 21,
+  "qualification": {
+    "min_level": "postgraduate",
+    "degrees": [],
+    "streams": [
+      "Hindi",
+      "English"
+    ],
+    "extra": [
+      "Hindi/English as compulsory or elective subject or medium at Bachelor's degree level",
+      "Minimum 1 year full-time post-qualification work experience in English-Hindi translation (Govt/PSU/BFSI)"
+    ]
+  },
+  "qualification_text": "Master's degree in Hindi with English at degree level (or English with Hindi, or any subject with Hindi & English) + 1 year translation experience",
+  "age": {
+    "min": 23,
+    "max": 32,
+    "as_on": "2026-10-31",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {
+    "General": 750,
+    "OBC": 750,
+    "EWS": 750,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0
+  },
+  "pay": "Rs. 48480-2000/7-62480-2340/2-67160-2680/7-85920 (JMGS-I Regular)",
+  "selection": [
+    "Online Written Test (Objective & Descriptive)",
+    "Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-30",
+    "apply_start": "2026-11-30",
+    "last_date": "2026-12-20",
+    "fee_last_date": "2026-12-20",
+    "exams": [
+      {
+        "name": "Online Written Test",
+        "when": "January 2027 (tentative)"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Register online through the link on SBI Careers (sbi.bank.in/web/careers/current-openings) / IBPS portal on or before 20.12.2026.",
+    "Upload photograph, signature, left-hand thumb impression, handwritten declaration, biodata, resume, educational and translation experience PDFs.",
+    "Pay Rs. 750 application fee (General/EWS/OBC) online via Debit/Credit Card, Internet Banking, or UPI; SC/ST/PwBD candidates are exempted."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/sbirajmoct26/",
+    "notification_pdf": "https://sbi.bank.in/documents/77530/57941334/30112026_Detail_+ADV_CRPD_SCO_2026_27_32.pdf/d805baf5-13d7-3374-429c-f72596f259b1?t=1796019459598",
+    "website": "https://sbi.bank.in/web/careers/current-openings"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "ONLINE REGISTRATION OF APPLICATION & PAYMENT OF FEES: FROM 30.11.2026 TO 20.12.2026",
+      "page": 2
+    },
+    "age": {
+      "quote": "Minimum: 23 Maximum:32",
+      "page": 4
+    },
+    "qualification": {
+      "quote": "Master’s degree of a recognized university in Hindi with English as a compulsory or elective subject",
+      "page": 2
+    },
+    "fee": {
+      "quote": "750/- ( Seven Hundred Fifty only) for General/EWS/OBC candidates and no fees/intimation charges for SC/ ST /PwBD candidates",
+      "page": 9
+    }
+  },
+  "source_hash": "ff96db2aa4215a13457f6e177d42664f6e2ec69dc6846fb2dc0fa8a9a2b2d112",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,82 @@
+{
+  "id": "drdo-hemrl-paid-internship-2026",
+  "slug": "drdo-hemrl-pune-paid-internship-ug-pg-2026",
+  "title": "Paid Internship (Final-Year Engineering / Science UG & PG Students) \u2014 DRDO HEMRL, Pune",
+  "organization": "DRDO (HEMRL Pune)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 40,
+  "qualification": {
+    "min_level": "12th",
+    "degrees": [],
+    "streams": [
+      "Chemical Engineering",
+      "Mechanical Engineering",
+      "Chemistry",
+      "Physics",
+      "Aerospace",
+      "Electrical",
+      "ECE",
+      "Computer Science"
+    ],
+    "extra": [
+      "For final-year full-time pursuing UG/PG Engineering (7th/8th sem B.Tech or M.E./M.Tech) or PG Science (Physics/Chemistry) students",
+      "Academic track record >= 70% marks or >= 7.5 CGPA; Principal/Director referral letter mandatory; send by Speed Post to HEMRL Pune"
+    ]
+  },
+  "qualification_text": "Pursuing final-year B.E./B.Tech, M.E./M.Tech or M.Sc (Physics/Chemistry) with >= 70% / 7.5 CGPA",
+  "age": {
+    "min": null,
+    "max": 28,
+    "as_on": "2026-12-27",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 5,000/month stipend (06 months; paid in 2 installments after 3 & 6 months)",
+  "selection": [
+    "Academic Merit Screening (CGPA/Percentage)",
+    "Intimation to selected students on 15 Jan 2027"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-17",
+    "apply_start": "2026-12-17",
+    "last_date": "2026-12-27",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Fill the Paid Internship application form in the HEMRL PDF along with Principal/Director referral letter, marksheets, and Aadhaar copy.",
+    "Send by Speed Post to 'The Director HEMRL, Sutarwadi, Pune - 411021 (Kind Attn: HRD Division)' to reach by 27 Dec 2026."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/hemrl-pune-invites-application-paid-internships-pursuing-engineering-science",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtHEMRL17122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "10 Days from the date of Advertisement",
+      "page": 4
+    },
+    "age": {
+      "quote": "Below 28 Years",
+      "page": 3
+    }
+  },
+  "source_hash": "c261440a955a4037557d0175741a9461598289c31b2fc85bed07846173564c38",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

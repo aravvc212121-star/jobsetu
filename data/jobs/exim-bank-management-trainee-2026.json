@@ -1,0 +1,104 @@
+{
+  "id": "exim-bank-management-trainee-2026",
+  "slug": "india-exim-bank-management-trainee-2026",
+  "title": "Management Trainee (Banking Operations, Digital Tech, Cyber Security, Legal, HRM, Admin & Corp Comm)",
+  "organization": "Export-Import Bank of India (India Exim Bank)",
+  "source": "eximbank",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 90,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E.",
+      "LLB"
+    ],
+    "streams": [
+      "Finance",
+      "Computer Science",
+      "Information Technology",
+      "Electronics & Communication",
+      "Law",
+      "HR"
+    ],
+    "extra": [
+      "Minimum 60% marks required; B.E./B.Tech/MCA/M.Tech for Digital Tech & Cyber Security; LLB for Legal; MBA/PGDBA/CA/CMA for Banking Ops/Risk/Audit/Compliance/HRM",
+      "1-year training period with Rs. 65,000/month stipend + Rs. 3 lakh service bond upon absorption"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech/MCA (for Digital Tech/Cyber Security), LLB (for Legal), or 60% Graduation + MBA/CA/CMA/PG (for Finance, Audit, Compliance, HRM, Corp Comm)",
+  "age": {
+    "min": 21,
+    "max": 28,
+    "as_on": "2026-11-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 600,
+    "OBC": 600,
+    "SC": 100,
+    "ST": 100,
+    "PwBD": 100,
+    "EWS": 100,
+    "Female": 100
+  },
+  "pay": "Rs. 65,000/month stipend; Rs. 48,480-85,920 (JM-I, ~Rs. 25 lakh CTC on absorption)",
+  "selection": [
+    "Written Test (Descriptive)",
+    "Personal Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-27",
+    "apply_start": "2026-11-27",
+    "last_date": "2026-12-20",
+    "fee_last_date": "2026-12-20",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online through IBPS Registration portal (ibpsreg.ibps.in/iebmtmnov26/) by the extended deadline of 20 December 2026 (Addendum 3).",
+    "Candidates can apply for only one post under Advt No. HRM/MT/M/2026-27/05."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/iebmtmnov26/",
+    "notification_pdf": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+    "website": "https://www.eximbankindia.in/careers"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The last date for submission of online application has been extended to December 20, 2026",
+      "page": 1
+    },
+    "vacancies": {
+      "quote": "Management Trainee (MT) 40 07 09 25 9 03 90",
+      "page": 2
+    },
+    "age": {
+      "quote": "Not below 21 years and not above 28 years as on November 01, 2026",
+      "page": 13
+    },
+    "fee": {
+      "quote": "Application fees and intimation charges (Non-refundable) are ₹ 600/- for General and OBC candidates and ₹ 100/- (Intimation charges) for SC/ST/ PwBD /EWS and Female candidates",
+      "page": 15
+    }
+  },
+  "source_hash": "7c04edff4484f88654fc751e77b33f1b3c0cb90bac6420c81d2967c9ea4abc04",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

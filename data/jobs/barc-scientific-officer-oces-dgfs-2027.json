@@ -1,0 +1,111 @@
+{
+  "id": "barc-scientific-officer-oces-dgfs-2027",
+  "slug": "barc-scientific-officer-oces-dgfs-2027",
+  "title": "Scientific Officer (Group-A) \u2014 OCES-2027 & DGFS-2027",
+  "organization": "Bhabha Atomic Research Centre (BARC / Dept. of Atomic Energy)",
+  "source": "barc",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": null,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Mechanical",
+      "Chemical",
+      "Metallurgy",
+      "Civil",
+      "Electrical",
+      "Electronics",
+      "Instrumentation",
+      "Computer Science",
+      "Physics",
+      "Chemistry",
+      "Biosciences",
+      "Geology"
+    ],
+    "extra": [
+      "B.E./B.Tech (min 60%) for Engineering disciplines OR M.Sc./Integrated M.Sc. (min 60%) for Physics/Chemistry/Biosciences/Geology",
+      "Screening via EITHER BARC Online Screening Exam (CBT on 13-14 Mar 2027) OR valid GATE-2025 / 2026 / 2027 Score",
+      "2026-27 final-year graduating students awaiting results may also apply"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech (60% marks) or M.Sc. in Physics/Chemistry/Biosciences/Geology (60%); CBT or GATE 2025-2027",
+  "age": {
+    "min": 18,
+    "max": 26,
+    "as_on": "2027-08-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "fee": {
+    "General": 500,
+    "OBC": 500,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "Rs. 74,000/month training stipend + Rs. 30,000 book allowance; Group-A Scientific Officer on absorption",
+  "selection": [
+    "Online Screening Exam (13-14 Mar 2027) OR GATE-2025/26/27 Score",
+    "Selection Interview (May-Jun 2027)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-18",
+    "last_date": "2027-01-12",
+    "fee_last_date": "2027-01-12",
+    "exams": [
+      {
+        "name": "Online Screening CBT",
+        "when": "13 & 14 Mar 2027"
+      },
+      {
+        "name": "Selection Interviews",
+        "when": "11 May - 11 Jun 2027"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Visit https://www.barcocesexam.in from 18 Dec 2026 onwards and complete registration before 12 Jan 2027.",
+    "Choose CBT screening test and/or upload GATE-2025/2026/2027 score (upload window for GATE-2027: 26-31 Mar 2027)."
+  ],
+  "links": {
+    "apply": "https://www.barcocesexam.in/",
+    "notification_pdf": "https://www.barc.gov.in/careers/vacancy30.pdf",
+    "website": "https://www.barc.gov.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for online application OCES/DGFS-2027 12th January, 2027",
+      "page": 3
+    },
+    "age": {
+      "quote": "Minimum age Limit (Age as on August 1, 2027) \u2013 18 years",
+      "page": 2
+    },
+    "fee": {
+      "quote": "Application fee: A non-refundable Application Fee of \u20b9 500/-is chargeable from the male applicants belonging to General and OBC categories.",
+      "page": 2
+    }
+  },
+  "source_hash": "9ce13378aa2ce028a8b77cfbff6f9419724c8793a0716ef8f5c039b70d5cbdef",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,102 @@
+{
+  "id": "exim-bank-manager-mm2-2026",
+  "slug": "india-exim-bank-manager-mm-ii-2026",
+  "title": "Manager (Grade / Scale MM-II — Credit, Trade Finance, Recovery, Risk, Compliance & InfoSec)",
+  "organization": "Export-Import Bank of India (India Exim Bank)",
+  "source": "eximbank",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 30,
+  "qualification": {
+    "min_level": "postgraduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Finance",
+      "Computer Science",
+      "Information Technology",
+      "Compliance"
+    ],
+    "extra": [
+      "Minimum 4 years post-qualification work experience required in scheduled commercial banks / FIs / NBFCs / InfoSec",
+      "Internal Audit (InfoSec) accepts full-time B.E./B.Tech/M.Tech/M.E./MCA with CISA certification",
+      "Rs. 3 lakh service bond for minimum 3 years"
+    ]
+  },
+  "qualification_text": "60% Graduation + MBA (Finance)/CA/ACS or B.E./B.Tech/MCA with CISA + minimum 4 years post-qualification experience",
+  "age": {
+    "min": 24,
+    "max": 30,
+    "as_on": "2026-11-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 600,
+    "OBC": 600,
+    "SC": 100,
+    "ST": 100,
+    "PwBD": 100,
+    "EWS": 100,
+    "Female": 100
+  },
+  "pay": "Rs. 64,820-93,960 (MM-II Scale; ~Rs. 30 lakh CTC)",
+  "selection": [
+    "Written Test (Descriptive)",
+    "Personal Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-27",
+    "apply_start": "2026-11-27",
+    "last_date": "2026-12-20",
+    "fee_last_date": "2026-12-20",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via IBPS Registration portal (ibpsreg.ibps.in/iebmtmnov26/) by December 20, 2026 (extended per Addendum 3).",
+    "Upload photo, signature, left thumb impression, handwritten declaration and complete online payment."
+  ],
+  "links": {
+    "apply": "https://ibpsreg.ibps.in/iebmtmnov26/",
+    "notification_pdf": "https://www.eximbankindia.in/sites/default/files/2026-11/MT%20%20M%20Recruitment%20Advertisement%2012-11-2026.pdf",
+    "website": "https://www.eximbankindia.in/careers"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The last date for submission of online application has been extended to December 20, 2026",
+      "page": 1
+    },
+    "vacancies": {
+      "quote": "Manager (M) (Grade/Scale MM II) 15 03 02 07 03 01 30",
+      "page": 2
+    },
+    "age": {
+      "quote": "Not below 24 years and not above 30 years as on November 01, 2026",
+      "page": 13
+    },
+    "fee": {
+      "quote": "Application fees and intimation charges (Non-refundable) are ₹ 600/- for General and OBC candidates and ₹ 100/- (Intimation charges) for SC/ST/ PwBD /EWS and Female candidates",
+      "page": 15
+    }
+  },
+  "source_hash": "7c04edff4484f88654fc751e77b33f1b3c0cb90bac6420c81d2967c9ea4abc04",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

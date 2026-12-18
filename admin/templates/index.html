@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>JobSetu Admin — Local Review Tool</title>
+  <link rel="stylesheet" href="/static/admin.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand-row">
+        <a href="/?tab=pending" class="brand">
+          <span class="logo-mark" aria-hidden="true"></span>
+          <span>JobSetu Admin</span>
+        </a>
+        <nav class="nav-tabs" aria-label="Admin sections">
+          <a href="/?tab=pending" class="nav-tab {% if active_tab in ('pending', 'needs_fixing') %}active{% endif %}">
+            Review queue
+          </a>
+          <a href="/?tab=sources" class="nav-tab {% if active_tab == 'sources' %}active{% endif %}">
+            Sources
+          </a>
+          <a href="/?tab=published" class="nav-tab {% if active_tab == 'published' %}active{% endif %}">
+            Published ({{ published_jobs|length }})
+          </a>
+          <a href="/?tab=logs" class="nav-tab {% if active_tab == 'logs' %}active{% endif %}">
+            Logs
+          </a>
+        </nav>
+      </div>
+
+      <div class="top-actions">
+        <span class="tag tag-green">{{ last_run_label }}</span>
+        <a href="/?tab=published&publish_preview=1" class="btn btn-navy">
+          Publish ({{ changed_files|length }})
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-bottom: 48px;">
+    <div class="page-header">
+      <h1>
+        {% if active_tab == 'pending' %}Review queue — Pending
+        {% elif active_tab == 'needs_fixing' %}Review queue — Needs fixing
+        {% elif active_tab == 'published' %}Published jobs
+        {% elif active_tab == 'sources' %}Configured sources
+        {% else %}Scraper run logs{% endif %}
+      </h1>
+
+      <div class="sub-pills">
+        <a href="/?tab=pending" class="pill {% if active_tab == 'pending' %}active{% endif %}">
+          Pending ({{ pending_items|length }})
+        </a>
+        <a href="/?tab=needs_fixing" class="pill {% if active_tab == 'needs_fixing' %}active{% endif %}">
+          Needs fixing ({{ fixing_items|length }})
+        </a>
+        <a href="/?tab=published" class="pill {% if active_tab == 'published' %}active{% endif %}">
+          Published ({{ published_jobs|length }})
+        </a>
+        <a href="/?tab=sources" class="pill {% if active_tab == 'sources' %}active{% endif %}">
+          Sources
+        </a>
+        <a href="/?tab=logs" class="pill {% if active_tab == 'logs' %}active{% endif %}">
+          Logs
+        </a>
+      </div>
+    </div>
+
+    {% if msg %}
+      <div class="alert alert-ok" role="status">{{ msg }}</div>
+    {% endif %}
+    {% if err %}
+      <div class="alert alert-err" role="alert">{{ err }}</div>
+    {% endif %}
+
+    {% if publish_preview %}
+      <section class="card" style="margin-bottom: 20px;">
+        <h2 style="margin: 0 0 8px; font-size: 18px;">Publish changed files to GitHub</h2>
+        {% if changed_files %}
+          <p style="margin: 0 0 10px; color: var(--muted);">
+            The following approved files will be committed and pushed (`data/jobs/` &amp; `data/sources-status.json`):
+          </p>
+          <pre style="background: #faf9f5; border: 1px solid var(--border); border-radius: 8px; padding: 12px; margin: 0 0 14px;">{{ changed_files|join('\n') }}</pre>
+          <form method="post" action="/publish" style="display: flex; gap: 10px; align-items: center;">
+            <button type="submit" class="btn btn-green">Commit &amp; Push changes</button>
+            <a href="/?tab={{ active_tab }}" class="btn btn-outline">Cancel</a>
+          </form>
+        {% else %}
+          <p style="margin: 0 0 10px; color: var(--muted);">
+            No pending Git changes under <code>data/jobs/</code> or <code>data/sources-status.json</code>.
+          </p>
+          <a href="/?tab={{ active_tab }}" class="btn btn-outline">Close</a>
+        {% endif %}
+      </section>
+    {% endif %}
+
+    {% if active_tab in ('pending', 'needs_fixing') %}
+      {% set queue_items = pending_items if active_tab == 'pending' else fixing_items %}
+      {% if not queue_items %}
+        <div class="card">
+          <h2 style="margin: 0 0 6px; font-size: 18px;">Queue is empty</h2>
+          <p style="margin: 0; color: var(--muted);">
+            Run <code>python -m scraper.run --source upsc</code> to collect new notifications into <code>data/pending/</code>.
+          </p>
+        </div>
+      {% else %}
+        <div class="admin-grid">
+          <aside class="queue-list" aria-label="Review queue list">
+            {% for item in queue_items %}
+              <a
+                href="/?tab={{ active_tab }}&id={{ item.job.id }}"
+                class="queue-item {% if selected_pending and selected_pending.job.id == item.job.id %}active{% endif %}"
+              >
+                <div class="queue-item-title">{{ item.job.title }}</div>
+                <div class="queue-item-meta">
+                  {{ safe_domain(item.job.links.notification_pdf or item.notice_page_url) }}
+                  · {{ "PDF" if item.job.links.notification_pdf else "page" }}
+                </div>
+                <div style="display: flex; gap: 6px; flex-wrap: wrap;">
+                  {% if item.update_type != 'new' %}
+                    <span class="tag tag-amber">{{ item.update_type|title }} update</span>
+                  {% endif %}
+                  {% if item.validation_issues %}
+                    <span class="tag tag-amber">{{ item.validation_issues|length }} check(s)</span>
+                  {% else %}
+                    <span class="tag tag-green">Ready</span>
+                  {% endif %}
+                </div>
+              </a>
+            {% endfor %}
+          </aside>
+
+          {% if selected_pending %}
+            {% set job = selected_pending.job %}
+            {% set fs = selected_pending.field_status %}
+            <section class="card">
+              <div class="workspace-header">
+                <div>
+                  <h2 style="margin: 0; font-size: 20px;">{{ job.title }}</h2>
+                  <div style="font-size: 12px; color: var(--muted); margin-top: 2px;">
+                    ID: {{ job.id }} · Updated: {{ selected_pending.updated_at }}
+                  </div>
+                </div>
+                {% set orig_url = safe_http_url(selected_pending.notice_page_url or job.links.website or job.links.notification_pdf) %}
+                {% if orig_url %}
+                  <a href="{{ orig_url }}" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+                    Open original page
+                  </a>
+                {% endif %}
+              </div>
+
+              {% if selected_pending.previous_job %}
+                {% set prev = selected_pending.previous_job %}
+                <div class="card" style="background: #fff9ec; margin-bottom: 16px;">
+                  <h3 style="margin: 0 0 8px; font-size: 15px;">
+                    Corrigendum / Update comparison (Old vs New)
+                  </h3>
+                  <table class="diff-table">
+                    <thead>
+                      <tr>
+                        <th>Field</th>
+                        <th>Existing published value</th>
+                        <th>Incoming update</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Title</td>
+                        <td>{{ prev.title }}</td>
+                        <td>{{ job.title }}</td>
+                      </tr>
+                      <tr>
+                        <td>Last date</td>
+                        <td>{{ prev.dates.last_date or '—' }}</td>
+                        <td><strong>{{ job.dates.last_date or '—' }}</strong></td>
+                      </tr>
+                      <tr>
+                        <td>Vacancies</td>
+                        <td>{{ prev.vacancies if prev.vacancies is not none else '—' }}</td>
+                        <td>{{ job.vacancies if job.vacancies is not none else '—' }}</td>
+                      </tr>
+                      <tr>
+                        <td>Notification PDF</td>
+                        <td>{{ prev.links.notification_pdf or '—' }}</td>
+                        <td>{{ job.links.notification_pdf or '—' }}</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              {% endif %}
+
+              {% if selected_pending.validation_issues %}
+                <div class="alert alert-err" style="margin-bottom: 16px;">
+                  <strong>Checks needed before approving:</strong>
+                  <ul style="margin: 6px 0 0; padding-left: 18px;">
+                    {% for issue in selected_pending.validation_issues %}
+                      <li>{{ issue }}</li>
+                    {% endfor %}
+                  </ul>
+                </div>
+              {% endif %}
+
+              <div class="workspace-split">
+                <div class="pdf-box">
+                  <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
+                    <strong>Source notification (PDF / extracted text)</strong>
+                    {% if selected_pending.ocr_pages %}
+                      <span class="tag tag-amber">OCR on page(s): {{ selected_pending.ocr_pages|join(', ') }}</span>
+                    {% endif %}
+                  </div>
+
+                  {% if selected_pending.local_pdf_path %}
+                    <iframe
+                      src="/api/pdf/{{ selected_pending.local_pdf_path }}"
+                      title="Source notification PDF"
+                      class="pdf-frame"
+                    ></iframe>
+                  {% else %}
+                    <div style="padding: 20px; background: #fff; border-radius: 8px; border: 1px solid var(--border); color: var(--muted);">
+                      No local PDF cached for this item. Use "Open original page" above to inspect the source.
+                    </div>
+                  {% endif %}
+
+                  {% if selected_pending.pdf_pages %}
+                    <div class="extracted-pages">
+                      {% for page_text in selected_pending.pdf_pages %}
+                        <div class="extracted-page">
+                          <strong>Page {{ loop.index }}</strong>
+                          <pre>{{ page_text[:4000] }}</pre>
+                        </div>
+                      {% endfor %}
+                    </div>
+                  {% endif %}
+                </div>
+
+                <form method="post" action="/pending/{{ job.id }}">
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-title">Post name</label>
+                      <input id="f-title" name="title" class="input" value="{{ job.title }}" required />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('title') == 'OK' else 'tag-check' }}">{{ fs.get('title', 'Check') }}</span>
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-org">Organization</label>
+                      <input id="f-org" name="organization" class="input" value="{{ job.organization }}" required />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('organization') == 'OK' else 'tag-check' }}">{{ fs.get('organization', 'Check') }}</span>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-slug">URL slug</label>
+                      <input id="f-slug" name="slug" class="input" value="{{ job.slug }}" required />
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-fields">Fields (comma-separated)</label>
+                      <input id="f-fields" name="fields" class="input" value="{{ job.fields|join(', ') }}" />
+                    </div>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-emp">Employer type</label>
+                      <select id="f-emp" name="employer_type" class="select">
+                        {% for opt in ('central', 'state', 'psu', 'bank', 'other') %}
+                          <option value="{{ opt }}" {% if job.employer_type == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}
+                      </select>
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-jtype">Job type</label>
+                      <select id="f-jtype" name="job_type" class="select">
+                        {% for opt in ('regular', 'contract', 'apprentice') %}
+                          <option value="{{ opt }}" {% if job.job_type == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-psu">PSU category</label>
+                      <select id="f-psu" name="psu_category" class="select">
+                        <option value="">None</option>
+                        {% for opt in ('maharatna', 'navratna', 'miniratna-1', 'miniratna-2', 'other') %}
+                          <option value="{{ opt }}" {% if job.psu_category == opt %}selected{% endif %}>{{ opt }}</option>
+                        {% endfor %}
+                      </select>
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-states">States (comma-separated or ALL)</label>
+                      <input id="f-states" name="states" class="input" value="{{ job.states|join(', ') }}" />
+                    </div>
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-vacancies">Vacancies</label>
+                      <input id="f-vacancies" name="vacancies" type="number" min="0" class="input" value="{{ job.vacancies if job.vacancies is not none else '' }}" />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('vacancies') == 'OK' else 'tag-check' }}">{{ fs.get('vacancies', 'Check') }}</span>
+                  </div>
+
+                  <div class="field-row">
+                    <div class="two-col">
+                      <div>
+                        <label class="field-label" for="f-minlevel">Min qualification level</label>
+                        <select id="f-minlevel" name="min_level" class="select">
+                          <option value="">Select...</option>
+                          {% for opt in ('10th', '12th', 'iti', 'diploma', 'graduate', 'postgraduate') %}
+                            <option value="{{ opt }}" {% if job.qualification.min_level == opt %}selected{% endif %}>{{ opt }}</option>
+                          {% endfor %}
+                        </select>
+                      </div>
+                      <div>
+                        <label class="field-label" for="f-degrees">Specific degrees (comma-sep)</label>
+                        <input id="f-degrees" name="degrees" class="input" value="{{ job.qualification.degrees|join(', ') }}" placeholder="B.Tech/B.E., MBBS, B.Ed" />
+                      </div>
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('qualification') == 'OK' else 'tag-check' }}">{{ fs.get('qualification', 'Check') }}</span>
+                  </div>
+
+                  <div style="margin-bottom: 12px;">
+                    <label class="field-label" for="f-qualtext">Qualification explanation (plain words)</label>
+                    <input id="f-qualtext" name="qualification_text" class="input" value="{{ job.qualification_text or '' }}" />
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-streams">Streams (comma-separated)</label>
+                      <input id="f-streams" name="streams" class="input" value="{{ job.qualification.streams|join(', ') }}" />
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-pay">Pay / scale</label>
+                      <input id="f-pay" name="pay" class="input" value="{{ job.pay or '' }}" />
+                    </div>
+                  </div>
+
+                  <div style="margin-bottom: 12px;">
+                    <label class="field-label" for="f-extra">Extra rules (one per line)</label>
+                    <textarea id="f-extra" name="extra_rules" rows="2" class="textarea">{{ job.qualification.extra|join('\n') }}</textarea>
+                  </div>
+
+                  <div class="field-row">
+                    <div class="two-col">
+                      <div>
+                        <label class="field-label" for="f-agemin">Age min</label>
+                        <input id="f-agemin" name="age_min" type="number" class="input" value="{{ job.age.min if job.age.min is not none else '' }}" />
+                      </div>
+                      <div>
+                        <label class="field-label" for="f-agemax">Age max</label>
+                        <input id="f-agemax" name="age_max" type="number" class="input" value="{{ job.age.max if job.age.max is not none else '' }}" />
+                      </div>
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('age') == 'OK' else 'tag-check' }}">{{ fs.get('age', 'Check') }}</span>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-ason">Age as on (YYYY-MM-DD)</label>
+                      <input id="f-ason" name="age_as_on" class="input" value="{{ job.age.as_on or '' }}" placeholder="YYYY-MM-DD" />
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-relax">Relaxation JSON</label>
+                      <input id="f-relax" name="relaxation_json" class="input" value='{{ json_dumps(job.age.relaxation)|replace("\n", " ") }}' />
+                    </div>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-bornfrom">Born from (YYYY-MM-DD)</label>
+                      <input id="f-bornfrom" name="born_from" class="input" value="{{ job.age.born_from or '' }}" />
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-bornto">Born to (YYYY-MM-DD)</label>
+                      <input id="f-bornto" name="born_to" class="input" value="{{ job.age.born_to or '' }}" />
+                    </div>
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-fee">Fee JSON</label>
+                      <input id="f-fee" name="fee_json" class="input" value='{{ json_dumps(job.fee)|replace("\n", " ") if job.fee is not none else "" }}' placeholder='{"General": 200, "SC": 0}' />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('fee') == 'OK' else 'tag-check' }}">{{ fs.get('fee', 'Check') }}</span>
+                  </div>
+
+                  <div class="two-col" style="margin-bottom: 12px;">
+                    <div>
+                      <label class="field-label" for="f-notif">Notification date</label>
+                      <input id="f-notif" name="dates_notification" class="input" value="{{ job.dates.notification or '' }}" placeholder="YYYY-MM-DD" />
+                    </div>
+                    <div>
+                      <label class="field-label" for="f-applystart">Apply start date</label>
+                      <input id="f-applystart" name="dates_apply_start" class="input" value="{{ job.dates.apply_start or '' }}" placeholder="YYYY-MM-DD" />
+                    </div>
+                  </div>
+
+                  <div class="field-row">
+                    <div class="two-col">
+                      <div>
+                        <label class="field-label" for="f-lastdate">Last date (YYYY-MM-DD)</label>
+                        <input id="f-lastdate" name="dates_last_date" class="input" value="{{ job.dates.last_date or '' }}" placeholder="YYYY-MM-DD" />
+                      </div>
+                      <div>
+                        <label class="field-label" for="f-feelast">Fee last date</label>
+                        <input id="f-feelast" name="dates_fee_last_date" class="input" value="{{ job.dates.fee_last_date or '' }}" placeholder="YYYY-MM-DD" />
+                      </div>
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('last_date') == 'OK' else 'tag-check' }}">{{ fs.get('last_date', 'Check') }}</span>
+                  </div>
+
+                  <div style="margin-bottom: 12px;">
+                    <label class="field-label" for="f-selection">Selection stages (comma-separated)</label>
+                    <input id="f-selection" name="selection" class="input" value="{{ job.selection|join(', ') }}" />
+                  </div>
+
+                  <div style="margin-bottom: 12px;">
+                    <label class="field-label" for="f-howto">How to apply steps (one per line)</label>
+                    <textarea id="f-howto" name="how_to_apply" rows="2" class="textarea">{{ job.how_to_apply|join('\n') }}</textarea>
+                  </div>
+
+                  <div style="margin-bottom: 12px; display: flex; gap: 12px; align-items: center; flex-wrap: wrap;">
+                    <label style="display: inline-flex; align-items: center; gap: 6px; font-weight: 600;">
+                      <input type="checkbox" name="gate_required" {% if job.gate and job.gate.required %}checked{% endif %} />
+                      GATE required
+                    </label>
+                    <input name="gate_papers" class="input" style="width: 150px;" value="{{ job.gate.papers|join(', ') if job.gate else '' }}" placeholder="Papers (ME, EE)" />
+                    <input name="gate_years" class="input" style="width: 150px;" value="{{ job.gate.years|join(', ') if job.gate else '' }}" placeholder="Years (2026, 2025)" />
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-applylink">Apply link</label>
+                      <input id="f-applylink" name="apply_link" class="input" value="{{ job.links.apply or '' }}" />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('apply_link') == 'OK' else 'tag-check' }}">{{ fs.get('apply_link', 'Check') }}</span>
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-pdf">Notification PDF link</label>
+                      <input id="f-pdf" name="notification_pdf" class="input" value="{{ job.links.notification_pdf or '' }}" />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('notification_pdf') == 'OK' else 'tag-check' }}">{{ fs.get('notification_pdf', 'Check') }}</span>
+                  </div>
+
+                  <div class="field-row">
+                    <div>
+                      <label class="field-label" for="f-website">Official website link</label>
+                      <input id="f-website" name="website_link" class="input" value="{{ job.links.website or '' }}" />
+                    </div>
+                    <span class="tag {{ 'tag-ok' if fs.get('website_link') == 'OK' else 'tag-check' }}">{{ fs.get('website_link', 'Check') }}</span>
+                  </div>
+
+                  <div style="margin-bottom: 12px;">
+                    <label class="field-label" for="f-notes">Review notes</label>
+                    <input id="f-notes" name="review_notes" class="input" value="{{ selected_pending.review_notes }}" />
+                  </div>
+
+                  <div class="action-bar">
+                    <button type="submit" name="action" value="reject" class="btn btn-red">Reject</button>
+                    <button type="submit" name="action" value="needs_fixing" class="btn btn-outline">Needs fixing</button>
+                    <button type="submit" name="action" value="save_draft" class="btn btn-outline">Save draft</button>
+                    <button type="submit" name="action" value="approve" class="btn btn-green">Approve</button>
+                  </div>
+                </form>
+              </div>
+            </section>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    {% elif active_tab == 'published' %}
+      {% if not published_jobs %}
+        <div class="card">No jobs in <code>data/jobs/</code> yet.</div>
+      {% else %}
+        <div class="admin-grid">
+          <aside class="queue-list">
+            {% for job in published_jobs %}
+              <a
+                href="/?tab=published&id={{ job.id }}"
+                class="queue-item {% if selected_published and selected_published.id == job.id %}active{% endif %}"
+              >
+                <div class="queue-item-title">{{ job.title }}</div>
+                <div class="queue-item-meta">{{ job.organization }} · Last date: {{ job.dates.last_date or 'See notice' }}</div>
+                {% if job.is_sample %}
+                  <span class="tag tag-amber">Sample</span>
+                {% else %}
+                  <span class="tag tag-green">Approved</span>
+                {% endif %}
+              </a>
+            {% endfor %}
+          </aside>
+
+          {% if selected_published %}
+            <section class="card">
+              <div class="workspace-header">
+                <h2 style="margin: 0; font-size: 20px;">{{ selected_published.title }}</h2>
+                {% if selected_published.is_sample %}
+                  <span class="tag tag-amber">Sample job (remove before production deploy)</span>
+                {% else %}
+                  <span class="tag tag-green">Approved job</span>
+                {% endif %}
+              </div>
+              <pre style="background: #faf9f5; border: 1px solid var(--border); border-radius: 10px; padding: 14px; overflow-x: auto; font-size: 12px;">{{ json_dumps(selected_published.model_dump(mode='json')) }}</pre>
+            </section>
+          {% endif %}
+        </div>
+      {% endif %}
+
+    {% elif active_tab == 'sources' %}
+      <section class="card">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Source ID</th>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Start URL</th>
+              <th>Enabled</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for src in sources %}
+              <tr>
+                <td><code>{{ src.id }}</code></td>
+                <td>{{ src.name }}</td>
+                <td>{{ src.category }}</td>
+                <td>{{ src.start_url }}</td>
+                <td>
+                  <span class="tag {{ 'tag-green' if src.enabled else 'tag-muted' }}">
+                    {{ 'Enabled' if src.enabled else 'Off' }}
+                  </span>
+                </td>
+                <td>{{ src.status }}</td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+      </section>
+
+    {% else %}
+      <section class="card">
+        {% if not runs %}
+          <p style="margin: 0; color: var(--muted);">No scraper run logs yet.</p>
+        {% else %}
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Time (IST)</th>
+                <th>Source</th>
+                <th>Status</th>
+                <th>Found</th>
+                <th>New</th>
+                <th>Updated</th>
+                <th>Skipped</th>
+                <th>Failed</th>
+                <th>Error</th>
+              </tr>
+            </thead>
+            <tbody>
+              {% for run in runs %}
+                <tr>
+                  <td>{{ run.timestamp }}</td>
+                  <td><code>{{ run.source_id }}</code></td>
+                  <td>
+                    <span class="tag {{ 'tag-green' if run.status == 'ok' else ('tag-amber' if run.status == 'broken' else 'tag-red') }}">
+                      {{ run.status }}
+                    </span>
+                  </td>
+                  <td>{{ run.found }}</td>
+                  <td>{{ run.new }}</td>
+                  <td>{{ run.updated }}</td>
+                  <td>{{ run.skipped }}</td>
+                  <td>{{ run.failed }}</td>
+                  <td>{{ run.error or '—' }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        {% endif %}
+      </section>
+    {% endif %}
+  </main>
+</body>
+</html>

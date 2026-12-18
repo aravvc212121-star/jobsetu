@@ -1,0 +1,102 @@
+{
+  "id": "nhpc-te-env-2026",
+  "slug": "nhpc-trainee-engineer-environment-gate-2026",
+  "title": "Trainee Engineer / Officer (Environment) \u2014 E2",
+  "organization": "NHPC Limited",
+  "source": "nhpc",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 10,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Environmental Engineering",
+      "Environmental Science"
+    ],
+    "extra": [
+      "Full-time B.E./B.Tech Environmental Engg or M.Sc. Environmental Science (60%) + GATE-2026 (ES); 50% marks relaxation for SC/ST/PwBD",
+      "Only valid GATE-2026 (ES) normalized score is accepted; 4-year service bond applies"
+    ]
+  },
+  "qualification_text": "Full-time B.E./B.Tech Environmental Engg or M.Sc. Environmental Science (60%) + GATE-2026 (ES)",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-12-26",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 708,
+    "OBC": 708,
+    "EWS": 708,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0,
+    "Ex-Servicemen": 0
+  },
+  "pay": "Rs. 50,000-3%-1,60,000 (IDA E2); approx. Rs. 16-17 Lakhs annual CTC",
+  "selection": [
+    "GATE-2026 Score (75%)",
+    "Group Discussion (5%)",
+    "Personal Interview (20%)"
+  ],
+  "gate": {
+    "required": true,
+    "papers": [
+      "ES"
+    ],
+    "years": [
+      2026
+    ]
+  },
+  "dates": {
+    "notification": "2026-11-25",
+    "apply_start": "2026-11-27",
+    "last_date": "2026-12-26",
+    "fee_last_date": "2026-12-26",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Visit www.nhpcindia.com -> Career -> Advt. NH/Talent Acquisition/09/2026 and apply online before 26.12.2026 (5:00 PM)."
+  ],
+  "links": {
+    "apply": "https://www.nhpcindia.com/welcome/job",
+    "notification_pdf": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795586047_7633.pdf",
+    "website": "https://www.nhpcindia.com/welcome/job"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "26.12.2026 ( 05 PM)",
+      "page": 3
+    },
+    "age": {
+      "quote": "Maximum age as on last date of application",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Rs.708/-",
+      "page": 2
+    }
+  },
+  "source_hash": "489c96eecf9b23dacf8b83c3bbe47f1df8e2a15429d550222d435fb35f226fb7",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

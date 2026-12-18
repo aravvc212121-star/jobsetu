@@ -1,0 +1,90 @@
+[
+  {
+    "source_id": "upsc",
+    "timestamp": "2026-12-18T02:57:52+05:30",
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "error",
+    "error": "Access denied (403) at https://www.upsc.gov.in/active-examinations/"
+  },
+  {
+    "source_id": "ibps",
+    "timestamp": "2026-12-18T03:06:59+05:30",
+    "found": 35,
+    "new": 4,
+    "updated": 0,
+    "skipped": 7,
+    "failed": 1,
+    "status": "ok",
+    "error": "Notice deferred (Renewal of Redhat Enterprise Linux Licenses): 400 Client Error: Bad Request for url: https://api.groq.com/openai/v1/chat/completions"
+  },
+  {
+    "source_id": "rrb",
+    "timestamp": "2026-12-18T03:07:21+05:30",
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "source_id": "upsssc",
+    "timestamp": "2026-12-18T03:07:22+05:30",
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='upsssc.gov.in', port=443): Max retries exceeded with url: /Default.aspx/GetLiveAdvertisements (Caused by SSLError(SSLError(1, '[SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1010)')))"
+  },
+  {
+    "source_id": "nhpc",
+    "timestamp": "2026-12-18T04:39:12+05:30",
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.nhpcindia.com', port=443): Max retries exceeded with url: /welcome/job (Caused by NameResolutionError(\"HTTPSConnection(host='www.nhpcindia.com', port=443): Failed to resolve 'www.nhpcindia.com' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "source_id": "nhpc",
+    "timestamp": "2026-12-18T04:39:45+05:30",
+    "found": 6,
+    "new": 4,
+    "updated": 0,
+    "skipped": 2,
+    "failed": 0,
+    "status": "ok",
+    "error": null
+  },
+  {
+    "source_id": "joinindiannavy",
+    "timestamp": "2026-12-18T04:41:06+05:30",
+    "found": 0,
+    "new": 0,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "error",
+    "error": "HTTPSConnectionPool(host='www.joinindiannavy.gov.in', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='www.joinindiannavy.gov.in', port=443): Failed to resolve 'www.joinindiannavy.gov.in' ([Errno 11001] getaddrinfo failed)\"))"
+  },
+  {
+    "source_id": "joinindiannavy",
+    "timestamp": "2026-12-18T04:43:42+05:30",
+    "found": 5,
+    "new": 5,
+    "updated": 0,
+    "skipped": 0,
+    "failed": 0,
+    "status": "ok",
+    "error": null
+  }
+]

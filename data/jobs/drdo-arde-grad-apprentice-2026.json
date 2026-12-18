@@ -1,0 +1,81 @@
+{
+  "id": "drdo-arde-grad-apprentice-2026",
+  "slug": "drdo-arde-pune-graduate-apprentice-2027",
+  "title": "Graduate Apprentice \u2014 DRDO ARDE, Pune",
+  "organization": "DRDO (ARDE Pune)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "apprentice",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 30,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Computer Engineering",
+      "Electrical",
+      "Mechanical",
+      "Instrumentation",
+      "ENTC",
+      "Metallurgy",
+      "Library Science",
+      "Mass Communication"
+    ],
+    "extra": [
+      "Full-time regular B.E./B.Tech (CS 4, EE 1, Mech 9, Instr 2, ENTC 10, Metallurgy 2) OR B.Lib.I.Sc (1) / BMC&J (1) passed in last 5 years",
+      "Apply exclusively on NATS 2.0 (nats.education.gov.in) against establishment 'WMHPUC000042'"
+    ]
+  },
+  "qualification_text": "Regular B.E./B.Tech (CS, EE, Mech, Instr, ENTC, Metallurgy), B.Lib.Sc, or Journalism/Mass Comm (passed within 5 years)",
+  "age": {
+    "min": 18,
+    "max": null,
+    "as_on": "2027-01-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 15,000/month stipend (+ GoI DBT under BOAT as applicable)",
+  "selection": [
+    "Shortlisting",
+    "Interview and/or Written Test at Pune"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "apply_start": "2026-12-10",
+    "last_date": "2027-01-01",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register on NATS 2.0 (https://nats.education.gov.in) and apply to 'Armament Research and Development Establishment' (ID: WMHPUC000042) by 01 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://nats.education.gov.in/",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NATS09122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-graduate-diploma-holders"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "01 January 2027",
+      "page": 5
+    },
+    "age": {
+      "quote": "Candidate should not be less than 18 years of age as on last date of submission of application.",
+      "page": 2
+    }
+  },
+  "source_hash": "4de617bc18c36060c4c6914d1bdbf684bd6a91b159995edd711c8098d0d7cdce",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

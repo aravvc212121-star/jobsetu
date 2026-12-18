@@ -1,0 +1,84 @@
+{
+  "id": "gssc-mts-group-c-goa-2026",
+  "slug": "goa-ssc-multi-tasking-staff-507-posts-2026",
+  "title": "Multi-Tasking Staff (MTS) \u2014 Group C (507 Posts, Goa Govt)",
+  "organization": "Goa Staff Selection Commission (GSSC)",
+  "source": "gssc",
+  "employer_type": "state",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "State PSC"
+  ],
+  "states": [
+    "Goa"
+  ],
+  "vacancies": 507,
+  "qualification": {
+    "min_level": "10th",
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Passed 10th (SSC) or equivalent (ITI in relevant technical work) + minimum 1 year experience (apprenticeship / govt / registered office)",
+      "Mandatory 15 years residence certificate in Goa, valid Goa Employment Exchange registration, and knowledge of Konkani (Marathi desirable)"
+    ]
+  },
+  "qualification_text": "10th pass + 1 yr experience + Knowledge of Konkani + 15 years Goa residence certificate",
+  "age": {
+    "min": null,
+    "max": 45,
+    "as_on": "2027-01-04",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 3,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 200,
+    "OBC": 100,
+    "EWS": 100,
+    "SC": 50,
+    "ST": 50,
+    "PwBD": 0
+  },
+  "pay": "7th CPC Pay Level 1 (Group 'C', Goa Government)",
+  "selection": [
+    "CBT I (60 marks incl. Konkani)",
+    "CBT II (80 marks)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "apply_start": "2026-12-15",
+    "last_date": "2027-01-04",
+    "fee_last_date": "2027-01-04",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online on https://gssc.goa.gov.in under Advt. No. 5 of Year 2026 before 04/01/2027."
+  ],
+  "links": {
+    "apply": "https://gssc.goa.gov.in/",
+    "notification_pdf": "https://gssc.goa.gov.in/docs/recruitment/candidates/advertisements/advt-no-5-year-2026-dated-14-12-2026.pdf",
+    "website": "https://gssc.goa.gov.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The last date for submitting the applications for the post is 04/01/2027.",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Level 1 to 3 of CCS Revised Pay Rules, 2016 200 50 100 Nil 100",
+      "page": 32
+    }
+  },
+  "source_hash": "4fa59606d9ffa7351d3834eb30b91a9c3dd9d40ad1878be30fd12c48dca8eb07",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

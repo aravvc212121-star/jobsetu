@@ -1,0 +1,93 @@
+{
+  "id": "ipa-alhw-junior-engineer-2026",
+  "slug": "indian-ports-association-alhw-junior-engineer-civil-mechanical-2026",
+  "title": "Junior Engineer (Civil & Mechanical) \u2014 Andaman Lakshadweep Harbour Works",
+  "organization": "Indian Ports Association (IPA / ALHW)",
+  "source": "ipa",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 28,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Civil Engineering",
+      "Mechanical Engineering"
+    ],
+    "extra": [
+      "JE Civil (20 posts): Diploma in Civil Engineering (B.E./B.Tech or M.E./M.Tech Civil also eligible)",
+      "JE Mechanical (08 posts): Diploma in Mechanical Engineering (B.E./B.Tech or M.E./M.Tech Mech also eligible)",
+      "Island Service liability across Andaman & Nicobar and Lakshadweep Islands"
+    ]
+  },
+  "qualification_text": "Diploma (or B.E./B.Tech/M.E./M.Tech) in Civil Engineering (20) or Mechanical Engineering (8)",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2027-01-07",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 3,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 400,
+    "OBC": 300,
+    "EWS": 300,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "7th CPC Pay Level 6 (Rs. 35,400 - 1,12,400) Group B + ISDA/Allowances",
+  "selection": [
+    "Computer Based Test (100 questions / 100 marks, 120 min, 1/4 negative)",
+    "Document Verification"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-11-27",
+    "apply_start": "2026-12-07",
+    "last_date": "2027-01-07",
+    "fee_last_date": "2027-01-07",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online through the Career link on Indian Ports Association website (https://www.ipa.org.in/) before 07 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts",
+    "notification_pdf": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf",
+    "website": "https://www.ipa.org.in/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Online Registration & Fee Payment \u2013 Closing date 7th January, 2027 (tentative)",
+      "page": 2
+    },
+    "age": {
+      "quote": "Maximum Age: 30 years.",
+      "page": 3
+    },
+    "fee": {
+      "quote": "Unreserved (UR) candidates Rs. 400",
+      "page": 4
+    }
+  },
+  "source_hash": "d09a98e4651db76ab92675b74e44ca6ceeabf9b483dd36e6a0bd34c3cbb31a32",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,95 @@
+{
+  "id": "drdo-adrde-jrf-cs-2026",
+  "slug": "drdo-adrde-agra-jrf-computer-science-walkin-2027",
+  "title": "Junior Research Fellow (Computer Science) \u2014 DRDO ADRDE, Agra",
+  "organization": "DRDO (ADRDE Agra)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 1,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Computer Science"
+    ],
+    "extra": [
+      "B.E./B.Tech. in CS & Engg in 1st Division with valid GATE 2025/2026 score, OR M.E./M.Tech. in CS in 1st Division at both UG & PG (GATE exempt for M.E./M.Tech.)",
+      "Send willingness by email to director.adrde@gov.in by 13 Jan 2027; report in person for walk-in interview on 21 Jan 2027 at 08:45 hrs"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech CS (1st Div) + GATE 2025/2026, or M.E./M.Tech CS (1st Div UG & PG)",
+  "age": {
+    "min": null,
+    "max": 28,
+    "as_on": "2026-12-31",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "fee": {},
+  "pay": "Rs. 37,000/month + admissible HRA",
+  "selection": [
+    "Email Registration & Screening",
+    "Walk-in Interview on 21 Jan 2027 at ADRDE Agra"
+  ],
+  "gate": {
+    "required": true,
+    "papers": [
+      "CS"
+    ],
+    "years": [
+      2025,
+      2026
+    ]
+  },
+  "dates": {
+    "notification": "2026-12-17",
+    "apply_start": "2026-12-17",
+    "last_date": "2027-01-13",
+    "fee_last_date": null,
+    "exams": [
+      {
+        "name": "Walk-in Interview (Agra)",
+        "when": "21 Jan 2027 (report by 08:45 hrs)"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Send your willingness by email to director.adrde@gov.in latest by 13 Jan 2027 with subject 'Application for the post of Junior Research Fellowship-Computer Science & Engineering'.",
+    "Bring handwritten application form and original documents to ADRDE Agra Cantt on 21 Jan 2027 before 08:45 hrs."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/adrde-agra-invites-eligible-candidates-walk-interview-award-junior-research",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtADRDE16122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "latest by 13th January 2027",
+      "page": 1
+    },
+    "age": {
+      "quote": "Upper Age Limit: 28 years as on 31 Dec 2026. 5 years relaxation to SC/ST candidates, 3 years to OBC (Non-creamy Layer) candidates.",
+      "page": 1
+    }
+  },
+  "source_hash": "b74c4e88929369eea4391a683d95f620ff18402b29f9cdad209fb1916ce60eaf",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

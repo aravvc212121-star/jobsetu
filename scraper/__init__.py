@@ -1,0 +1,1 @@
+"""JobSetu scraper package."""

@@ -1,0 +1,100 @@
+{
+  "id": "rrcer-act-apprentices-2026",
+  "slug": "rrc-eastern-railway-act-apprentices-3304-posts-2026",
+  "title": "Act Apprentices \u2014 Fitter, Electrician, Welder, Machinist & Trades (Eastern Railway)",
+  "organization": "Railway Recruitment Cell, Eastern Railway (RRC ER)",
+  "source": "rrcer",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "apprentice",
+  "fields": [
+    "Railways"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 3304,
+  "qualification": {
+    "min_level": "iti",
+    "degrees": [],
+    "streams": [
+      "Fitter",
+      "Electrician",
+      "Welder",
+      "Machinist",
+      "Turner",
+      "Wireman",
+      "Mechanic Diesel",
+      "Carpenter",
+      "RAC"
+    ],
+    "extra": [
+      "Passed Class 10th (or equivalent) with minimum 50% aggregate marks PLUS National Trade Certificate (NCVT/SCVT) in the notified trade",
+      "3,304 training slots across Howrah (659), Liluah (612), Sealdah (440), Kanchrapara (222), Malda (131), Asansol (412), Jamalpur (667), KPA Civil (106), Howrah S&T (55)"
+    ]
+  },
+  "qualification_text": "10th pass (50% aggregate) + ITI (NCVT/SCVT) in Fitter, Electrician, Welder, Machinist or notified trade",
+  "age": {
+    "min": 15,
+    "max": 24,
+    "as_on": "2027-01-21",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 100,
+    "OBC": 100,
+    "EWS": 100,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "Apprentices Act stipend norms (Eastern Railway workshops & divisions)",
+  "selection": [
+    "Merit list based on average of Class 10th (50%+ agg) and ITI % marks",
+    "Document Verification & Medical Fitness"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-22",
+    "last_date": "2027-01-21",
+    "fee_last_date": "2027-01-21",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Visit the official RRC Eastern Railway Kolkata website (www.rrcer.org) between 22.12.2026 (10:00 hrs) and 21.01.2027 (18:00 hrs).",
+    "Select preferred division/workshop unit, upload 10th/ITI marksheets and certificates, and pay Rs. 100 fee online (SC/ST/PwBD/Women exempt)."
+  ],
+  "links": {
+    "apply": "https://www.rrcer.org/",
+    "notification_pdf": "https://rrcer.org/Notification%20of%20Act%20Apprentices%202026-27_Final.pdf",
+    "website": "https://www.rrcer.org/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Closing date of online application 21.01.2027 at 18:00 hrs.",
+      "page": 1
+    },
+    "age": {
+      "quote": "The candidates should have completed 15 years of age and should not have completed 24 years of age (as on cut-off date for receiving application).",
+      "page": 12
+    },
+    "fee": {
+      "quote": "Application fees (non-refundable) is Rs.100/- (Rupees One hundred) only. No fee, however, is to be paid by the SC/ST/PwBD/Women candidates).",
+      "page": 14
+    }
+  },
+  "source_hash": "91d2037f141c30cb23f274592176d51c803be75a190e599bed8036fd80716ca6",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

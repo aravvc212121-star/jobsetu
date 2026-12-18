@@ -1,0 +1,88 @@
+{
+  "id": "midhani-forge-press-operator-2026",
+  "slug": "midhani-forge-press-operator-iti-nac-backlog-2026",
+  "title": "Forge Press Operator (WG-5) \u2014 OBC Backlog",
+  "organization": "Mishra Dhatu Nigam Limited (MIDHANI)",
+  "source": "midhani",
+  "employer_type": "psu",
+  "psu_category": "miniratna-1",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 1,
+  "qualification": {
+    "min_level": "iti",
+    "degrees": [],
+    "streams": [
+      "Fitter",
+      "Electrician"
+    ],
+    "extra": [
+      "SSC + ITI (Fitter / Electrician) + NAC (Fitter / Electrician)",
+      "Minimum 8 years post-qualification experience operating 1500+ Ton hydraulic forge presses; reserved for OBC (NCL)"
+    ]
+  },
+  "qualification_text": "10th + ITI + NAC (Fitter/Electrician) with 8 years hydraulic forge press experience (OBC)",
+  "age": {
+    "min": null,
+    "max": 38,
+    "as_on": "2026-12-09",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {
+    "General": 500,
+    "OBC": 500,
+    "EWS": 500,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Ex-Servicemen": 0
+  },
+  "pay": "Basic Rs. 22,950/- IDA WG-5 (~Rs. 6.0 Lakhs annual CTC)",
+  "selection": [
+    "Written Test (70%)",
+    "Qualification & Experience Weightage (30%)",
+    "Skill / Trade Test"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "apply_start": "2026-12-09",
+    "last_date": "2027-01-08",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Send filled offline form + experience documents + Rs. 500 DD (exempt for PwD/ESM) via Post/Courier to Manager (HR), MIDHANI, Hyderabad - 500058 before 08 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://midhani-india.in/department_hrd/career-at-midhani/",
+    "notification_pdf": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+    "website": "https://midhani-india.in/department_hrd/career-at-midhani/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "on or before 08 Jan 2027.",
+      "page": 5
+    },
+    "age": {
+      "quote": "Age, qualification & experience stipulated above should be as on 09 Dec 2026.",
+      "page": 2
+    },
+    "fee": {
+      "quote": "Rs. 500/-",
+      "page": 5
+    }
+  },
+  "source_hash": "6cb60aa4a7c3b4375d300658792e43559400ea73491f7ba37352286c62239bbe",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

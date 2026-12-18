@@ -1,0 +1,86 @@
+{
+  "id": "ircon-apprentice-2026",
+  "slug": "ircon-international-graduate-diploma-apprentice-54-posts-2026",
+  "title": "Graduate & Technician (Diploma) Apprentices \u2014 54 Slots (Hard Copy Extended)",
+  "organization": "IRCON International Limited",
+  "source": "ircon",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "apprentice",
+  "fields": [
+    "Railways",
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 54,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Civil",
+      "Electrical",
+      "S&T",
+      "IT",
+      "HR",
+      "Finance",
+      "Legal"
+    ],
+    "extra": [
+      "Graduate (36): Civil 15, Electrical 8, S&T 4, BBA 1, B.Com 2, BA Hindi 1, BSW 1, LLB 2, CS/IT/BCA 2; Diploma (18): Civil 9, Electrical 9",
+      "Passed Degree/Diploma in 2026, 2025, 2024 or on/after 01.07.2023; NATS registration required",
+      "Due to online portal unavailability, hard copy applications in Annexure-A format accepted till 26.12.2026 (Addendum-II dated 14.12.2026)"
+    ]
+  },
+  "qualification_text": "Engineering/Non-Engg Graduate (Civil/EE/S&T/IT/LLB/B.Com/BBA/BA/BSW) or Civil/EE Diploma (2023-2026)",
+  "age": {
+    "min": 18,
+    "max": 30,
+    "as_on": "2026-10-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 3
+    }
+  },
+  "fee": {},
+  "pay": "Rs. 14,000/month (Graduate Apprentice) / Rs. 12,000/month (Diploma Apprentice)",
+  "selection": [
+    "Merit list based on Essential Educational Qualification marks (No Interview)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-10-16",
+    "apply_start": "2026-10-16",
+    "last_date": "2026-12-26",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register on NATS portal (www.mhrdnats.gov.in / nats.education.gov.in).",
+    "Per Addendum-II (14.12.2026), submit filled hard copy application (Annexure-A) + documents to IRCON Corporate Office, C-4, District Centre, Saket, New Delhi-110017 latest by 26.12.2026."
+  ],
+  "links": {
+    "apply": "https://www.ircon.org/",
+    "notification_pdf": "https://ircon.org/sites/default/files/2026-12/Addendum-dated-14_12_2026.pdf",
+    "website": "https://www.ircon.org/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "latest by 26.12.2026 (Saturday).",
+      "page": 1
+    },
+    "age": {
+      "quote": "The minimum age limit is 18 years and the maximum will be 30 Years as on 01.10.2026",
+      "page": 2
+    }
+  },
+  "source_hash": "8e92178b52098bf5c6e941c2ea8534b64b85d264bcdd23f7c157e0aa54871c00",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

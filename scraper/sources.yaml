@@ -1,0 +1,702 @@
+# Official recruitment sources tracked by JobSetu.
+# Core recruiters (UPSC, SSC, IBPS, RRB, UPSSSC) are verified against real sites and enabled.
+# Defence, Banks, and PSU sources (from DPE categories) use the shared careers adapter;
+# switch `enabled: true` one at a time after confirming notices are clean.
+sources:
+  # 1. Core recruiters
+  - id: upsc
+    name: Union Public Service Commission (UPSC)
+    category: Core recruiters
+    employer_type: central
+    psu_category: null
+    adapter: upsc
+    start_url: https://www.upsc.gov.in/active-examinations/
+    allowed_domains:
+      - upsc.gov.in
+      - www.upsc.gov.in
+      - upsconline.nic.in
+      - upsconline.gov.in
+    default_fields: ["UPSC"]
+    enabled: true
+    status: Active
+
+  - id: ssc
+    name: Staff Selection Commission (SSC)
+    category: Core recruiters
+    employer_type: central
+    psu_category: null
+    adapter: ssc
+    start_url: https://ssc.gov.in/
+    allowed_domains:
+      - ssc.gov.in
+    default_fields: ["SSC"]
+    enabled: true
+    status: Active
+
+  - id: ibps
+    name: Institute of Banking Personnel Selection (IBPS)
+    category: Core recruiters
+    employer_type: bank
+    psu_category: null
+    adapter: ibps
+    start_url: https://www.ibps.in/index.php/recruitment/
+    allowed_domains:
+      - ibps.in
+      - www.ibps.in
+      - ibpsreg.ibps.in
+      - ibpsonline.ibps.in
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  - id: rrb
+    name: Railway Recruitment Boards (RRB)
+    category: Core recruiters
+    employer_type: central
+    psu_category: null
+    adapter: rrb
+    start_url: https://www.rrbapply.gov.in/
+    allowed_domains:
+      - rrbapply.gov.in
+      - www.rrbapply.gov.in
+      - api.recruitmentrrb.in
+    default_fields: ["Railways"]
+    enabled: true
+    status: Active
+
+  - id: upsssc
+    name: Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)
+    category: Core recruiters
+    employer_type: state
+    psu_category: null
+    adapter: upsssc
+    start_url: https://upsssc.gov.in/
+    allowed_domains:
+      - upsssc.gov.in
+    default_fields: ["State PSC"]
+    enabled: true
+    status: Active
+
+  # 2. Defence
+  - id: joinindianarmy
+    name: Indian Army
+    category: Defence
+    employer_type: central
+    adapter: careers
+    start_url: https://joinindianarmy.nic.in/
+    allowed_domains:
+      - joinindianarmy.nic.in
+    default_fields: ["Defence"]
+    enabled: false
+    status: Verify portal (CAPTCHA-gated homepage)
+
+  - id: joinindiannavy
+    name: Indian Navy
+    category: Defence
+    employer_type: central
+    adapter: careers
+    start_url: https://www.joinindiannavy.gov.in/
+    allowed_domains:
+      - joinindiannavy.gov.in
+      - www.joinindiannavy.gov.in
+    default_fields: ["Defence"]
+    enabled: true
+    status: Active
+
+  - id: agnipathvayu
+    name: Indian Air Force (Agnipath Vayu)
+    category: Defence
+    employer_type: central
+    adapter: careers
+    start_url: https://agnipathvayu.cdac.in/
+    allowed_domains:
+      - agnipathvayu.cdac.in
+      - indianairforce.nic.in
+    default_fields: ["Defence"]
+    enabled: false
+    status: Verify portal (portal unreachable in probe)
+
+  - id: joinindiancoastguard
+    name: Indian Coast Guard
+    category: Defence
+    employer_type: central
+    adapter: careers
+    start_url: https://joinindiancoastguard.cdac.in/
+    allowed_domains:
+      - joinindiancoastguard.cdac.in
+    default_fields: ["Defence"]
+    enabled: true
+    status: Active
+
+  - id: drdo
+    name: Defence Research & Development Organisation (DRDO)
+    category: Defence
+    employer_type: central
+    adapter: careers
+    start_url: https://www.drdo.gov.in/drdo/offerings/vacancies
+    allowed_domains:
+      - drdo.gov.in
+      - www.drdo.gov.in
+      - nats.education.gov.in
+      - apprenticeshipindia.gov.in
+      - www.apprenticeshipindia.gov.in
+    default_fields: ["Defence"]
+    enabled: true
+    status: Active
+
+  # 3. Banks and finance
+  - id: sbi
+    name: State Bank of India (SBI)
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://sbi.bank.in/web/careers/current-openings
+    allowed_domains:
+      - sbi.bank.in
+      - recruitment.sbi.bank.in
+      - ibpsreg.ibps.in
+      - sbi.co.in
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  - id: eximbank
+    name: India Exim Bank
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://www.eximbankindia.in/careers
+    allowed_domains:
+      - eximbankindia.in
+      - www.eximbankindia.in
+      - ibpsreg.ibps.in
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  - id: rbi
+    name: Reserve Bank of India (RBI)
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://opportunities.rbi.org.in/Scripts/Vacancies.aspx
+    allowed_domains:
+      - opportunities.rbi.org.in
+      - rbi.org.in
+      - www.rbi.org.in
+      - rbidocs.rbi.org.in
+      - ibpsreg.ibps.in
+    default_fields: ["Banking"]
+    enabled: false
+    status: Verify portal (CAPTCHA-gated vacancies page; IBPS/PDF active)
+
+  - id: nabard
+    name: National Bank for Agriculture & Rural Development (NABARD)
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://www.nabard.org/
+    allowed_domains:
+      - nabard.org
+      - www.nabard.org
+    default_fields: ["Banking"]
+    enabled: false
+    status: Verify portal (TLS check needed)
+
+  - id: lic
+    name: Life Insurance Corporation of India (LIC)
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://licindia.in/careers
+    allowed_domains:
+      - licindia.in
+      - www.licindia.in
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  # 4. All 14 Maharatna PSUs (Department of Public Enterprises list)
+  - id: ongc
+    name: ONGC
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.ongcindia.com/web/eng/career
+    allowed_domains: ["ongcindia.com", "www.ongcindia.com"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: iocl
+    name: Indian Oil
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://iocl.com/latest-job-opening
+    allowed_domains: ["iocl.com", "www.iocl.com", "ioclapply.com"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: ntpc
+    name: NTPC
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://ntpc.co.in/jobs-ntpc
+    allowed_domains: ["ntpc.co.in", "www.ntpc.co.in", "careers.ntpc.co.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: bhel
+    name: BHEL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://careers.bhel.in/
+    allowed_domains: ["careers.bhel.in", "bhel.com", "www.bhel.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (HTTP 403 WAF block)
+
+  - id: sail
+    name: SAIL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.sailcareers.com/
+    allowed_domains: ["sailcareers.com", "www.sailcareers.com", "sail.co.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: gail
+    name: GAIL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.gailonline.com/
+    allowed_domains: ["gailonline.com", "www.gailonline.com", "careers.gail.co.in"]
+    default_fields: ["PSU"]
+    uses_js: true
+    status: Verify portal (JS careers link)
+
+  - id: bpcl
+    name: BPCL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.bharatpetroleum.in/careers/job-openings
+    allowed_domains: ["bharatpetroleum.in", "www.bharatpetroleum.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: hpcl
+    name: HPCL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://jobs.hpcl.co.in/Recruit_New/
+    allowed_domains: ["jobs.hpcl.co.in", "hindustanpetroleum.com"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: cil
+    name: Coal India
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.coalindia.in/employee-corner/career-cil/
+    allowed_domains: ["coalindia.in", "www.coalindia.in", "d3u7ubx0okog7j.cloudfront.net"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: pgcil
+    name: Power Grid
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.powergrid.in/job-opportunities
+    allowed_domains: ["powergrid.in", "www.powergrid.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: hal
+    name: HAL
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://hal-india.co.in/career
+    allowed_domains: ["hal-india.co.in", "www.hal-india.co.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: oil
+    name: Oil India
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.oil-india.com/
+    allowed_domains: ["oil-india.com", "www.oil-india.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (timeout in probe)
+
+  - id: pfc
+    name: PFC
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://www.pfcindia.com/
+    allowed_domains: ["pfcindia.com", "www.pfcindia.com", "pfcindia.co.in"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (timeout in probe)
+
+  - id: rec
+    name: REC
+    category: Maharatna PSUs (14)
+    employer_type: psu
+    psu_category: maharatna
+    adapter: careers
+    start_url: https://recindia.nic.in/
+    allowed_domains: ["recindia.nic.in", "recindia.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (timeout in probe)
+
+  # 5. Major Navratna PSUs
+  - id: bel
+    name: BEL
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.bel-india.in/
+    allowed_domains: ["bel-india.in", "www.bel-india.in"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (TLS check needed)
+
+  - id: irctc
+    name: IRCTC
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.irctc.com/new-openings.php
+    allowed_domains: ["irctc.com", "www.irctc.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (disallowed in robots.txt)
+
+  - id: nhpc
+    name: NHPC
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.nhpcindia.com/welcome/job
+    allowed_domains:
+      - nhpcindia.com
+      - www.nhpcindia.com
+      - nats.education.gov.in
+      - apprenticeshipindia.gov.in
+      - www.apprenticeshipindia.gov.in
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: nmdc
+    name: NMDC
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.nmdc.co.in/careers
+    allowed_domains: ["nmdc.co.in", "www.nmdc.co.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: nalco
+    name: NALCO
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://nalcoindia.com/
+    allowed_domains: ["nalcoindia.com", "www.nalcoindia.com", "nalcoindia.co.in"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (TLS check needed)
+
+  - id: railtel
+    name: RailTel
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.railtel.in/
+    allowed_domains: ["railtel.in", "www.railtel.in", "railtelindia.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (TLS check needed)
+
+  - id: rites
+    name: RITES
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.rites.com/
+    allowed_domains: ["rites.com", "www.rites.com"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify portal (TLS check needed)
+
+  - id: mdl
+    name: Mazagon Dock
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://mazagondock.in/English/career/Career-Executives
+    allowed_domains: ["mazagondock.in", "www.mazagondock.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: rcf
+    name: Rashtriya Chemicals and Fertilizers (RCF)
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.rcfltd.com/hrrecruitment/recruitment-1
+    allowed_domains:
+      - rcfltd.com
+      - www.rcfltd.com
+      - ibpsreg.ibps.in
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  # 6. Major Miniratna PSUs
+  - id: aai
+    name: Airports Authority of India (AAI)
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://aai.aero.in/en/careers/recruitment
+    allowed_domains: ["aai.aero.in", "aai.aero", "www.aai.aero"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: bsnl
+    name: BSNL
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://bsnl.co.in/
+    allowed_domains: ["bsnl.co.in", "www.bsnl.co.in"]
+    default_fields: ["PSU"]
+    enabled: false
+    status: Verify careers subpage
+
+  - id: beml
+    name: BEML
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://www.bemlindia.in/careers/
+    allowed_domains: ["bemlindia.in", "www.bemlindia.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: bdl
+    name: Bharat Dynamics (BDL)
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://bdl-india.in/recruitments
+    allowed_domains: ["bdl-india.in", "www.bdl-india.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: csl
+    name: Cochin Shipyard
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://cochinshipyard.in/Careers
+    allowed_domains: ["cochinshipyard.in", "www.cochinshipyard.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: grse
+    name: GRSE
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://grse.in/career/
+    allowed_domains: ["grse.in", "www.grse.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: midhani
+    name: Mishra Dhatu Nigam (MIDHANI)
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://midhani-india.in/department_hrd/career-at-midhani/
+    allowed_domains: ["midhani-india.in", "www.midhani-india.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: wapcos
+    name: WAPCOS
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://www.wapcos.co.in/hindi/career/
+    allowed_domains: ["wapcos.co.in", "www.wapcos.co.in", "rep.wapcos.co.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  # 7. Lead-confirmed Railways, Ministries, Banks, Research & State Commissions
+  - id: rrcer
+    name: Railway Recruitment Cell, Eastern Railway (RRC ER)
+    category: Railways, Ministries & State Commissions
+    employer_type: central
+    adapter: careers
+    start_url: https://www.rrcer.org/
+    allowed_domains: ["rrcer.org", "www.rrcer.org"]
+    default_fields: ["Railways"]
+    enabled: true
+    status: Active
+
+  - id: barc
+    name: Bhabha Atomic Research Centre (BARC / DAE)
+    category: Railways, Ministries & State Commissions
+    employer_type: central
+    adapter: careers
+    start_url: https://www.barc.gov.in/
+    allowed_domains: ["barc.gov.in", "www.barc.gov.in", "barcocesexam.in", "www.barcocesexam.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: bom
+    name: Bank of Maharashtra
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://bankofmaharashtra.bank.in/current-openings
+    allowed_domains: ["bankofmaharashtra.bank.in", "www.bankofmaharashtra.bank.in", "bankofmaharashtra.in", "ibpsreg.ibps.in"]
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  - id: bob
+    name: Bank of Baroda
+    category: Banks and finance
+    employer_type: bank
+    adapter: careers
+    start_url: https://www.bankofbaroda.in/Career.htm
+    allowed_domains: ["bankofbaroda.bank.in", "www.bankofbaroda.bank.in", "bankofbaroda.in", "www.bankofbaroda.in", "ibpsreg.ibps.in"]
+    default_fields: ["Banking"]
+    enabled: true
+    status: Active
+
+  - id: gridindia
+    name: Grid Controller of India (GRID-INDIA)
+    category: Major Miniratna PSUs
+    employer_type: psu
+    psu_category: miniratna-1
+    adapter: careers
+    start_url: https://grid-india.in/hi/careers/engagement-of-apprentices
+    allowed_domains: ["grid-india.in", "www.grid-india.in", "webcdn.grid-india.in", "nats.education.gov.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: ipa
+    name: Indian Ports Association (IPA / ALHW)
+    category: Railways, Ministries & State Commissions
+    employer_type: central
+    adapter: careers
+    start_url: https://www.ipa.org.in/
+    allowed_domains: ["ipa.org.in", "www.ipa.org.in", "jnport.gov.in", "www.jnport.gov.in"]
+    default_fields: ["PSU"]
+    enabled: true
+    status: Active
+
+  - id: isi
+    name: Indian Statistical Institute (ISI)
+    category: Railways, Ministries & State Commissions
+    employer_type: central
+    adapter: careers
+    start_url: https://www.isical.ac.in/
+    allowed_domains: ["isical.ac.in", "www.isical.ac.in"]
+    default_fields: ["UPSC"]
+    enabled: true
+    status: Active
+
+  - id: ircon
+    name: IRCON International Limited
+    category: Major Navratna PSUs
+    employer_type: psu
+    psu_category: navratna
+    adapter: careers
+    start_url: https://www.ircon.org/
+    allowed_domains: ["ircon.org", "www.ircon.org", "mhrdnats.gov.in", "nats.education.gov.in"]
+    default_fields: ["Railways", "PSU"]
+    enabled: true
+    status: Active
+
+  - id: gssc
+    name: Goa Staff Selection Commission (GSSC)
+    category: Railways, Ministries & State Commissions
+    employer_type: state
+    adapter: careers
+    start_url: https://gssc.goa.gov.in/recruitment/candidates/advertisements/
+    allowed_domains: ["gssc.goa.gov.in", "www.gssc.goa.gov.in", "cbes.goa.gov.in"]
+    default_fields: ["State PSC"]
+    enabled: true
+    status: Active

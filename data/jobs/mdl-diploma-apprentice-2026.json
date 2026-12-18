@@ -1,0 +1,81 @@
+{
+  "id": "mdl-diploma-apprentice-2026",
+  "slug": "mazagon-dock-diploma-apprentice-30-posts-2026",
+  "title": "Diploma Apprentice (Engineering \u2014 30 Seats)",
+  "organization": "Mazagon Dock Shipbuilders Limited (MDL)",
+  "source": "mdl",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "apprentice",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 30,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Civil Engineering",
+      "Computer Engineering",
+      "Electrical Engineering",
+      "Mechanical Engineering"
+    ],
+    "extra": [
+      "State Board / Recognized University Engineering Diploma in Civil, Computer/IT, Electrical, or Mechanical",
+      "1-year training governed by BOAT-WR"
+    ]
+  },
+  "qualification_text": "Engineering Diploma in Civil, Computer/IT, Electrical, or Mechanical",
+  "age": {
+    "min": 18,
+    "max": 27,
+    "as_on": "2027-03-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "SC": 5,
+      "ST": 5,
+      "OBC": 3,
+      "PwBD": 10
+    }
+  },
+  "fee": {},
+  "pay": "Rs. 10,900/month stipend (Rs. 5,450 MDL + Rs. 5,450 GoI DBT)",
+  "selection": [
+    "Document Verification & Interview at MDL Mumbai"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-16",
+    "apply_start": "2026-12-17",
+    "last_date": "2027-01-06",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register & submit online on MDL Apprentice Portal (mazagondock.in -> Career -> Apprentice) by 06-01-2027."
+  ],
+  "links": {
+    "apply": "https://mazagondock.in/app/mdlapprentice/login.aspx",
+    "notification_pdf": "https://mazagondock.in/app/writereaddata/career/MDL_ATS_Rules_Regulations_BOAT_Batch_2026_27_1216202651228PM.pdf",
+    "website": "https://mazagondock.in/English/career/Career-Apprentice"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last Date of Online Application through MDL Apprentice Portal 06-01-2027",
+      "page": 5
+    },
+    "age": {
+      "quote": "Age relaxation by 5 yrs. for SC/ST, 3 yrs. for OBC-NCL and 10 yrs. for Physically challenged",
+      "page": 2
+    }
+  },
+  "source_hash": "e84d91eb74c09e4afca784fa9966a017ea63a574ec8ec268a3b130830976aaf2",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

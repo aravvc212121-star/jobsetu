@@ -1,0 +1,73 @@
+{
+  "id": "drdo-sag-paid-internship-2026",
+  "slug": "drdo-sag-delhi-paid-internship-ug-pg-2026",
+  "title": "Paid Internship (Final-Year Engg / Science UG & PG Students) \u2014 DRDO SAG, Delhi",
+  "organization": "DRDO (SAG Delhi)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 14,
+  "qualification": {
+    "min_level": "12th",
+    "degrees": [],
+    "streams": [
+      "CS/AI/IT",
+      "Cyber Security",
+      "ECE/EIE",
+      "Physics",
+      "Mathematics/Statistics"
+    ],
+    "extra": [
+      "Final-year full-time pursuing B.E./B.Tech (4th yr) or M.E./M.Tech/M.Sc (2nd yr) with no backlogs in any semester",
+      "Minimum 75% or 7.5 CGPA and above from AICTE/UGC approved institute + College NOC (Annexure-I)"
+    ]
+  },
+  "qualification_text": "Pursuing final-year B.E./B.Tech or M.E./M.Tech/M.Sc (CS/AI/ECE/Physics/Maths) with >= 75% or 7.5 CGPA",
+  "age": {
+    "min": null,
+    "max": null,
+    "as_on": null,
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 30,000 total stipend for 6 months (Rs. 15,000 after 3rd month + Rs. 15,000 after 6th month)",
+  "selection": [
+    "Merit Screening (CGPA / Interview as required)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "apply_start": "2026-12-08",
+    "last_date": "2026-12-18",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Email filled application form, College NOC (Annexure-I), marksheets, Aadhaar, and College ID to saghr.sag@gov.in before 18 Dec 2026 (End Date on DRDO portal)."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/sag-delhi-invites-ug-pg-engineeringscience-students-6-month-paid-internship",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtSAG08122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for receipt of online applications shall be 10 days from the date of publication of this advertisement on DRDO website.",
+      "page": 2
+    }
+  },
+  "source_hash": "501a3c3bde4490e98282b8d519b531f052165963d4a871958258705da401bc81",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

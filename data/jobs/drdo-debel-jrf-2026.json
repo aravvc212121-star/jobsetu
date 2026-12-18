@@ -1,0 +1,80 @@
+{
+  "id": "drdo-debel-jrf-2026",
+  "slug": "drdo-debel-bengaluru-jrf-physics-material-science-2026",
+  "title": "Junior Research Fellow (JRF-PHY) \u2014 DRDO DEBEL, Bengaluru",
+  "organization": "DRDO (DEBEL Bengaluru)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 1,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Physics",
+      "Material Science"
+    ],
+    "extra": [
+      "M.Sc. Physics or B.E./B.Tech. Material Science & Engg in 1st Division with valid NET/GATE, OR M.E./M.Tech. Material Science 1st Division at both UG & PG",
+      "2-year initial JRF tenure (upgradable to SRF); email scanned single PDF to hrd.debel.debel@gov.in"
+    ]
+  },
+  "qualification_text": "M.Sc. Physics / B.E./B.Tech. Material Science (1st Div) with NET/GATE, or M.E./M.Tech. Material Science",
+  "age": {
+    "min": null,
+    "max": 28,
+    "as_on": "2027-01-07",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5
+    }
+  },
+  "fee": {},
+  "pay": "DRDO Junior Research Fellowship norms",
+  "selection": [
+    "Application Screening",
+    "Written Test / Interview at DEBEL Bengaluru"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-17",
+    "apply_start": "2026-12-17",
+    "last_date": "2027-01-07",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Download and fill the application form from the DEBEL vacancy notification PDF.",
+    "Combine the signed form, certificates, and GATE/NET scorecard into one PDF (JRF-PHY_NAME_DATE.pdf) and email to hrd.debel.debel@gov.in by 07 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/debel-bengaluru-invites-applications-award-junior-research-fellow-jrf",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtDEBEL17122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/offerings/vacancies"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "THE CLOSING DATE OF RECEIPT OF APPLICATIONS is 07Jan 2027.",
+      "page": 1
+    },
+    "age": {
+      "quote": "The upper age limit for JRF is maximum 28 years as on the closing date of receipt of applications.",
+      "page": 1
+    }
+  },
+  "source_hash": "21b667608f5e9b1e468820569845d8bcacaa08824b48f27581cac15c40eb7516",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

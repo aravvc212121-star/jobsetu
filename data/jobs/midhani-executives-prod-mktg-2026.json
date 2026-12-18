@@ -1,0 +1,90 @@
+{
+  "id": "midhani-executives-prod-mktg-2026",
+  "slug": "midhani-managers-and-assistant-manager-production-marketing-backlog-2026",
+  "title": "Assistant Manager / Manager / Senior Manager (Production, Maintenance & Marketing)",
+  "organization": "Mishra Dhatu Nigam Limited (MIDHANI)",
+  "source": "midhani",
+  "employer_type": "psu",
+  "psu_category": "miniratna-1",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 6,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Metallurgy",
+      "Material Science",
+      "Mechanical",
+      "Production Engineering"
+    ],
+    "extra": [
+      "6 executive backlog vacancies (OBC/SC/ST): AM (1 ST, 2 yrs exp, max 35y), Dy Mgr (1 SC, 4 yrs, max 40y), Mgr (1 OBC 43y / 1 SC 45y, 7 yrs, 60% marks / 50% SC), Sr Mgr Prod (1 ST, 10 yrs, max 50y), Sr Mgr Mktg Rohtak (1 OBC, B.Tech+MBA Mktg, 10 yrs, max 48y)"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech (Metallurgy/Material Science/Mech/Prod; MBA for Marketing) + 2-10 yrs experience (SC/ST/OBC Backlog)",
+  "age": {
+    "min": null,
+    "max": 50,
+    "as_on": "2026-12-09",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {
+    "General": 500,
+    "OBC": 500,
+    "EWS": 500,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Ex-Servicemen": 0
+  },
+  "pay": "Rs. 40,000-1,40,000 to Rs. 70,000-2,00,000 IDA (CTC ~Rs. 10.7L to 18.7L)",
+  "selection": [
+    "Screening of Applications",
+    "Personal Interview (Written test if applicants are large)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "apply_start": "2026-12-09",
+    "last_date": "2027-01-08",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Send filled offline application format + experience & CTC proofs + Rs. 500 DD (exempt SC/ST/PwD/ESM) by Post/Courier to Manager (HR), MIDHANI, Hyderabad before 08 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://midhani-india.in/department_hrd/career-at-midhani/",
+    "notification_pdf": "https://midhani-india.in/WordPress-content/uploads/2018/11/Detailed-Advertisement_SRD_Final_English.pdf",
+    "website": "https://midhani-india.in/department_hrd/career-at-midhani/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "on or before 08 Jan 2027.",
+      "page": 5
+    },
+    "age": {
+      "quote": "Age, qualification & experience stipulated above should be as on 09 Dec 2026.",
+      "page": 2
+    },
+    "fee": {
+      "quote": "Rs. 500/-",
+      "page": 5
+    }
+  },
+  "source_hash": "6cb60aa4a7c3b4375d300658792e43559400ea73491f7ba37352286c62239bbe",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

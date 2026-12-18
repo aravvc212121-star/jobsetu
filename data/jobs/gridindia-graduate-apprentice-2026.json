@@ -1,0 +1,78 @@
+{
+  "id": "gridindia-graduate-apprentice-2026",
+  "slug": "grid-india-graduate-apprentice-52-posts-2026",
+  "title": "Graduate Apprentice (Electrical, CS/IT, Civil, HR & Finance \u2014 52 Posts)",
+  "organization": "Grid Controller of India Limited (GRID-INDIA)",
+  "source": "gridindia",
+  "employer_type": "psu",
+  "psu_category": "miniratna-1",
+  "job_type": "apprentice",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 52,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Electrical",
+      "Computer Science / IT",
+      "Civil",
+      "HR",
+      "Finance"
+    ],
+    "extra": [
+      "Full-time regular B.E./B.Tech (Electrical 17, CS/IT 17, Civil 6) or 3-yr BA/BBA/B.Com (HR 6, Finance 6), passed within last 2 years",
+      "Must register on NATS (nats.education.gov.in) first and have Aadhaar-seeded DBT bank account",
+      "Apply for ONLY one region (New Delhi, Mumbai, Bengaluru, Kolkata, Guwahati/Shillong)"
+    ]
+  },
+  "qualification_text": "Full-time B.E./B.Tech (Electrical, CS/IT, Civil) or 3-yr B.A./B.B.A./B.Com (passed within last 2 years) + NATS",
+  "age": {
+    "min": 18,
+    "max": 28,
+    "as_on": "2027-01-14",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 20,000/month stipend (inclusive of GoI DBT)",
+  "selection": [
+    "Merit Weightage: Qualifying Degree Marks (85%) + Personal Interview (15%)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "apply_start": "2026-12-15",
+    "last_date": "2027-01-14",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Complete NATS enrollment on https://nats.education.gov.in/ and then submit online on GRID-INDIA portal before 14.01.2027 (23:45 hrs)."
+  ],
+  "links": {
+    "apply": "https://grid-india.in/hi/careers/engagement-of-apprentices",
+    "notification_pdf": "https://webcdn.grid-india.in/files/grdw/2026/12/Advt%20Apprentice%202026-27%20-%20FINAL_196.pdf",
+    "website": "https://grid-india.in/hi/careers/engagement-of-apprentices"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for Online submission of Application 14.01.2027 at 23:45 hours",
+      "page": 4
+    },
+    "age": {
+      "quote": "28 years (as on the closing date of application).",
+      "page": 2
+    }
+  },
+  "source_hash": "ceed2d9d96356fd3ee144d9bd8df0f2c83b7dcb618c997e1e674edd1204d6ee7",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

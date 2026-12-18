@@ -1,0 +1,488 @@
+{
+  "last_updated": "2026-12-18T12:25:00+05:30",
+  "coverage_note": "JobSetu lists only jobs from the official sources below. PSU categories follow the Department of Public Enterprises (dpe.gov.in) schedule, rechecked twice a year.",
+  "groups": [
+    {
+      "category": "Core recruiters",
+      "description": "Verified and active in the scraper pipeline.",
+      "sources": [
+        {
+          "id": "upsc",
+          "name": "Union Public Service Commission (UPSC)",
+          "url": "https://www.upsc.gov.in/active-examinations/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "ssc",
+          "name": "Staff Selection Commission (SSC)",
+          "url": "https://ssc.gov.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "ibps",
+          "name": "Institute of Banking Personnel Selection (IBPS)",
+          "url": "https://www.ibps.in/index.php/recruitment/",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:06:59+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "rrb",
+          "name": "Railway Recruitment Boards (RRB)",
+          "url": "https://www.rrbapply.gov.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:07:21+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "upsssc",
+          "name": "Uttar Pradesh Subordinate Services Selection Commission (UPSSSC)",
+          "url": "https://upsssc.gov.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:07:22+05:30",
+          "status": "Active"
+        }
+      ]
+    },
+    {
+      "category": "Defence",
+      "description": "NDA and CDS are covered through UPSC; Defence portals verified directly before enabling.",
+      "sources": [
+        {
+          "id": "joinindianarmy",
+          "name": "Indian Army",
+          "url": "https://joinindianarmy.nic.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (CAPTCHA-gated homepage)"
+        },
+        {
+          "id": "joinindiannavy",
+          "name": "Indian Navy",
+          "url": "https://www.joinindiannavy.gov.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "agnipathvayu",
+          "name": "Indian Air Force (Agnipath Vayu)",
+          "url": "https://agnipathvayu.cdac.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (portal unreachable in probe)"
+        },
+        {
+          "id": "joinindiancoastguard",
+          "name": "Indian Coast Guard",
+          "url": "https://joinindiancoastguard.cdac.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "drdo",
+          "name": "Defence Research & Development Organisation (DRDO)",
+          "url": "https://www.drdo.gov.in/drdo/offerings/vacancies",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        }
+      ]
+    },
+    {
+      "category": "Banks and finance",
+      "description": "Major public sector banks, regulators, and insurance recruiters.",
+      "sources": [
+        {
+          "id": "sbi",
+          "name": "State Bank of India (SBI)",
+          "url": "https://sbi.bank.in/web/careers/current-openings",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "eximbank",
+          "name": "India Exim Bank",
+          "url": "https://www.eximbankindia.in/careers",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "rbi",
+          "name": "Reserve Bank of India (RBI)",
+          "url": "https://opportunities.rbi.org.in/Scripts/Vacancies.aspx",
+          "enabled": false,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Verify portal (CAPTCHA-gated vacancies page; IBPS/PDF active)"
+        },
+        {
+          "id": "nabard",
+          "name": "National Bank for Agriculture & Rural Development (NABARD)",
+          "url": "https://www.nabard.org/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (TLS check needed)"
+        },
+        {
+          "id": "lic",
+          "name": "Life Insurance Corporation of India (LIC)",
+          "url": "https://licindia.in/careers",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "bom",
+          "name": "Bank of Maharashtra",
+          "url": "https://bankofmaharashtra.bank.in/current-openings",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "bob",
+          "name": "Bank of Baroda",
+          "url": "https://www.bankofbaroda.in/Career.htm",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        }
+      ]
+    },
+    {
+      "category": "Maharatna PSUs (14)",
+      "description": "Official Maharatna CPSEs (Department of Public Enterprises categories, rechecked twice a year).",
+      "sources": [
+        {
+          "id": "ongc",
+          "name": "ONGC",
+          "url": "https://www.ongcindia.com/web/eng/career",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "iocl",
+          "name": "Indian Oil",
+          "url": "https://iocl.com/latest-job-opening",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "ntpc",
+          "name": "NTPC",
+          "url": "https://ntpc.co.in/jobs-ntpc",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "bhel",
+          "name": "BHEL",
+          "url": "https://careers.bhel.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (HTTP 403 WAF block)"
+        },
+        {
+          "id": "sail",
+          "name": "SAIL",
+          "url": "https://www.sailcareers.com/",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "gail",
+          "name": "GAIL",
+          "url": "https://www.gailonline.com/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (JS careers link)"
+        },
+        {
+          "id": "bpcl",
+          "name": "BPCL",
+          "url": "https://www.bharatpetroleum.in/careers/job-openings",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "hpcl",
+          "name": "HPCL",
+          "url": "https://jobs.hpcl.co.in/Recruit_New/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "cil",
+          "name": "Coal India",
+          "url": "https://www.coalindia.in/employee-corner/career-cil/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "pgcil",
+          "name": "Power Grid",
+          "url": "https://www.powergrid.in/job-opportunities",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "hal",
+          "name": "HAL",
+          "url": "https://hal-india.co.in/career",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "oil",
+          "name": "Oil India",
+          "url": "https://www.oil-india.com/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (timeout in probe)"
+        },
+        {
+          "id": "pfc",
+          "name": "PFC",
+          "url": "https://www.pfcindia.com/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (timeout in probe)"
+        },
+        {
+          "id": "rec",
+          "name": "REC",
+          "url": "https://recindia.nic.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (timeout in probe)"
+        }
+      ]
+    },
+    {
+      "category": "Major Navratna PSUs",
+      "description": "Major Navratna CPSEs using the shared careers page adapter.",
+      "sources": [
+        {
+          "id": "bel",
+          "name": "BEL",
+          "url": "https://www.bel-india.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (TLS check needed)"
+        },
+        {
+          "id": "irctc",
+          "name": "IRCTC",
+          "url": "https://www.irctc.com/new-openings.php",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (disallowed in robots.txt)"
+        },
+        {
+          "id": "nhpc",
+          "name": "NHPC",
+          "url": "https://www.nhpcindia.com/welcome/job",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "nmdc",
+          "name": "NMDC",
+          "url": "https://www.nmdc.co.in/careers",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "nalco",
+          "name": "NALCO",
+          "url": "https://nalcoindia.com/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (TLS check needed)"
+        },
+        {
+          "id": "railtel",
+          "name": "RailTel",
+          "url": "https://www.railtel.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (TLS check needed)"
+        },
+        {
+          "id": "rites",
+          "name": "RITES",
+          "url": "https://www.rites.com/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify portal (TLS check needed)"
+        },
+        {
+          "id": "mdl",
+          "name": "Mazagon Dock",
+          "url": "https://mazagondock.in/English/career/Career-Executives",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "rcf",
+          "name": "Rashtriya Chemicals and Fertilizers (RCF)",
+          "url": "https://www.rcfltd.com/hrrecruitment/recruitment-1",
+          "enabled": true,
+          "last_checked": "2026-12-18T03:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "ircon",
+          "name": "IRCON International Limited",
+          "url": "https://www.ircon.org/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        }
+      ]
+    },
+    {
+      "category": "Major Miniratna PSUs",
+      "description": "Major Miniratna CPSEs using the shared careers page adapter.",
+      "sources": [
+        {
+          "id": "aai",
+          "name": "Airports Authority of India (AAI)",
+          "url": "https://aai.aero.in/en/careers/recruitment",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "bsnl",
+          "name": "BSNL",
+          "url": "https://bsnl.co.in/",
+          "enabled": false,
+          "last_checked": null,
+          "status": "Verify careers subpage"
+        },
+        {
+          "id": "beml",
+          "name": "BEML",
+          "url": "https://www.bemlindia.in/careers/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:25:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "bdl",
+          "name": "Bharat Dynamics (BDL)",
+          "url": "https://bdl-india.in/recruitments",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "csl",
+          "name": "Cochin Shipyard",
+          "url": "https://cochinshipyard.in/Careers",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "grse",
+          "name": "GRSE",
+          "url": "https://grse.in/career/",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "midhani",
+          "name": "Mishra Dhatu Nigam (MIDHANI)",
+          "url": "https://midhani-india.in/department_hrd/career-at-midhani/",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "wapcos",
+          "name": "WAPCOS",
+          "url": "https://www.wapcos.co.in/hindi/career/",
+          "enabled": true,
+          "last_checked": "2026-12-18T11:30:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "gridindia",
+          "name": "Grid Controller of India (GRID-INDIA)",
+          "url": "https://grid-india.in/hi/careers/engagement-of-apprentices",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        }
+      ]
+    },
+    {
+      "category": "Railways, Ministries & State Commissions",
+      "description": "",
+      "sources": [
+        {
+          "id": "rrcer",
+          "name": "Railway Recruitment Cell, Eastern Railway (RRC ER)",
+          "url": "https://www.rrcer.org/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "barc",
+          "name": "Bhabha Atomic Research Centre (BARC / DAE)",
+          "url": "https://www.barc.gov.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "ipa",
+          "name": "Indian Ports Association (IPA / ALHW)",
+          "url": "https://www.ipa.org.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "isi",
+          "name": "Indian Statistical Institute (ISI)",
+          "url": "https://www.isical.ac.in/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        },
+        {
+          "id": "gssc",
+          "name": "Goa Staff Selection Commission (GSSC)",
+          "url": "https://gssc.goa.gov.in/recruitment/candidates/advertisements/",
+          "enabled": true,
+          "last_checked": "2026-12-18T12:15:00+05:30",
+          "status": "Active"
+        }
+      ]
+    }
+  ]
+}

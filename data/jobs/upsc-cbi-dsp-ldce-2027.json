@@ -1,0 +1,78 @@
+{
+  "id": "upsc-cbi-dsp-ldce-2027",
+  "slug": "upsc-cbi-deputy-superintendent-of-police-ldce-2027",
+  "title": "CBI Deputy Superintendent of Police (LDCE 2027 \u2014 14 Posts)",
+  "organization": "Union Public Service Commission (UPSC)",
+  "source": "upsc",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "UPSC",
+    "Police"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 14,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [],
+    "extra": [
+      "Limited Departmental Competitive Examination restricted to eligible serving CBI Inspectors/officers as per DoPT Gazette Rules dated 16.12.2026",
+      "Hard copy of online form must also be routed through proper channel to CBI HQ by 20.01.2027"
+    ]
+  },
+  "qualification_text": "Restricted Departmental Exam (LDCE) for eligible serving CBI categories (DoPT Rules dated 16.12.2026)",
+  "age": {
+    "min": null,
+    "max": null,
+    "as_on": null,
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": null,
+  "selection": [
+    "Written Examination (27-28 Feb 2027 at New Delhi)",
+    "Departmental Service Record / Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-16",
+    "apply_start": "2026-12-16",
+    "last_date": "2027-01-05",
+    "fee_last_date": null,
+    "exams": [
+      {
+        "name": "CBI DSP LDCE 2027 Exam (New Delhi)",
+        "when": "27 & 28 Feb 2027"
+      }
+    ]
+  },
+  "how_to_apply": [
+    "Apply online on https://upsconline.nic.in using UPSC URN & CAF by 05.01.2027 (06:00 PM) and route printout via proper channel to CBI HQ, New Delhi by 20.01.2027."
+  ],
+  "links": {
+    "apply": "https://upsconline.nic.in/",
+    "notification_pdf": "https://www.upsc.gov.in/uploads/2026/11/Notif-CBI-DSP-LDCE-2027-Engl-161226.pdf",
+    "website": "https://www.upsc.gov.in/active-examinations/cbi-dsp-ldce-3/"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "The Online Application can be filled from 16.12.2026 to 05.01.2027 (till 06:00 P.M.).",
+      "page": 4
+    },
+    "vacancies": {
+      "quote": "The Tentative number of vacancies are 14 (UR-12, SC-01 and ST-01).",
+      "page": 3
+    }
+  },
+  "source_hash": "c78c509d3f446b4ec2ac8bc4e0162b553ee17c57c3f5a2a194511c5c5b75318f",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

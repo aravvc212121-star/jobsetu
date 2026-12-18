@@ -1,0 +1,90 @@
+{
+  "id": "rcf-boiler-operator-gr3-2026",
+  "slug": "rcf-boiler-operator-grade-iii-advt-05122026",
+  "title": "Boiler Operator Grade III (A5 Grade — Advt 05122026)",
+  "organization": "Rashtriya Chemicals and Fertilizers Limited (RCF)",
+  "source": "rcf",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 2,
+  "qualification": {
+    "min_level": "iti",
+    "degrees": [],
+    "streams": [
+      "Boiler Attendant"
+    ],
+    "extra": [
+      "10th (SSC) + Certificate of Competency as Second Class Boiler Attendant OR NCVT in Boiler Attendant Trade / Diploma endorsed as equivalent",
+      "Minimum 2 years post-qualification experience as Boiler Attendant / Operator",
+      "Rotating night shifts and physical fitness required"
+    ]
+  },
+  "qualification_text": "10th (SSC) + Second Class Boiler Attendant Competency Certificate / NCVT Boiler Attendant ITI / endorsed Diploma + 2 years experience",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-12-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 700,
+    "OBC": 700,
+    "EWS": 700,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0
+  },
+  "pay": "Rs. 20,000-55,000 (Grade A5; ~Rs. 44,600/month gross)",
+  "selection": [
+    "Online Document Scrutiny",
+    "Skill Test (100 Marks)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-14",
+    "apply_start": "2026-12-19",
+    "last_date": "2027-01-02",
+    "fee_last_date": "2027-01-02",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register online between 19.12.2026 (8:00 AM) and 02.01.2027 (5:00 PM) at www.rcfltd.com -> HR -> Recruitment.",
+    "Upload Permanent Second Class Boiler Attendant Competency Certificate & 2-year experience proof."
+  ],
+  "links": {
+    "apply": "https://www.rcfltd.com/hrrecruitment/recruitment-1",
+    "notification_pdf": "https://www.rcfltd.com/files/Final%20Detailed%20Advertisement%20direct%20skill%20test%2014122026.pdf",
+    "website": "https://www.rcfltd.com/hrrecruitment/recruitment-1"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for on-line registration of application by candidates 02.01.2027 at 5:00 pm",
+      "page": 22
+    },
+    "qualification": {
+      "quote": "SSC Examination passed and NCVT in Boiler Attendant Trade with the Endorsement of the Director of Steam Boilers",
+      "page": 5
+    },
+    "age": {
+      "quote": "For Unreserved / EWS Category – 30 years",
+      "page": 4
+    }
+  },
+  "source_hash": "fb460bba4ab731f28c3f6eca35f10e70e19e6da4284f48bc53576472d1778213",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

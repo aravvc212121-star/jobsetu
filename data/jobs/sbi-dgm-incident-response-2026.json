@@ -1,0 +1,96 @@
+{
+  "id": "sbi-dgm-incident-response-2026",
+  "slug": "sbi-dgm-incident-response-sco-2026",
+  "title": "DGM (Incident Response) — Specialist Cadre Officer",
+  "organization": "State Bank of India",
+  "source": "sbi",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "contract",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 1,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Computer Science",
+      "Information Technology",
+      "Cybersecurity",
+      "Electronics & Communications"
+    ],
+    "extra": [
+      "Also accepts MCA or M.E./M.Tech/M.Sc in Computer Science / IT / Cybersecurity / Electronics",
+      "15+ years experience in Information Security including 8-10 years in Incident Response"
+    ]
+  },
+  "qualification_text": "B.E./B.Tech or MCA/M.E./M.Tech/M.Sc in CS/IT/Cybersecurity/Electronics + 15+ years Information Security experience",
+  "age": {
+    "min": null,
+    "max": 50,
+    "as_on": "2026-11-30",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {
+    "General": 750,
+    "OBC": 750,
+    "EWS": 750,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0
+  },
+  "pay": "Negotiable Annual CTC (90% Fixed, 10% Variable; 3+2 years contract)",
+  "selection": [
+    "Shortlisting",
+    "Interview",
+    "CTC Negotiation"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-10",
+    "apply_start": "2026-12-10",
+    "last_date": "2026-12-31",
+    "fee_last_date": "2026-12-31",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online through SBI Careers (CRPD/SCO/2026-27/35) between 10.12.2026 and 31.12.2026.",
+    "Upload resume, ID proof, qualification certificates, experience certificates, Form-16/ITR/salary slips and CTC negotiation form."
+  ],
+  "links": {
+    "apply": "https://recruitment.sbi.bank.in/crpd-sco-2026-27-35/apply",
+    "notification_pdf": "https://sbi.bank.in/documents/77530/57941334/FINAL++ADVT+SCO+35++%281%29.pdf/7d8f73bd-bdec-6ff8-e50d-9dfea328a33e?t=1796884969238",
+    "website": "https://sbi.bank.in/web/careers/current-openings"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "ONLINE REGISTRATION OF APPLICATION & PAYMENT OF FEES: FROM 10.12.2026 TO 31.12.2026",
+      "page": 2
+    },
+    "age": {
+      "quote": "AGE: Maximum 50 years (As on 30.11.2026)",
+      "page": 2
+    },
+    "qualification": {
+      "quote": "BE / BTech (Computer Science/Computer Science & Engineering / Information Technology",
+      "page": 2
+    },
+    "fee": {
+      "quote": "750/- ( Seven Hundred Fifty only) for General/EWS /OBC candidates and no fees/intimation charges for SC/ ST/ PwBD candidates",
+      "page": 8
+    }
+  },
+  "source_hash": "a2293286a9b21d0de26e0bd1777c98e1ab450d2de40e5d1f427c6052e90db439",
+  "published_at": "2026-12-18T03:25:00+05:30",
+  "updated_at": "2026-12-18T03:25:00+05:30",
+  "last_checked_at": "2026-12-18T03:25:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,309 @@
+@import "tailwindcss";
+
+:root {
+  --color-text: #1b2540;
+  --color-navy: #1b2a4a;
+  --color-navy-hover: #142039;
+  --color-muted: #5b6480;
+  --color-menu: #4a5370;
+  --color-green: #17734a;
+  --color-green-hover: #125c3b;
+  --color-orange: #e8890c;
+  --color-page: #f6f4ef;
+  --color-card: #ffffff;
+  --color-border: #e4e0d6;
+  --color-input-border: #d4cfc2;
+  --color-footer-text: #d5dcef;
+
+  --tag-amber-bg: #fdecc8;
+  --tag-amber-text: #7a4300;
+  --tag-red-bg: #fde2e0;
+  --tag-red-text: #9b1c14;
+  --tag-green-bg: #dcf1e5;
+  --tag-green-text: #115a37;
+  --tag-blue-bg: #e3e9f8;
+  --tag-blue-text: #1b2a4a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--color-page);
+  color: var(--color-text);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-navy);
+  outline-offset: 2px;
+}
+
+.jobsetu-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+@media (min-width: 760px) {
+  .jobsetu-container {
+    padding-inline: 32px;
+  }
+}
+
+.jobsetu-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.jobsetu-hero-title {
+  font-size: 32px;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--color-text);
+  max-width: 780px;
+}
+
+@media (min-width: 760px) {
+  .jobsetu-hero-title {
+    font-size: 46px;
+  }
+}
+
+.jobsetu-section-title {
+  font-size: 24px;
+  line-height: 1.25;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.jobsetu-card-title {
+  font-size: 17px;
+  line-height: 1.35;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.jobsetu-input {
+  height: 44px;
+  width: 100%;
+  border-radius: 10px;
+  border: 1px solid var(--color-input-border);
+  background-color: #ffffff;
+  padding: 0 12px;
+  font-size: 15px;
+  color: var(--color-text);
+}
+
+.jobsetu-input:focus {
+  border-color: var(--color-navy);
+}
+
+.jobsetu-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 0 18px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.jobsetu-btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.jobsetu-btn-sm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.jobsetu-btn-navy {
+  background-color: var(--color-navy);
+  color: #ffffff;
+  border: 1px solid var(--color-navy);
+}
+
+.jobsetu-btn-navy:hover:not(:disabled) {
+  background-color: var(--color-navy-hover);
+}
+
+.jobsetu-btn-green {
+  background-color: var(--color-green);
+  color: #ffffff;
+  border: 1px solid var(--color-green);
+}
+
+.jobsetu-btn-green:hover:not(:disabled) {
+  background-color: var(--color-green-hover);
+}
+
+.jobsetu-btn-outline {
+  background-color: #ffffff;
+  color: var(--color-navy);
+  border: 1px solid var(--color-input-border);
+}
+
+.jobsetu-btn-outline:hover:not(:disabled) {
+  border-color: var(--color-navy);
+  background-color: #faf9f5;
+}
+
+.jobsetu-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 12px;
+  line-height: 1.25;
+  font-weight: 600;
+  padding: 3px 9px;
+  border-radius: 6px;
+  white-space: nowrap;
+}
+
+.jobsetu-tag-amber {
+  background-color: var(--tag-amber-bg);
+  color: var(--tag-amber-text);
+}
+
+.jobsetu-tag-red {
+  background-color: var(--tag-red-bg);
+  color: var(--tag-red-text);
+}
+
+.jobsetu-tag-green {
+  background-color: var(--tag-green-bg);
+  color: var(--tag-green-text);
+}
+
+.jobsetu-tag-blue {
+  background-color: var(--tag-blue-bg);
+  color: var(--tag-blue-text);
+}
+
+.jobsetu-tag-muted {
+  background-color: #ece9e0;
+  color: var(--color-muted);
+}
+
+.jobsetu-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0 14px;
+  border-radius: 9999px;
+  border: 1px solid var(--color-input-border);
+  background-color: #ffffff;
+  color: var(--color-text);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+.jobsetu-chip:hover {
+  border-color: var(--color-navy);
+}
+
+.jobsetu-chip-active {
+  background-color: var(--color-navy);
+  border-color: var(--color-navy);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Ensure small visual controls maintain comfortable 44px touch targets on phones */
+@media (max-width: 759px) {
+  .touch-target-44 {
+    position: relative;
+    min-height: 44px;
+  }
+}
+
+/* Responsive two-column page layouts matching Section 10 */
+.layout-jobs {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.layout-eligibility {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.layout-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 760px) {
+  .layout-jobs {
+    grid-template-columns: 280px minmax(0, 1fr);
+  }
+  .layout-eligibility {
+    grid-template-columns: 360px minmax(0, 1fr);
+  }
+  .layout-detail {
+    grid-template-columns: minmax(0, 1fr) 340px;
+  }
+  .grid-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+  .grid-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

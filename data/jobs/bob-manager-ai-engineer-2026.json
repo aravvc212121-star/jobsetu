@@ -1,0 +1,99 @@
+{
+  "id": "bob-manager-ai-engineer-2026",
+  "slug": "bank-of-baroda-manager-ai-engineer-103-posts-2026",
+  "title": "Manager \u2014 AI Engineer (MMG/S-II \u2014 103 Regular Posts)",
+  "organization": "Bank of Baroda",
+  "source": "bob",
+  "employer_type": "bank",
+  "psu_category": null,
+  "job_type": "regular",
+  "fields": [
+    "Banking"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 103,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [],
+    "streams": [
+      "Computer Science",
+      "Information Technology",
+      "Artificial Intelligence",
+      "Data Science",
+      "MCA"
+    ],
+    "extra": [
+      "Full-time B.E./B.Tech./M.Tech./M.E. in CS/IT/AI/Data Science/Data Engg or MCA",
+      "Minimum 3 years work experience in AI/ML/GenAI/Data Science/NLP/Python in IT or BFSI sector",
+      "3-year service bond applies on joining"
+    ]
+  },
+  "qualification_text": "Full-time B.E./B.Tech/M.E./M.Tech (CS/IT/AI/Data Science) or MCA + 3 years AI/ML/IT experience",
+  "age": {
+    "min": 23,
+    "max": 33,
+    "as_on": "2026-12-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10,
+      "Ex-Servicemen": 5
+    }
+  },
+  "fee": {
+    "General": 850,
+    "EWS": 850,
+    "OBC": 850,
+    "SC": 175,
+    "ST": 175,
+    "PwBD": 175,
+    "Ex-Servicemen": 175,
+    "Female": 175
+  },
+  "pay": "Bank of Baroda MMG/S-II Regular Pay Scale + Allowances",
+  "selection": [
+    "Online Test (if conducted)",
+    "Psychometric / Shortlisting & Personal Interview"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-08",
+    "apply_start": "2026-12-08",
+    "last_date": "2026-12-28",
+    "fee_last_date": "2026-12-28",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Apply online via Bank of Baroda Career portal (www.bankofbaroda.in/Career.htm) under Advt. BOB/HRM/REC/ADVT/2026/22 before 28.12.2026.",
+    "Candidates may apply for only one position under Advt. 2026/22."
+  ],
+  "links": {
+    "apply": "https://www.bankofbaroda.in/Career.htm",
+    "notification_pdf": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
+    "website": "https://www.bankofbaroda.in/Career.htm"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "Last date for Submission of Application & Payment of fees: 28.12.2026",
+      "page": 1
+    },
+    "age": {
+      "quote": "Details of Position & Eligibility Criteria as on 01.12.2026: (Cut-Off Date)",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Rs.850/- (Inclusive of GST) + Payment Gateway Charges for General, EWS & OBC candidates",
+      "page": 3
+    }
+  },
+  "source_hash": "162890b3ee19c4b393a505c388c36bba03b90325a416b98e1a7a59df461a5ac8",
+  "published_at": "2026-12-18T12:15:00+05:30",
+  "updated_at": "2026-12-18T12:15:00+05:30",
+  "last_checked_at": "2026-12-18T12:15:00+05:30",
+  "is_sample": false
+}

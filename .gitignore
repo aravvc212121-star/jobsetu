@@ -1,0 +1,33 @@
+# Dependencies
+node_modules/
+web/node_modules/
+
+# Next.js build & static export
+web/.next/
+web/.next-dev/
+web/out/
+web/next-env.d.ts
+*.tsbuildinfo
+
+# Vercel local metadata
+.vercel
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+data/state/tessdata/
+data/state/pdfs/
+
+# Environment secrets & local keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# OS / Editor
+.DS_Store
+Thumbs.db

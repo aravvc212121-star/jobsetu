@@ -1,0 +1,77 @@
+{
+  "id": "nhpc-apprentice-diploma-2026",
+  "slug": "nhpc-diploma-apprentice-faridabad-2026",
+  "title": "Diploma Apprentice (Nursing / Pharmacy / Library Science)",
+  "organization": "NHPC Limited",
+  "source": "nhpc",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "apprentice",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 4,
+  "qualification": {
+    "min_level": "diploma",
+    "degrees": [],
+    "streams": [
+      "Nursing",
+      "Pharmacy",
+      "Library Science"
+    ],
+    "extra": [
+      "Register on NATS (Graduate/Diploma) or NAPS (ITI) first, then apply online on www.nhpcindia.com",
+      "Preference given first to Faridabad district, then Haryana State, then remaining All-India merit",
+      "1-year apprenticeship; candidates who completed apprenticeship earlier or awaiting results not eligible"
+    ]
+  },
+  "qualification_text": "Diploma in Nursing/GNM, Pharmacy, or Library Science (passed within last 5 years)",
+  "age": {
+    "min": 18,
+    "max": 30,
+    "as_on": "2027-01-05",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 13,500/month stipend (+ Rs. 2,500/month if accommodation not provided)",
+  "selection": [
+    "Merit list based on 10th / 12th / Qualifying Exam marks (No Interview)"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-15",
+    "apply_start": "2026-12-15",
+    "last_date": "2027-01-05",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "First complete candidate registration on NATS 2.0 (nats.education.gov.in).",
+    "Then apply online via www.nhpcindia.com -> Career -> Engagement of Apprentice before 05.01.2027 (5:00 PM)."
+  ],
+  "links": {
+    "apply": "https://www.nhpcindia.com/welcome/job",
+    "notification_pdf": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797244390_5187.pdf",
+    "website": "https://www.nhpcindia.com/welcome/job"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "05.01.2027 (Till 05.00 PM)",
+      "page": 6
+    },
+    "age": {
+      "quote": "The apprentice should not be less than 18 years of age and the maximum age shall not be more than 30 years.",
+      "page": 4
+    }
+  },
+  "source_hash": "48d2939ca70c27c33cc8789affd1b42baa8a73d75332a428e4e65b320c752ac5",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

@@ -1,0 +1,110 @@
+{
+  "id": "nhpc-te-mechanical-2026",
+  "slug": "nhpc-trainee-engineer-mechanical-gate-2026",
+  "title": "Trainee Engineer (Mechanical) \u2014 E2 (NHPC & NHDC)",
+  "organization": "NHPC Limited",
+  "source": "nhpc",
+  "employer_type": "psu",
+  "psu_category": "navratna",
+  "job_type": "regular",
+  "fields": [
+    "PSU"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 53,
+  "qualification": {
+    "min_level": "graduate",
+    "degrees": [
+      "B.Tech/B.E."
+    ],
+    "streams": [
+      "Mechanical",
+      "Production",
+      "Thermal",
+      "Mechanical & Automation"
+    ],
+    "extra": [
+      "Full-time regular B.E./B.Tech./B.Sc.(Engg.) or AMIE (enrolled upto 31.05.2013) in Mechanical, Production, Thermal, Mechanical & Automation with min. 60% marks (50% for SC/ST/PwBD)",
+      "Valid GATE-2025 or GATE-2026 score (ME paper) required; final-year appearing students not eligible",
+      "4-year service bond (Rs. 4 lakh + GST for UR/OBC-NCL/EWS; Rs. 2 lakh + GST for SC/ST/PwBD)",
+      "Includes both NHPC & NHDC vacancies; apply separately with different Email IDs and fees if applying for both"
+    ]
+  },
+  "qualification_text": "Full-time B.E./B.Tech in Mechanical, Production, Thermal, Mechanical & Automation (60% marks; 50% SC/ST/PwBD) + GATE 2025/2026 (ME)",
+  "age": {
+    "min": null,
+    "max": 30,
+    "as_on": "2026-12-26",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {
+      "OBC": 3,
+      "SC": 5,
+      "ST": 5,
+      "PwBD": 10
+    }
+  },
+  "fee": {
+    "General": 708,
+    "OBC": 708,
+    "EWS": 708,
+    "SC": 0,
+    "ST": 0,
+    "PwBD": 0,
+    "Female": 0,
+    "Ex-Servicemen": 0
+  },
+  "pay": "Rs. 50,000-3%-1,60,000 (IDA E2); approx. Rs. 16-17 Lakhs annual CTC",
+  "selection": [
+    "GATE-2025 / GATE-2026 Best Score (75%)",
+    "Group Discussion (5%)",
+    "Personal Interview (20%)"
+  ],
+  "gate": {
+    "required": true,
+    "papers": [
+      "ME"
+    ],
+    "years": [
+      2025,
+      2026
+    ]
+  },
+  "dates": {
+    "notification": "2026-11-24",
+    "apply_start": "2026-11-27",
+    "last_date": "2026-12-26",
+    "fee_last_date": "2026-12-26",
+    "exams": []
+  },
+  "how_to_apply": [
+    "Visit www.nhpcindia.com -> Career -> Advertisement No. NH/Talent Acquisition/07/2026 and apply online before 26.12.2026 (5:00 PM).",
+    "Keep your valid GATE-2025/2026 Registration Number and scorecard PDF ready; no hard copy required."
+  ],
+  "links": {
+    "apply": "https://www.nhpcindia.com/welcome/job",
+    "notification_pdf": "https://www.nhpcindia.com/assests/pzi_public/job/details_hi_1795520940_3588.pdf",
+    "website": "https://www.nhpcindia.com/welcome/job"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "26.12.2026 ( 05 PM)",
+      "page": 3
+    },
+    "age": {
+      "quote": "Maximum age as on last date of application",
+      "page": 1
+    },
+    "fee": {
+      "quote": "Rs.708/-",
+      "page": 2
+    }
+  },
+  "source_hash": "1e6a2624eb6488cb97f2aafc138a1dd52b04816027d122c9b40945fc8fc23a14",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

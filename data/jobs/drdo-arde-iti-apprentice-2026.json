@@ -1,0 +1,81 @@
+{
+  "id": "drdo-arde-iti-apprentice-2026",
+  "slug": "drdo-arde-pune-iti-apprentice-2027",
+  "title": "ITI Trade Apprentice (Fitter, COPA, Machinist, Electrician & more) \u2014 DRDO ARDE, Pune",
+  "organization": "DRDO (ARDE Pune)",
+  "source": "drdo",
+  "employer_type": "central",
+  "psu_category": null,
+  "job_type": "apprentice",
+  "fields": [
+    "Defence"
+  ],
+  "states": [
+    "ALL"
+  ],
+  "vacancies": 67,
+  "qualification": {
+    "min_level": "iti",
+    "degrees": [],
+    "streams": [
+      "Fitter",
+      "COPA",
+      "Machinist",
+      "Turner",
+      "Electrician",
+      "Welder",
+      "MMV",
+      "Draftsman Mechanical"
+    ],
+    "extra": [
+      "Regular ITI pass with NCVT/SCVT certificate across 15 trades (COPA 19, Fitter 12, Machinist 8, Turner 7, Electrician 4, Draftsman Mech 3, etc.)",
+      "Apply online on NAPS portal (apprenticeshipindia.gov.in) against establishment 'E05202702691'"
+    ]
+  },
+  "qualification_text": "Regular ITI (NCVT/SCVT) in COPA, Fitter, Machinist, Turner, Electrician, Welder, MMV or allied trades",
+  "age": {
+    "min": 18,
+    "max": null,
+    "as_on": "2027-01-01",
+    "born_from": null,
+    "born_to": null,
+    "relaxation": {}
+  },
+  "fee": {},
+  "pay": "Rs. 13,000/month stipend (12 months)",
+  "selection": [
+    "Shortlisting",
+    "Trade Test at Pune"
+  ],
+  "gate": null,
+  "dates": {
+    "notification": "2026-12-09",
+    "apply_start": "2026-12-10",
+    "last_date": "2027-01-01",
+    "fee_last_date": null,
+    "exams": []
+  },
+  "how_to_apply": [
+    "Register on www.apprenticeshipindia.gov.in and apply to 'Armament Research and Development Establishment' (E05202702691) before 01 Jan 2027."
+  ],
+  "links": {
+    "apply": "https://www.apprenticeshipindia.gov.in/",
+    "notification_pdf": "https://www.drdo.gov.in/drdo/sites/default/files/vacancy/advtARDE_NAPS09122026.pdf",
+    "website": "https://www.drdo.gov.in/drdo/en/offerings/vacancies/arde-pune-invites-online-applications-eligible-iti-holders-undergoing"
+  },
+  "evidence": {
+    "last_date": {
+      "quote": "01 January 2027",
+      "page": 4
+    },
+    "age": {
+      "quote": "Candidate should not be less than 18 years of age as on last date of submission of application.",
+      "page": 2
+    }
+  },
+  "source_hash": "27c44ed9d9df424f503cf0b5d845e62875f18a64a208db90eeec60e5d4706f02",
+  "published_at": "2026-12-18T11:30:00+05:30",
+  "updated_at": "2026-12-18T11:30:00+05:30",
+  "last_checked_at": "2026-12-18T11:30:00+05:30",
+  "is_sample": false
+}

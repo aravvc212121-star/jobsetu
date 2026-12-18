@@ -1,0 +1,46 @@
+name: Build & Deploy Static Website
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "data/jobs/**"
+      - "web/**"
+  workflow_dispatch:
+
+jobs:
+  build_and_deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "npm"
+          cache-dependency-path: web/package-lock.json
+
+      - name: Install dependencies and verify website tests
+        working-directory: web
+        run: |
+          npm ci
+          npm test
+          npm run typecheck
+          npm run lint
+
+      - name: Build static export (blocks if any is_sample job remains)
+        working-directory: web
+        env:
+          NEXT_PUBLIC_SITE_URL: ${{ vars.NEXT_PUBLIC_SITE_URL || 'https://jobsetu.pages.dev' }}
+        run: npm run build
+
+      - name: Deploy static output to Cloudflare Pages
+        if: ${{ secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy web/out --project-name=${{ vars.CLOUDFLARE_PAGES_PROJECT || 'jobsetu' }}

@@ -1,0 +1,101 @@
+"use client";
+
+import Link from "next/link";
+import type { JobSummary } from "@/types/job";
+import { formatDisplayDate } from "@/lib/dates";
+import {
+  formatJobTypeLabel,
+  formatPsuCategoryLabel,
+  formatShortAge,
+  getEmployerSubtitle,
+  getOrgBadgeCode,
+  getQualificationTag,
+  getShortQualificationLine,
+} from "@/lib/format";
+import { StatusBadge } from "@/components/StatusBadge";
+import { SaveButton } from "@/components/SaveButton";
+
+export function JobCard({ job }: { job: JobSummary }) {
+  const orgCode = getOrgBadgeCode(job);
+  const subtitle = getEmployerSubtitle(job);
+  const qualLine = getShortQualificationLine(job);
+  const ageLine = formatShortAge(job.age);
+  const lastDateLine = job.dates.last_date
+    ? `Last date ${formatDisplayDate(job.dates.last_date)}`
+    : "Last date: Check notification";
+  const qualTag = getQualificationTag(job);
+  const psuTag = formatPsuCategoryLabel(job.psu_category);
+
+  return (
+    <article className="jobsetu-card flex flex-col gap-4 min-[760px]:flex-row min-[760px]:items-center min-[760px]:justify-between">
+      <div className="flex items-start gap-4 min-w-0">
+        <div
+          aria-hidden="true"
+          className="w-[48px] h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[14px] flex items-center justify-center shrink-0"
+        >
+          {orgCode}
+        </div>
+
+        <div className="min-w-0">
+          <div className="flex flex-wrap items-center gap-2">
+            <h3 className="jobsetu-card-title m-0">
+              <Link
+                href={`/jobs/${job.slug}/`}
+                className="no-underline hover:underline text-[var(--color-text)]"
+              >
+                {job.title}
+              </Link>
+            </h3>
+          </div>
+
+          <p className="text-[14px] text-[var(--color-muted)] mt-0.5 mb-1.5">
+            {subtitle}
+          </p>
+
+          <p className="text-[14px] text-[var(--color-menu)] m-0 flex flex-wrap gap-x-3 gap-y-0.5">
+            <span>{qualLine}</span>
+            <span>{ageLine}</span>
+            <span>{lastDateLine}</span>
+          </p>
+
+          <div className="flex flex-wrap items-center gap-1.5 mt-2.5">
+            <span className="jobsetu-tag jobsetu-tag-blue">{qualTag}</span>
+            {job.fields.map((field) => (
+              <span key={field} className="jobsetu-tag jobsetu-tag-blue">
+                {field}
+              </span>
+            ))}
+            <span className="jobsetu-tag jobsetu-tag-muted">
+              {formatJobTypeLabel(job.job_type)}
+            </span>
+            {psuTag && (
+              <span className="jobsetu-tag jobsetu-tag-blue">{psuTag}</span>
+            )}
+            {job.gate?.required && (
+              <span className="jobsetu-tag jobsetu-tag-amber">GATE required</span>
+            )}
+            {job.is_sample && (
+              <span className="jobsetu-tag jobsetu-tag-amber">Sample</span>
+            )}
+          </div>
+        </div>
+      </div>
+
+      <div className="flex flex-col items-start min-[760px]:items-end gap-2.5 shrink-0">
+        <StatusBadge
+          lastDate={job.dates.last_date}
+          publishedAt={job.published_at}
+        />
+        <div className="flex items-center gap-2.5 w-full min-[760px]:w-auto">
+          <SaveButton jobId={job.id} />
+          <Link
+            href={`/jobs/${job.slug}/`}
+            className="jobsetu-btn-sm jobsetu-btn-navy touch-target-44 flex-1 min-[760px]:flex-initial"
+          >
+            View details
+          </Link>
+        </div>
+      </div>
+    </article>
+  );
+}
