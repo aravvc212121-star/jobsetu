@@ -17,6 +17,7 @@ permissions:
 jobs:
   scrape:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -38,6 +39,8 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run JobSetu scraper pipeline
+        id: scrape
+        continue-on-error: true
         env:
           GROQ_ENABLED: ${{ vars.GROQ_ENABLED || 'false' }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
@@ -61,3 +64,7 @@ jobs:
             git commit -m "chore(scraper): update pending notices [skip ci]"
             git push
           fi
+
+      - name: Fail if scraper pipeline reported an error
+        if: steps.scrape.outcome == 'failure'
+        run: exit 1

@@ -6,8 +6,10 @@ from datetime import date, datetime
 from typing import Any
 from urllib.parse import urljoin
 
+import requests
+
 from scraper.models import JobField, RawNotice, SourceConfig
-from scraper.pipeline.http import PoliteHttpClient
+from scraper.pipeline.http import BlockedError, PoliteHttpClient
 
 SSC_BASE_URL = "https://ssc.gov.in"
 SSC_NOTICE_BOARDS_URL = (
@@ -141,9 +143,17 @@ def collect_ssc_notices(
     today = today or date.today()
     notices: list[RawNotice] = []
 
-    live_text = client.fetch_text(SSC_LIVE_EXAMS_URL)
-    notices.extend(parse_ssc_live_exams_json(json.loads(live_text), today=today))
+    try:
+        live_text = client.fetch_text(SSC_LIVE_EXAMS_URL)
+        notices.extend(parse_ssc_live_exams_json(json.loads(live_text), today=today))
+    except (requests.RequestException, json.JSONDecodeError, BlockedError):
+        # The live-exams API is separate and can be unavailable even when the
+        # public notice board remains healthy. Continue with the notice board.
+        pass
 
-    board_text = client.fetch_text(SSC_NOTICE_BOARDS_URL)
-    notices.extend(parse_ssc_notice_boards_json(json.loads(board_text)))
+    try:
+        board_text = client.fetch_text(SSC_NOTICE_BOARDS_URL)
+        notices.extend(parse_ssc_notice_boards_json(json.loads(board_text)))
+    except (requests.RequestException, json.JSONDecodeError, BlockedError):
+        raise RuntimeError("SSC live-exams and notice-board endpoints are unavailable")
     return notices

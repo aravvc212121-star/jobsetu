@@ -4,6 +4,8 @@ import json
 from datetime import date
 from pathlib import Path
 
+import requests
+
 from scraper.models import RawNotice, SourceConfig
 from scraper.pipeline.config import load_sources
 from scraper.pipeline.runner import is_notice_open_for_initial_enable
@@ -11,7 +13,13 @@ from scraper.pipeline.triage import should_skip_non_recruitment
 from scraper.sources.careers import parse_careers_page_html
 from scraper.sources.ibps import parse_ibps_crp_updates_html, parse_ibps_recruitment_html
 from scraper.sources.rrb import parse_rrb_advertisements_json
-from scraper.sources.ssc import parse_ssc_live_exams_json, parse_ssc_notice_boards_json
+from scraper.sources.ssc import (
+    SSC_LIVE_EXAMS_URL,
+    SSC_NOTICE_BOARDS_URL,
+    collect_ssc_notices,
+    parse_ssc_live_exams_json,
+    parse_ssc_notice_boards_json,
+)
 from scraper.sources.upsssc import parse_upsssc_live_ads_json, parse_upsssc_notices_json
 
 FIXTURES_DIR = Path(__file__).resolve().parent / "fixtures" / "sources"
@@ -38,6 +46,23 @@ def test_ssc_saved_api_fixtures_parse_and_triage() -> None:
     skipped = [n for n in board_notices if should_skip_non_recruitment(n.title)[0]]
     assert len(skipped) >= 5
     assert any("coast guard" in n.title.lower() or "stenographer" in n.title.lower() for n in kept)
+
+
+def test_ssc_notice_board_fallback_when_live_exams_times_out() -> None:
+    board_payload = json.loads((FIXTURES_DIR / "ssc-notices-real.json").read_text(encoding="utf-8"))
+
+    class FallbackClient:
+        def fetch_text(self, url: str) -> str:
+            if url == SSC_LIVE_EXAMS_URL:
+                raise requests.Timeout("live exams timed out")
+            if url == SSC_NOTICE_BOARDS_URL:
+                return json.dumps(board_payload)
+            raise AssertionError(f"Unexpected URL: {url}")
+
+    source = next(s for s in load_sources() if s.id == "ssc")
+    notices = collect_ssc_notices(FallbackClient(), source, today=date(2026, 12, 18))
+
+    assert notices
 
 
 def test_ibps_saved_html_fixtures_parse_accurately() -> None:
