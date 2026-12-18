@@ -42,15 +42,12 @@ jobs:
         id: scrape
         continue-on-error: true
         env:
-          GROQ_ENABLED: ${{ vars.GROQ_ENABLED || 'false' }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GROQ_MODEL: ${{ vars.GROQ_MODEL || 'openai/gpt-oss-120b' }}
           JOBSETU_CONTACT_EMAIL: ${{ secrets.JOBSETU_CONTACT_EMAIL || 'contact@jobsetu.local' }}
         run: |
           if [ -n "${{ github.event.inputs.source }}" ]; then
-            python -m scraper.run --source "${{ github.event.inputs.source }}"
+            python -m scraper.run --source "${{ github.event.inputs.source }}" --no-ai
           else
-            python -m scraper.run
+            python -m scraper.run --no-ai
           fi
 
       - name: Commit new pending items and run logs (without rebuilding site)
