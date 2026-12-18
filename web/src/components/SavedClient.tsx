@@ -8,7 +8,6 @@ import { formatDisplayDate, getJobBadge } from "@/lib/dates";
 import {
   formatShortAge,
   getEmployerSubtitle,
-  getOrgBadgeCode,
   getQualificationTag,
   getShortQualificationLine,
 } from "@/lib/format";
@@ -19,6 +18,7 @@ import {
   toggleAppliedJobId,
 } from "@/lib/storage";
 import { useTodayIst } from "@/lib/useTodayIst";
+import { OrgAvatar } from "@/components/OrgAvatar";
 import { StatusBadge } from "@/components/StatusBadge";
 
 export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
@@ -135,12 +135,7 @@ export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
                     className="jobsetu-card flex flex-col gap-4 min-[760px]:flex-row min-[760px]:items-center min-[760px]:justify-between"
                   >
                     <div className="flex items-start gap-3 min-[760px]:gap-4 min-w-0 flex-1">
-                      <div
-                        aria-hidden="true"
-                        className="w-[44px] h-[44px] min-[760px]:w-[48px] min-[760px]:h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[13px] min-[760px]:text-[14px] flex items-center justify-center shrink-0"
-                      >
-                        {getOrgBadgeCode(job)}
-                      </div>
+                      <OrgAvatar job={job} size="md" />
                       <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
                         <h3 className="jobsetu-card-title m-0">
                           <Link

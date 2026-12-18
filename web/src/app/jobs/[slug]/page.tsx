@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JobDetailActions } from "@/components/JobDetailActions";
+import { OrgAvatar } from "@/components/OrgAvatar";
 import { StatusBadge } from "@/components/StatusBadge";
 import { formatDisplayDate, formatLastCheckedIst } from "@/lib/dates";
 import {
@@ -11,7 +12,6 @@ import {
   formatPsuCategoryLabel,
   formatRelaxationSummary,
   getEmployerSubtitle,
-  getOrgBadgeCode,
   getQualificationTag,
   isSafeHttpUrl,
 } from "@/lib/format";
@@ -83,7 +83,6 @@ export default async function JobDetailPage({
   const job = getJobBySlug(slug);
   if (!job) notFound();
 
-  const orgCode = getOrgBadgeCode(job);
   const subtitle = getEmployerSubtitle(job);
   const qualTag = getQualificationTag(job);
   const psuTag = formatPsuCategoryLabel(job.psu_category);
@@ -126,12 +125,7 @@ export default async function JobDetailPage({
 
       {/* Header card */}
       <section className="jobsetu-card mb-6 flex items-start gap-3 min-[760px]:gap-4">
-        <div
-          aria-hidden="true"
-          className="w-[44px] h-[44px] min-[760px]:w-[48px] min-[760px]:h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[13px] min-[760px]:text-[14px] flex items-center justify-center shrink-0"
-        >
-          {orgCode}
-        </div>
+        <OrgAvatar job={job} size="md" />
         <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
           <div className="flex flex-wrap items-center gap-2">
             <h1 className="text-[22px] min-[760px]:text-[26px] font-bold m-0 text-[var(--color-text)]">

@@ -17,9 +17,9 @@ import {
 } from "@/lib/constants";
 import { formatDisplayDate, getJobBadge } from "@/lib/dates";
 import { assessEligibility, calculateCompletedYears } from "@/lib/eligibility";
-import { getOrgBadgeCode } from "@/lib/format";
 import { getStoredProfile, saveStoredProfile } from "@/lib/storage";
 import { useTodayIst } from "@/lib/useTodayIst";
+import { OrgAvatar } from "@/components/OrgAvatar";
 import { SaveButton } from "@/components/SaveButton";
 
 const DEFAULT_PROFILE: UserProfile = {
@@ -437,7 +437,6 @@ export function EligibilityClient({ jobs }: { jobs: JobSummary[] }) {
             <div className="flex flex-col gap-4">
               {visibleResults.map(({ job, result }) => {
                 const badgeInfo = STATUS_BADGE[result.status];
-                const orgCode = getOrgBadgeCode(job);
 
                 return (
                   <article
@@ -445,12 +444,7 @@ export function EligibilityClient({ jobs }: { jobs: JobSummary[] }) {
                     className="jobsetu-card flex flex-col gap-4 min-[760px]:flex-row min-[760px]:items-center min-[760px]:justify-between"
                   >
                     <div className="flex items-start gap-4 min-w-0">
-                      <div
-                        aria-hidden="true"
-                        className="w-[48px] h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[14px] flex items-center justify-center shrink-0"
-                      >
-                        {orgCode}
-                      </div>
+                      <OrgAvatar job={job} size="md" />
                       <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
                         <h3 className="jobsetu-card-title m-0">
                           <Link

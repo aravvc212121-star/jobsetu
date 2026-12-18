@@ -8,10 +8,10 @@ import {
   formatPsuCategoryLabel,
   formatShortAge,
   getEmployerSubtitle,
-  getOrgBadgeCode,
   getQualificationTag,
   getShortQualificationLine,
 } from "@/lib/format";
+import { OrgAvatar } from "@/components/OrgAvatar";
 import { StatusBadge } from "@/components/StatusBadge";
 import { SaveButton } from "@/components/SaveButton";
 
@@ -22,7 +22,6 @@ export function JobCard({
   job: JobSummary;
   mobileLayout?: "stack" | "grid2";
 }) {
-  const orgCode = getOrgBadgeCode(job);
   const subtitle = getEmployerSubtitle(job);
   const qualLine = getShortQualificationLine(job);
   const ageLine = formatShortAge(job.age);
@@ -42,12 +41,7 @@ export function JobCard({
       }`}
     >
       <div className="flex items-start gap-3 min-[760px]:gap-4 min-w-0 flex-1">
-        <div
-          aria-hidden="true"
-          className="w-[44px] h-[44px] min-[760px]:w-[48px] min-[760px]:h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[13px] min-[760px]:text-[14px] flex items-center justify-center shrink-0"
-        >
-          {orgCode}
-        </div>
+        <OrgAvatar job={job} size="md" />
 
         <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
           <div className="flex flex-wrap items-center gap-2">
@@ -121,12 +115,7 @@ export function JobCard({
       <article className="min-[760px]:hidden jobsetu-card !p-3 flex flex-col justify-between gap-2.5 h-full min-w-0">
         <div className="min-w-0 flex flex-col gap-2">
           <div className="flex items-center justify-between gap-1.5 min-w-0">
-            <div
-              aria-hidden="true"
-              className="w-[32px] h-[32px] rounded-[8px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[11px] flex items-center justify-center shrink-0"
-            >
-              {orgCode}
-            </div>
+            <OrgAvatar job={job} size="sm" />
             <div className="min-w-0 truncate [&>.jobsetu-tag]:text-[10px] [&>.jobsetu-tag]:px-1.5 [&>.jobsetu-tag]:py-0.5">
               <StatusBadge
                 lastDate={job.dates.last_date}
