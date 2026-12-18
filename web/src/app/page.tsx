@@ -14,7 +14,7 @@ export default function HomePage() {
   return (
     <div>
       {/* White hero band matching the design */}
-      <section className="bg-white border-b border-[var(--color-border)] pt-[48px] pb-[40px]">
+      <section className="bg-white border-b border-[var(--color-border)] pt-[28px] pb-[28px] min-[760px]:pt-[48px] min-[760px]:pb-[40px]">
         <div className="jobsetu-container">
           <h1 className="jobsetu-hero-title m-0">
             Government jobs, sorted by your degree.
@@ -44,7 +44,7 @@ export default function HomePage() {
       </section>
 
       <div className="jobsetu-container">
-        <section className="pt-[48px]">
+        <section className="pt-[32px] min-[760px]:pt-[48px]">
           <h2 className="jobsetu-section-title m-0 mb-5">
             Browse by qualification
           </h2>
@@ -64,7 +64,7 @@ export default function HomePage() {
           </div>
         </section>
 
-        <section className="pt-[48px]">
+        <section className="pt-[32px] min-[760px]:pt-[48px]">
           <h2 className="jobsetu-section-title m-0 mb-5">Browse by field</h2>
           <div className="flex flex-wrap gap-2.5">
             {JOB_FIELDS.map((field) => (

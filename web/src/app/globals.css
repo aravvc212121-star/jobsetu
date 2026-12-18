@@ -33,6 +33,12 @@ html,
 body {
   margin: 0;
   padding: 0;
+  max-width: 100%;
+  overflow-x: clip;
+  overscroll-behavior-x: none;
+  touch-action: pan-y;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   background-color: var(--color-page);
   color: var(--color-text);
   font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
@@ -68,7 +74,15 @@ a {
   background-color: var(--color-card);
   border: 1px solid var(--color-border);
   border-radius: 14px;
-  padding: 20px;
+  padding: 16px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+@media (min-width: 760px) {
+  .jobsetu-card {
+    padding: 20px;
+  }
 }
 
 .jobsetu-hero-title {
@@ -103,12 +117,20 @@ a {
 .jobsetu-input {
   height: 44px;
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   border-radius: 10px;
   border: 1px solid var(--color-input-border);
   background-color: #ffffff;
   padding: 0 12px;
-  font-size: 15px;
+  font-size: 16px;
   color: var(--color-text);
+}
+
+@media (min-width: 760px) {
+  .jobsetu-input {
+    font-size: 15px;
+  }
 }
 
 .jobsetu-input:focus {
@@ -186,12 +208,20 @@ a {
 .jobsetu-tag {
   display: inline-flex;
   align-items: center;
+  max-width: 100%;
   font-size: 12px;
   line-height: 1.25;
   font-weight: 600;
   padding: 3px 9px;
   border-radius: 6px;
-  white-space: nowrap;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+@media (min-width: 760px) {
+  .jobsetu-tag {
+    white-space: nowrap;
+  }
 }
 
 .jobsetu-tag-amber {

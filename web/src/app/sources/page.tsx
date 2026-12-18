@@ -32,7 +32,50 @@ export default function SourcesPage() {
               </p>
             </div>
 
-            <div className="overflow-x-auto">
+            {/* Mobile cards (< 760px) */}
+            <div className="min-[760px]:hidden flex flex-col gap-3">
+              {group.sources.map((src) => (
+                <div
+                  key={src.id}
+                  className="rounded-[10px] border border-[var(--color-border)] p-3 flex flex-col gap-1.5 text-[14px]"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <span className="font-semibold text-[var(--color-text)] min-w-0 [overflow-wrap:anywhere]">
+                      {src.name}
+                    </span>
+                    <span
+                      className={`jobsetu-tag shrink-0 ${
+                        src.enabled ? "jobsetu-tag-green" : "jobsetu-tag-muted"
+                      }`}
+                    >
+                      {src.enabled ? "Active" : src.status}
+                    </span>
+                  </div>
+                  <div>
+                    {isSafeHttpUrl(src.url) ? (
+                      <a
+                        href={src.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[var(--color-navy)] underline break-all text-[13px]"
+                      >
+                        {src.url.replace(/^https?:\/\//, "")}
+                      </a>
+                    ) : (
+                      <span className="text-[var(--color-muted)] text-[13px]">
+                        To be confirmed on official site
+                      </span>
+                    )}
+                  </div>
+                  <div className="text-[12px] text-[var(--color-muted)]">
+                    Last checked: {formatLastCheckedIst(src.last_checked)}
+                  </div>
+                </div>
+              ))}
+            </div>
+
+            {/* Desktop table (>= 760px) */}
+            <div className="hidden min-[760px]:block overflow-x-auto">
               <table className="w-full border-collapse text-left text-[14px]">
                 <thead>
                   <tr className="border-b border-[var(--color-border)] text-[var(--color-muted)]">

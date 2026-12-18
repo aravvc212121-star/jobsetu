@@ -309,7 +309,7 @@ export function EligibilityClient({ jobs }: { jobs: JobSummary[] }) {
               </select>
             </div>
 
-            <div className="grid grid-cols-2 gap-3">
+            <div className="grid grid-cols-1 min-[420px]:grid-cols-2 gap-3">
               <div>
                 <label
                   htmlFor="elig-gate-paper"

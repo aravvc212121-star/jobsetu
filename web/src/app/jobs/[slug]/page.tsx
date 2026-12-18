@@ -92,7 +92,7 @@ export default async function JobDetailPage({
   const primaryField = job.fields[0];
 
   return (
-    <div className="jobsetu-container pt-[28px] pb-[72px] min-[760px]:pb-0">
+    <div className="jobsetu-container pt-[24px] min-[760px]:pt-[28px] pb-[88px] min-[760px]:pb-0">
       {jsonLd && (
         <script
           type="application/ld+json"
@@ -125,14 +125,14 @@ export default async function JobDetailPage({
       </nav>
 
       {/* Header card */}
-      <section className="jobsetu-card mb-6 flex items-start gap-4">
+      <section className="jobsetu-card mb-6 flex items-start gap-3 min-[760px]:gap-4">
         <div
           aria-hidden="true"
-          className="w-[48px] h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[14px] flex items-center justify-center shrink-0"
+          className="w-[44px] h-[44px] min-[760px]:w-[48px] min-[760px]:h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[13px] min-[760px]:text-[14px] flex items-center justify-center shrink-0"
         >
           {orgCode}
         </div>
-        <div className="min-w-0 flex-1">
+        <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
           <div className="flex flex-wrap items-center gap-2">
             <h1 className="text-[22px] min-[760px]:text-[26px] font-bold m-0 text-[var(--color-text)]">
               {job.title}
@@ -172,7 +172,7 @@ export default async function JobDetailPage({
       </section>
 
       <div className="layout-detail">
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-6 min-w-0 [overflow-wrap:anywhere]">
           {/* At a glance */}
           <section className="jobsetu-card">
             <h2 className="text-[20px] font-bold m-0 mb-4">At a glance</h2>

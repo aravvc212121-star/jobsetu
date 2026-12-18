@@ -95,7 +95,7 @@ export function JobDetailActions({ job }: { job: JobRecord }) {
 
   return (
     <>
-      <aside className="jobsetu-card flex flex-col gap-3">
+      <aside className="jobsetu-card flex flex-col gap-3 min-w-0">
         <div>
           {job.dates.last_date ? (
             <span className={badgeClass}>
@@ -188,7 +188,7 @@ export function JobDetailActions({ job }: { job: JobRecord }) {
           </button>
         )}
 
-        <div className="grid grid-cols-3 gap-2 pt-1">
+        <div className="grid grid-cols-1 min-[380px]:grid-cols-3 gap-2 pt-1">
           <SaveButton
             jobId={job.id}
             variant="full"
@@ -244,7 +244,7 @@ export function JobDetailActions({ job }: { job: JobRecord }) {
       </aside>
 
       {/* Sticky bottom Apply bar on phones (< 760px) */}
-      <div className="min-[760px]:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-[var(--color-border)] px-4 py-3 shadow-lg flex items-center justify-between gap-3">
+      <div className="min-[760px]:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-[var(--color-border)] px-4 pt-3 pb-[max(12px,env(safe-area-inset-bottom))] shadow-lg flex items-center justify-between gap-3">
         <div className="min-w-0">
           <div className="text-[12px] text-[var(--color-muted)]">Last date</div>
           <div className="text-[14px] font-semibold truncate">

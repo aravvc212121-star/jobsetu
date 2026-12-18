@@ -430,7 +430,7 @@ function AllJobsClientInner({ jobs }: { jobs: JobSummary[] }) {
             className="fixed inset-0 bg-black/40"
             onClick={() => setDrawerOpen(false)}
           />
-          <div className="relative z-10 w-[88%] max-w-[340px] bg-white h-full overflow-y-auto p-5 shadow-xl">
+          <div className="relative z-10 w-[88%] max-w-[340px] bg-white h-full overflow-y-auto overscroll-contain p-5 shadow-xl">
             <div className="flex items-center justify-between mb-4 pb-3 border-b border-[var(--color-border)]">
               <h2 className="text-[18px] font-bold m-0">Filters</h2>
               <button
@@ -479,7 +479,7 @@ function AllJobsClientInner({ jobs }: { jobs: JobSummary[] }) {
               )}
             </div>
 
-            <div className="flex items-center gap-2 ml-auto">
+            <div className="flex items-center justify-between min-[760px]:justify-end gap-2 w-full min-[760px]:w-auto min-[760px]:ml-auto">
               <label
                 htmlFor="sort-select"
                 className="text-[13px] text-[var(--color-muted)] whitespace-nowrap"
@@ -490,7 +490,7 @@ function AllJobsClientInner({ jobs }: { jobs: JobSummary[] }) {
                 id="sort-select"
                 value={urlFilters.sort}
                 onChange={(e) => handleSortChange(e.target.value as SortOrder)}
-                className="jobsetu-input !w-auto min-w-[180px]"
+                className="jobsetu-input flex-1 min-[760px]:flex-initial min-[760px]:!w-auto min-[760px]:min-w-[180px]"
               >
                 <option value="last_date">Last date (soonest)</option>
                 <option value="newest">Newest first</option>
@@ -526,7 +526,7 @@ function AllJobsClientInner({ jobs }: { jobs: JobSummary[] }) {
           {totalPages > 1 && (
             <nav
               aria-label="Pagination"
-              className="flex items-center justify-center gap-2 mt-6"
+              className="flex flex-wrap items-center justify-center gap-2 mt-6"
             >
               {safePage > 1 && (
                 <button

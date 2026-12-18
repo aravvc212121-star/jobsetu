@@ -134,14 +134,14 @@ export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
                     key={job.id}
                     className="jobsetu-card flex flex-col gap-4 min-[760px]:flex-row min-[760px]:items-center min-[760px]:justify-between"
                   >
-                    <div className="flex items-start gap-4 min-w-0">
+                    <div className="flex items-start gap-3 min-[760px]:gap-4 min-w-0 flex-1">
                       <div
                         aria-hidden="true"
-                        className="w-[48px] h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[14px] flex items-center justify-center shrink-0"
+                        className="w-[44px] h-[44px] min-[760px]:w-[48px] min-[760px]:h-[48px] rounded-[12px] bg-[var(--tag-blue-bg)] text-[var(--color-navy)] font-bold text-[13px] min-[760px]:text-[14px] flex items-center justify-center shrink-0"
                       >
                         {getOrgBadgeCode(job)}
                       </div>
-                      <div className="min-w-0">
+                      <div className="min-w-0 flex-1 [overflow-wrap:anywhere]">
                         <h3 className="jobsetu-card-title m-0">
                           <Link
                             href={`/jobs/${job.slug}/`}
@@ -181,7 +181,7 @@ export function SavedClient({ jobs }: { jobs: JobSummary[] }) {
                       </div>
                     </div>
 
-                    <div className="flex flex-col items-start min-[760px]:items-end gap-2.5 shrink-0">
+                    <div className="flex flex-col items-start min-[760px]:items-end gap-2.5 shrink-0 w-full min-[760px]:w-auto">
                       <StatusBadge
                         lastDate={job.dates.last_date}
                         publishedAt={job.published_at}

@@ -43,12 +43,12 @@ export function HomeJobSections({ jobs }: { jobs: JobSummary[] }) {
 
   return (
     <>
-      <section className="pt-[48px]">
-        <div className="flex items-center justify-between gap-4 mb-5">
+      <section className="pt-[32px] min-[760px]:pt-[48px]">
+        <div className="flex flex-wrap items-center justify-between gap-3 mb-5">
           <h2 className="jobsetu-section-title m-0">
             Latest openings{todayIst ? ` (${openJobs.length})` : ""}
           </h2>
-          <Link href="/jobs/?sort=newest" className="jobsetu-btn-sm jobsetu-btn-outline">
+          <Link href="/jobs/?sort=newest" className="jobsetu-btn-sm jobsetu-btn-outline shrink-0">
             View all jobs
           </Link>
         </div>
@@ -72,7 +72,7 @@ export function HomeJobSections({ jobs }: { jobs: JobSummary[] }) {
         )}
       </section>
 
-      <section className="pt-[48px] border-t border-[var(--color-border)] mt-[48px]">
+      <section className="pt-[32px] mt-[32px] min-[760px]:pt-[48px] min-[760px]:mt-[48px] border-t border-[var(--color-border)]">
         <h2 className="jobsetu-section-title m-0 mb-5">Closing soon</h2>
 
         {!todayIst ? (
